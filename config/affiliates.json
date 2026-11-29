@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "disclosure": {
+    "label": "Affiliate disclosure",
+    "note": "Links in this section are affiliate links. If you buy through them, this registry may earn a commission from the merchant at no additional cost to you. Registry records, product coverage, and page ordering are compiled independently from evidence and are never influenced by affiliate relationships."
+  },
+  "programs": [
+    {
+      "id": "safepal",
+      "provider_name": "SafePal",
+      "network": "Tapfiliate",
+      "status": "active",
+      "entity_slug": "safepal",
+      "store": {
+        "label": "SafePal official store",
+        "url": "https://www.safepal.com/store?ref=y2ixmgq"
+      },
+      "products": [
+        {
+          "product_slug": "safepal-s1",
+          "label": "Buy SafePal S1 at the official store",
+          "url": "https://www.safepal.com/store/s1?ref=y2ixmgq"
+        },
+        {
+          "product_slug": "safepal-s1-pro",
+          "label": "Buy SafePal S1 Pro at the official store",
+          "url": "https://www.safepal.com/store/s1pro?ref=y2ixmgq"
+        },
+        {
+          "product_slug": "safepal-x1",
+          "label": "Buy SafePal X1 at the official store",
+          "url": "https://www.safepal.com/store/x1?ref=y2ixmgq"
+        }
+      ]
+    },
+    {
+      "id": "trezor",
+      "provider_name": "Trezor",
+      "network": "Trezor Affiliate Program",
+      "status": "pending_review",
+      "entity_slug": "trezor",
+      "store": null,
+      "products": []
+    },
+    {
+      "id": "ledger",
+      "provider_name": "Ledger",
+      "network": "Impact",
+      "status": "not_applied",
+      "entity_slug": "ledger",
+      "store": null,
+      "products": []
+    }
+  ]
+}
