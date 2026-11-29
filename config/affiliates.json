@@ -45,11 +45,40 @@
     {
       "id": "ledger",
       "provider_name": "Ledger",
-      "network": "Impact",
-      "status": "not_applied",
+      "network": "Ledger Affiliate Program",
+      "status": "active",
       "entity_slug": "ledger",
-      "store": null,
-      "products": []
+      "store": {
+        "label": "Ledger official store",
+        "url": "https://shop.ledger.com/?r=3f37812d91ea"
+      },
+      "products": [
+        {
+          "product_slug": "ledger-flex",
+          "label": "Buy Ledger Flex at the official store",
+          "url": "https://shop.ledger.com/products/ledger-flex?r=3f37812d91ea"
+        },
+        {
+          "product_slug": "ledger-nano-gen5",
+          "label": "Buy Ledger Nano Gen5 at the official store",
+          "url": "https://shop.ledger.com/products/ledger-nano-gen5?r=3f37812d91ea"
+        },
+        {
+          "product_slug": "ledger-nano-s-plus",
+          "label": "Buy Ledger Nano S Plus at the official store",
+          "url": "https://shop.ledger.com/products/ledger-nano-s-plus?r=3f37812d91ea"
+        },
+        {
+          "product_slug": "ledger-nano-x",
+          "label": "Buy Ledger Nano X at the official store",
+          "url": "https://shop.ledger.com/products/ledger-nano-x?r=3f37812d91ea"
+        },
+        {
+          "product_slug": "ledger-stax",
+          "label": "Buy Ledger Stax at the official store",
+          "url": "https://shop.ledger.com/products/ledger-stax?r=3f37812d91ea"
+        }
+      ]
     }
   ]
 }
