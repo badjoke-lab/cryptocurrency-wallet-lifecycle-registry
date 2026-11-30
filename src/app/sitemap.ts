@@ -10,7 +10,7 @@ function toLastModified(date: string): Date | undefined {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ['', '/hardware', '/software', '/incidents', '/compare', '/stats', '/methodology', '/about', '/support']
+  const paths = ['', '/hardware', '/hardware/support-status', '/software', '/incidents', '/compare', '/stats', '/methodology', '/about', '/support']
   return [
     ...paths.map((path) => ({ url: `${SITE_URL}${path}/` })),
     ...entities.map((entity) => {
