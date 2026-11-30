@@ -63,14 +63,18 @@ CI fails only on structural coverage failures such as a canonical entity with ze
 ```text
 /
 /hardware/
+/hardware/support-status/
 /software/
 /incidents/
+/stats/
 /wallet/[slug]/
 /product/[slug]/
 /methodology/
 /about/
 /support/
 ```
+
+The [statistics page](https://wlr.badjoke-lab.com/stats/) summarizes registry coverage, and the [hardware support status page](https://wlr.badjoke-lab.com/hardware/support-status/) lists every recorded hardware device by maker, with its sales and support state, end-of-sale devices, and recorded successors.
 
 ## Validation
 
