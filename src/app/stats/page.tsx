@@ -101,7 +101,7 @@ export default function StatsPage() {
       </section>
 
       <section className="stats-section">
-        <div className="section-heading"><div><p className="eyebrow">Product records</p><h2>Product and support coverage</h2></div><p>Support and sales states remain product-specific.</p></div>
+        <div className="section-heading"><div><p className="eyebrow">Product records</p><h2>Product and support coverage</h2></div><p>Support and sales states remain product-specific. For hardware devices, see the <a href="/hardware/support-status/">sales &amp; support status by maker</a> view.</p></div>
         <div className="stats-grid-2">
           <Distribution title="Product type" rows={stats.products.product_type} />
           <Distribution title="Product status" rows={stats.products.status} />
