@@ -28,6 +28,7 @@ const PROJECT_NETWORK=[
   {id:'mag',name:'Minted & Gone',href:'https://mag.badjoke-lab.com/',description:'Historical archive of NFT marketplaces.'},
   {id:'wlr',name:'Wallet Lifecycle Registry',href:'https://wlr.badjoke-lab.com/',description:'Evidence-backed historical registry of cryptocurrency wallets and products.'},
   {id:'cclr',name:'Crypto Card Lifecycle Registry',href:'https://cclr.badjoke-lab.com/',description:'Historical registry of crypto card programs and their underlying payment infrastructure.'},
+  {id:'crn',name:'Crypto Registry Network',href:'https://bsky.app/profile/cryptoregnet.bsky.social',description:'Network updates on Bluesky.'},
 ] as const
 
 const websiteJsonLd={
