@@ -4144,5 +4144,31 @@
     "confidence": "high",
     "last_verified_at": "2026-11-18",
     "notes": "Eligible U.S. residents aged 18 or older with a compatible Android 13+ Galaxy device and Samsung Account; New York residents are excluded according to Samsung's FAQ. Sui was announced as an infrastructure partner; live Sui availability is not established by the reviewed Solana launch notice. A maintenance commitment is not established."
+  },
+  {
+    "id": "wlr_prod_000164",
+    "entity_id": "wlr_ent_000110",
+    "slug": "suiball",
+    "product_name": "SuiBall",
+    "aliases": [],
+    "product_type": "hardware_device",
+    "status": "discontinued",
+    "sales_status": "end_of_sale",
+    "support_status": "ended",
+    "launch_date": "2025-10",
+    "launch_date_precision": "month",
+    "discontinued_date": "2026-11-11",
+    "sales_end_date": "2026-11-11",
+    "platform": [
+      "hardware"
+    ],
+    "official_url": "https://suiball.com/",
+    "source_code_url": null,
+    "custody_model": "self_custody",
+    "key_management_model": "device_held_seed",
+    "summary": "Sui-native hardware signing device with native Sui and Bitcoin support, clear signing, and Slush wallet integration, sold only by pre-order at USD 149 against a USD 229 list price. Development finished and manufacturing began, but the project was cancelled before the first batch shipped.",
+    "confidence": "high",
+    "last_verified_at": "2026-12-04",
+    "notes": "No units were delivered to customers. First shipments were postponed on 2026-10-21 for additional independent security audits and were never resumed; the sales end date is the 2026-11-11 shutdown announcement, after which pre-orders were refunded rather than fulfilled."
   }
 ]
