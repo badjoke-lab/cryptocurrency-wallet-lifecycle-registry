@@ -5739,5 +5739,35 @@
       "other"
     ],
     "notes": "No device ever shipped, so no user keys or wallet funds were ever held by the product; the only customer money involved was pre-order payments, refunded in USDC. Credit-card buyers had to respond to the team's email with a Sui address to receive their refund. The on-chain refund completion reported on 2026-11-16 is supported by the team's own update as reported by ChainCatcher; the credit-card refund round was still in progress at that time."
+  },
+  {
+    "id": "wlr_ev_000294",
+    "entity_id": "wlr_ent_000103",
+    "product_id": "wlr_prod_000152",
+    "affected_product_ids": [
+      "wlr_prod_000152"
+    ],
+    "event_type": "vulnerability_disclosed",
+    "event_date": "2026-09-09",
+    "event_date_basis": "disclosure",
+    "title": "Wallet-generation entropy defect identified as XRPH Wallet drain root cause",
+    "description": "XRP Healthcare published developer findings identifying a reproducible defect in XRPH Wallet's app-specific wallet-generation flow: improperly formatted app-generated entropy was passed into the XRPL key-generation path, sharply reducing the effective private-key search space and making offline reconstruction computationally feasible. Independent public forensic review reproduced the weak app-created wallet-generation mechanics and measured the effective search space at roughly 2^46.",
+    "confidence": "high",
+    "impact_level": "critical",
+    "security_scope": "seed_generation",
+    "funds_affected": "yes",
+    "event_status_effect": "limited",
+    "is_major_event": true,
+    "affected_components": [
+      "wallet generation",
+      "padlock-to-entropy conversion",
+      "XRPL key generation"
+    ],
+    "user_actions_required": [
+      "move_funds",
+      "rotate_seed",
+      "monitor"
+    ],
+    "notes": "The vendor's published root-cause finding and independent reproduction support the weak-entropy mechanism. This event is deliberately separate from wlr_ev_000246: observed seed transmission in staking/unstaking and other backend-connected flows remains a material architecture finding, but is not required to explain the full 4,010-victim population. The record does not infer who exploited the weakness, the attacker's hardware, or an exact key-discovery timeline."
   }
 ]
