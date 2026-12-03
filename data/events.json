@@ -5699,5 +5699,45 @@
       "monitor"
     ],
     "notes": "This event records the post-incident follow-up only; the underlying private-key exposure is recorded in wlr_ev_000290. The recovery lookup shows status only and is not a payout or return confirmation. Third-party loss estimates remain unofficial; as of November 28 neither Web3Auth nor Keplr has published a final loss figure, a confirmed victim count, or a return schedule."
+  },
+  {
+    "id": "wlr_ev_000292",
+    "entity_id": "wlr_ent_000110",
+    "product_id": "wlr_prod_000164",
+    "affected_product_ids": [
+      "wlr_prod_000164"
+    ],
+    "event_type": "product_announced",
+    "event_date": "2025-10-02",
+    "event_date_basis": "announcement",
+    "title": "Citadel Wallet unveils SuiBall at SuiFest and opens pre-orders",
+    "description": "Citadel Wallet announced SuiBall, presented as the first Sui-native hardware wallet, during a live reveal at SuiFest in Singapore, and opened pre-orders on suiball.com at USD 149 against a USD 229 list price. The device was specified with native Sui asset and Bitcoin support, clear signing, and integration with the Slush wallet. The Sui Foundation also announced the device on its blog on 2025-10-01.",
+    "confidence": "high",
+    "event_status_effect": "none",
+    "is_major_event": true,
+    "notes": "This records the announcement and pre-order opening only. No retail release or shipment had occurred at this point."
+  },
+  {
+    "id": "wlr_ev_000293",
+    "entity_id": "wlr_ent_000110",
+    "product_id": "wlr_prod_000164",
+    "affected_product_ids": [
+      "wlr_prod_000164"
+    ],
+    "event_type": "discontinued",
+    "event_date": "2026-11-11",
+    "event_date_basis": "announcement",
+    "title": "Suiball shuts down before first shipment; all pre-orders refunded in USDC",
+    "description": "Suiball announced it would shut down before shipping any device and refund every pre-order in USDC. The team said the Sui Foundation had decided that backing a hardware wallet project carried too much risk after a wave of industry hardware wallet attacks; the Foundation had not publicly confirmed that account. The device had completed development and entered manufacturing, and first shipments had been postponed on 2026-10-21 for additional security audits. On-chain pre-orders, about 80 percent of orders, were to be refunded automatically to the wallets holding the soulbound pre-order NFTs, while credit-card buyers were asked by email to provide a Sui address. The project stated it would officially close once all refunds were complete. On 2026-11-16 the team reported that on-chain refunds were complete, with 359,071 USDC sent to 2,193 wallets, and that credit-card refunds were in progress.",
+    "confidence": "high",
+    "impact_level": "high",
+    "security_scope": "none",
+    "funds_affected": "unknown",
+    "event_status_effect": "discontinued",
+    "is_major_event": true,
+    "user_actions_required": [
+      "other"
+    ],
+    "notes": "No device ever shipped, so no user keys or wallet funds were ever held by the product; the only customer money involved was pre-order payments, refunded in USDC. Credit-card buyers had to respond to the team's email with a Sui address to receive their refund. The on-chain refund completion reported on 2026-11-16 is supported by the team's own update as reported by ChainCatcher; the credit-card refund round was still in progress at that time."
   }
 ]

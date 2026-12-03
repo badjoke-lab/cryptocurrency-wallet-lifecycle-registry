@@ -1,11 +1,11 @@
 {
   "canonical_only": true,
-  "last_verified_at": "2026-11-18",
+  "last_verified_at": "2026-12-04",
   "object_type": "record_index",
-  "record_count": 272,
+  "record_count": 274,
   "record_counts": {
-    "products": 163,
-    "wallets": 109
+    "products": 164,
+    "wallets": 110
   },
   "records": [
     {
@@ -1965,6 +1965,18 @@
       "status": "active"
     },
     {
+      "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000164",
+      "human_url": "https://wlr.badjoke-lab.com/product/suiball/",
+      "machine_url": "https://wlr.badjoke-lab.com/data/series/records/product--suiball.json",
+      "name": "SuiBall",
+      "native_machine_url": "https://wlr.badjoke-lab.com/data/products/suiball.json",
+      "native_record_id": "wlr_prod_000164",
+      "native_record_type": "wlr.product-record.v1",
+      "series_slug": "product--suiball",
+      "slug": "suiball",
+      "status": "discontinued"
+    },
+    {
       "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000001",
       "human_url": "https://wlr.badjoke-lab.com/wallet/trezor/",
       "machine_url": "https://wlr.badjoke-lab.com/data/series/records/wallet--trezor.json",
@@ -3271,6 +3283,18 @@
       "series_slug": "wallet--samsung-wallet",
       "slug": "samsung-wallet",
       "status": "active"
+    },
+    {
+      "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000110",
+      "human_url": "https://wlr.badjoke-lab.com/wallet/suiball/",
+      "machine_url": "https://wlr.badjoke-lab.com/data/series/records/wallet--suiball.json",
+      "name": "Suiball",
+      "native_machine_url": "https://wlr.badjoke-lab.com/data/wallets/suiball.json",
+      "native_record_id": "wlr_ent_000110",
+      "native_record_type": "wlr.wallet-record.v1",
+      "series_slug": "wallet--suiball",
+      "slug": "suiball",
+      "status": "discontinued"
     }
   ],
   "registry_id": "cryptocurrency-wallet-lifecycle-registry",

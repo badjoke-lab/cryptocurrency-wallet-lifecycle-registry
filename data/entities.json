@@ -2487,5 +2487,26 @@
     "confidence": "high",
     "last_verified_at": "2026-11-18",
     "notes": "The launch date refers to the wider Samsung Wallet platform. WLR custody classification is limited to its native Stablecoin Account, not the distinct Samsung Blockchain Wallet, external linked accounts, or non-crypto functions. Samsung Wallet integrated with Samsung Blockchain Wallet in 2022; this does not establish a merger or shared custody model."
+  },
+  {
+    "id": "wlr_ent_000110",
+    "slug": "suiball",
+    "canonical_name": "Suiball",
+    "aliases": [
+      "SuiBall"
+    ],
+    "wallet_type": "hardware",
+    "status": "discontinued",
+    "summary": "Sui-native hardware wallet developed by Citadel Wallet. Unveiled at SuiFest in October 2025 and offered only through pre-orders, the device completed development and entered manufacturing but was shut down in November 2026 before any unit shipped; all pre-orders were refunded in USDC.",
+    "developer_or_company": "Citadel Wallet",
+    "launch_date": "2025-10",
+    "launch_date_precision": "month",
+    "official_url": "https://suiball.com/",
+    "official_domain": "suiball.com",
+    "source_code_urls": [],
+    "custody_model": "self_custody",
+    "confidence": "high",
+    "last_verified_at": "2026-12-04",
+    "notes": "This entity covers the Suiball device project only. The device was never released or shipped to customers and must not be described as a retail product that reached the market. Citadel Wallet is the developer named in the project's launch release and in its refund correspondence (info@citadelwallet.io)."
   }
 ]

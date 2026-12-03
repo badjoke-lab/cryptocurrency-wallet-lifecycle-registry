@@ -1,0 +1,181 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "current_vendor": null,
+      "custody_model": "self_custody",
+      "open_source_status": null,
+      "product_ids": [
+        "wlr_prod_000164"
+      ],
+      "status": "discontinued",
+      "wallet_type": "hardware",
+      "website_status": null
+    },
+    "status": "discontinued"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000164"
+        ],
+        "confidence": "high",
+        "description": "Citadel Wallet announced SuiBall, presented as the first Sui-native hardware wallet, during a live reveal at SuiFest in Singapore, and opened pre-orders on suiball.com at USD 149 against a USD 229 list price. The device was specified with native Sui asset and Bitcoin support, clear signing, and integration with the Slush wallet. The Sui Foundation also announced the device on its blog on 2025-10-01.",
+        "entity_id": "wlr_ent_000110",
+        "event_date": "2025-10-02",
+        "event_date_basis": "announcement",
+        "event_status_effect": "none",
+        "event_type": "product_announced",
+        "id": "wlr_ev_000292",
+        "is_major_event": true,
+        "notes": "This records the announcement and pre-order opening only. No retail release or shipment had occurred at this point.",
+        "product_id": "wlr_prod_000164",
+        "title": "Citadel Wallet unveils SuiBall at SuiFest and opens pre-orders"
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000164"
+        ],
+        "confidence": "high",
+        "description": "Suiball announced it would shut down before shipping any device and refund every pre-order in USDC. The team said the Sui Foundation had decided that backing a hardware wallet project carried too much risk after a wave of industry hardware wallet attacks; the Foundation had not publicly confirmed that account. The device had completed development and entered manufacturing, and first shipments had been postponed on 2026-10-21 for additional security audits. On-chain pre-orders, about 80 percent of orders, were to be refunded automatically to the wallets holding the soulbound pre-order NFTs, while credit-card buyers were asked by email to provide a Sui address. The project stated it would officially close once all refunds were complete. On 2026-11-16 the team reported that on-chain refunds were complete, with 359,071 USDC sent to 2,193 wallets, and that credit-card refunds were in progress.",
+        "entity_id": "wlr_ent_000110",
+        "event_date": "2026-11-11",
+        "event_date_basis": "announcement",
+        "event_status_effect": "discontinued",
+        "event_type": "discontinued",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000293",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "No device ever shipped, so no user keys or wallet funds were ever held by the product; the only customer money involved was pre-order payments, refunded in USDC. Credit-card buyers had to respond to the team's email with a Sui address to receive their refund. The on-chain refund completion reported on 2026-11-16 is supported by the team's own update as reported by ChainCatcher; the credit-card refund round was still in progress at that time.",
+        "product_id": "wlr_prod_000164",
+        "security_scope": "none",
+        "title": "Suiball shuts down before first shipment; all pre-orders refunded in USDC",
+        "user_actions_required": [
+          "other"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-04",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000110",
+        "event_id": "wlr_ev_000292",
+        "id": "wlr_src_000614",
+        "is_primary": true,
+        "notes": "Citadel Wallet's launch release distributed via Chainwire and republished verbatim by CoinMarketCap. It records the SuiFest reveal, pre-orders live on suiball.com, the USD 149 pre-order price against a USD 229 list price, native Sui and Bitcoin support, clear signing and Slush integration.",
+        "product_id": "wlr_prod_000164",
+        "published_at": "2025-10-02",
+        "publisher": "Citadel Wallet",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Citadel Wallet launches SuiBall, the first Sui-native hardware wallet (Chainwire release)",
+        "url": "https://coinmarketcap.com/community/articles/68ddf9c49a1d3510dedea8dc/"
+      },
+      {
+        "accessed_at": "2026-12-04",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000110",
+        "event_id": "wlr_ev_000293",
+        "id": "wlr_src_000615",
+        "is_primary": true,
+        "notes": "The official product website states that the Suiball team decided to shut down the project and will fully refund all pre-ordered users before sunsetting, and links to the full announcement on the project's official X account. Page content verified on the access date; the notice itself is undated.",
+        "product_id": "wlr_prod_000164",
+        "published_at": null,
+        "publisher": "Suiball",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Suiball will sunset following refunds",
+        "url": "https://suiball.com/"
+      },
+      {
+        "accessed_at": "2026-12-04",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000110",
+        "event_id": "wlr_ev_000293",
+        "id": "wlr_src_000616",
+        "is_primary": true,
+        "notes": "Exact first-party announcement URL, linked from the official website. Posted 2026-11-10 17:00 PT (2026-11-11 01:00 UTC). It states the Sui Foundation risk decision as the reason, sets out the two USDC refund routes, warns that the team will never request seed phrases or payments, names info@citadelwallet.io as the only refund contact, and states the project will officially close once refunds are complete.",
+        "product_id": "wlr_prod_000164",
+        "published_at": "2026-11-11",
+        "publisher": "Suiball",
+        "reliability": "high",
+        "source_type": "official_social",
+        "title": "Suiball refund announcement (shutdown and USDC pre-order refunds)",
+        "url": "https://x.com/suiballO/status/2120320606965248365"
+      },
+      {
+        "accessed_at": "2026-12-04",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000110",
+        "event_id": "wlr_ev_000293",
+        "id": "wlr_src_000617",
+        "is_primary": false,
+        "notes": "Contemporaneous reporting corroborating the shutdown announcement, the October shipment pause for security audits, and the refund mechanics.",
+        "product_id": "wlr_prod_000164",
+        "published_at": "2026-11-11",
+        "publisher": "The Crypto Times",
+        "reliability": "medium",
+        "source_type": "news_article",
+        "title": "Sui Hardware Wallet Suiball Shuts Down Before Launch, Refunds All Pre-Orders in USDC",
+        "url": "https://www.cryptotimes.io/2026/11/11/sui-hardware-wallet-suiball-shuts-down-before-launch-refunds-all-pre-orders-in-usdc"
+      },
+      {
+        "accessed_at": "2026-12-04",
+        "claim_scope": "status",
+        "entity_id": "wlr_ent_000110",
+        "event_id": "wlr_ev_000293",
+        "id": "wlr_src_000618",
+        "is_primary": false,
+        "notes": "Reports the team's 2026-11-16 refund update: all on-chain pre-order holders refunded in full, 359,071 USDC sent to 2,193 wallets with transactions verifiable on Suiscan, and credit-card refunds in progress.",
+        "product_id": "wlr_prod_000164",
+        "published_at": "2026-11-16",
+        "publisher": "ChainCatcher",
+        "reliability": "medium",
+        "source_type": "news_article",
+        "title": "Hardware wallet Suiball: On-chain pre-order has been refunded 359,071 USDC",
+        "url": "https://www.chaincatcher.com/en/article/2305131"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000110",
+  "identity": {
+    "aliases": [
+      "SuiBall"
+    ],
+    "name": "Suiball"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/wallets/suiball.json",
+    "relationship_boundary": "wallet-to-product links are preserved as native product_ids but are not emitted as typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_ent_000110",
+    "native_record_type": "wlr.wallet-record.v1",
+    "slug": "suiball"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/wallet/suiball/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/wallet--suiball.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/wallets/suiball.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-12-04"
+  }
+}
