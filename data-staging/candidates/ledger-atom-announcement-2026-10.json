@@ -1,0 +1,62 @@
+{
+  "bundle_version": "1.0.0",
+  "candidate_id": "wlr_cand_ledger-atom-announcement-2026-10",
+  "title": "Ledger Atom announcement and reservation-only status",
+  "review_state": "review_ready",
+  "notes": "Entity-level announcement candidate only. Canonical product status has no announced/pre-release value in current data; do not create an active/on-sale product or set a launch date. Ledger describes Atom as a broader security and privacy device. Assess product scope and classification before any product promotion. No affiliate links.",
+  "records": {
+    "entities": [],
+    "products": [],
+    "events": [
+      {
+        "id": "wlr_ev_951204",
+        "entity_id": "wlr_ent_000002",
+        "product_id": null,
+        "affected_product_ids": [],
+        "event_type": "product_announced",
+        "event_date": "2026-10-15",
+        "event_date_basis": "announcement",
+        "title": "Ledger introduces Ledger Atom security and privacy device",
+        "description": "Ledger announced Atom at Ledger Op3n 2026 as a device combining everyday apps with hardware-backed approval of sensitive actions. Its reservation notice states it remains in development, reservations are not purchases of finished devices, and estimated delivery is summer 2027, subject to change.",
+        "confidence": "high",
+        "event_status_effect": "none",
+        "is_major_event": true,
+        "notes": "Announcement only; no commercial release or shipment established as of 2026-12-04. No change to existing Ledger product statuses."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "wlr_src_951204",
+        "entity_id": "wlr_ent_000002",
+        "product_id": null,
+        "event_id": "wlr_ev_951204",
+        "source_type": "official_blog",
+        "title": "Ledger Atom: The Device Built to Protect Everything You Value",
+        "url": "https://www.ledger.com/blog-introducing-ledger-atom",
+        "publisher": "Ledger",
+        "published_at": "2026-10-15",
+        "accessed_at": "2026-12-04",
+        "reliability": "high",
+        "claim_scope": "event",
+        "is_primary": true,
+        "notes": "First-party announcement dated October 15, 2026."
+      },
+      {
+        "id": "wlr_src_951205",
+        "entity_id": "wlr_ent_000002",
+        "product_id": null,
+        "event_id": "wlr_ev_951204",
+        "source_type": "official_statement",
+        "title": "Legal notice: Ledger Atom reservation",
+        "url": "https://shop.ledger.com/pages/ledger-atom-legal-notice",
+        "publisher": "Ledger",
+        "published_at": null,
+        "accessed_at": "2026-12-04",
+        "reliability": "high",
+        "claim_scope": "status",
+        "is_primary": true,
+        "notes": "Official reservation terms explicitly distinguish reservation from purchase of a finished product and state estimated delivery in summer 2027."
+      }
+    ]
+  }
+}
