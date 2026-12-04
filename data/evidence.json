@@ -10527,5 +10527,37 @@
     "claim_scope": "status",
     "is_primary": false,
     "notes": "Reports the team's 2026-11-16 refund update: all on-chain pre-order holders refunded in full, 359,071 USDC sent to 2,193 wallets with transactions verifiable on Suiscan, and credit-card refunds in progress."
+  },
+  {
+    "id": "wlr_src_000619",
+    "entity_id": "wlr_ent_000103",
+    "product_id": "wlr_prod_000152",
+    "event_id": "wlr_ev_000294",
+    "source_type": "official_security_advisory",
+    "title": "XRPH Wallet Root-Cause Technical Report - Developer Findings",
+    "url": "https://xrphtoken.com/XRPH%20Wallet%20Root-Cause%20Technical%20Report%20-%20Developer%20Findings.pdf",
+    "publisher": "XRP Healthcare",
+    "published_at": "2026-09-09",
+    "accessed_at": "2026-09-11",
+    "reliability": "high",
+    "claim_scope": "vulnerability",
+    "is_primary": true,
+    "notes": "First-party developer root-cause report. XRP Healthcare's accompanying public statement says the team identified and reproduced improperly formatted entropy entering the XRPL key-generation function, reducing the effective keyspace and making offline private-key reconstruction feasible."
+  },
+  {
+    "id": "wlr_src_000620",
+    "entity_id": "wlr_ent_000103",
+    "product_id": "wlr_prod_000152",
+    "event_id": "wlr_ev_000294",
+    "source_type": "security_research",
+    "title": "XRPH Wallet Incident: Public Forensics Report",
+    "url": "https://xrpl.social/xrph/",
+    "publisher": "xrpl.social / Daniel Keller",
+    "published_at": null,
+    "accessed_at": "2026-09-11",
+    "reliability": "high",
+    "claim_scope": "vulnerability",
+    "is_primary": true,
+    "notes": "Independent public forensic review reproduces the app-specific createNewPadlock -> Wallet.fromEntropy(string) weakness, explains the string-coercion failure, estimates an effective search space of about 2^46.05, and separately preserves the backend seed-exposure finding without treating it as necessary to explain all victims."
   }
 ]
