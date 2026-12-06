@@ -5769,5 +5769,45 @@
       "monitor"
     ],
     "notes": "The vendor's published root-cause finding and independent reproduction support the weak-entropy mechanism. This event is deliberately separate from wlr_ev_000246: observed seed transmission in staking/unstaking and other backend-connected flows remains a material architecture finding, but is not required to explain the full 4,010-victim population. The record does not infer who exploited the weakness, the attacker's hardware, or an exact key-discovery timeline."
+  },
+  {
+    "id": "wlr_ev_000295",
+    "entity_id": "wlr_ent_000037",
+    "product_id": "wlr_prod_000165",
+    "affected_product_ids": [
+      "wlr_prod_000165"
+    ],
+    "event_type": "product_released",
+    "event_date": "2026-10-08",
+    "event_date_basis": "release",
+    "title": "OneKey launched OneKey Pro 2 flagship hardware wallet",
+    "description": "OneKey introduced OneKey Pro 2 on 2026-10-08 at USD 299 and announced availability starting that day through its official store and authorized channels. The device uses safeOS 2 with an on-device multi-chain portfolio view, a 3.54-inch AMOLED touchscreen, four EAL6+ secure elements, fingerprint unlock, wireless charging, and camera-based Air-Gap QR signing.",
+    "confidence": "high",
+    "impact_level": "medium",
+    "security_scope": "none",
+    "funds_affected": "unknown",
+    "event_status_effect": "active",
+    "is_major_event": true,
+    "notes": "Apple Find My and NFC tap-to-authenticate were announced as upcoming OTA features, not launch-day capabilities. OneKey positions Pro 2 as the successor to the first-generation OneKey Pro."
+  },
+  {
+    "id": "wlr_ev_000296",
+    "entity_id": "wlr_ent_000037",
+    "product_id": "wlr_prod_000166",
+    "affected_product_ids": [
+      "wlr_prod_000166"
+    ],
+    "event_type": "product_released",
+    "event_date": "2026-11-09",
+    "event_date_basis": "release",
+    "title": "OneKey launched OneKey Neo hardware wallet",
+    "description": "OneKey introduced OneKey Neo on 2026-11-09 at USD 179 and announced availability that day through its official store and authorized channels. Neo shares the Pro 2 display and safeOS 2 architecture with two EAL6+ secure elements, PIN unlock, wireless charging, and Bluetooth, USB-C, and NFC connectivity, positioned as a lighter everyday model below the flagship.",
+    "confidence": "high",
+    "impact_level": "medium",
+    "security_scope": "none",
+    "funds_affected": "unknown",
+    "event_status_effect": "active",
+    "is_major_event": true,
+    "notes": "Neo has no camera, so it does not offer the Pro 2 camera-based Air-Gap QR signing. NFC tap-to-authenticate and offline TOTP were announced as upcoming OTA features."
   }
 ]

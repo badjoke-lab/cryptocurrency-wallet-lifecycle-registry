@@ -2302,7 +2302,7 @@
     "product_name": "OneKey Pro",
     "product_type": "hardware_device",
     "status": "active",
-    "sales_status": "on_sale",
+    "sales_status": "end_of_sale",
     "support_status": "supported",
     "launch_date": null,
     "platform": null,
@@ -2310,10 +2310,14 @@
     "source_code_url": null,
     "custody_model": "self_custody",
     "key_management_model": "hardware_secure_elements",
-    "summary": "Current premium OneKey hardware wallet with touchscreen, secure elements and multiple signing/connectivity modes.",
+    "summary": "First-generation premium OneKey hardware wallet with touchscreen, secure elements and multiple signing/connectivity modes. OneKey lists it as discontinued, with only remaining stock sold and some regions already sold out; existing devices remain usable.",
     "confidence": "high",
-    "last_verified_at": "2026-08-25",
-    "notes": "Current first-party product material establishes an active purchasable OneKey Pro; initial product launch date remains unresolved."
+    "last_verified_at": "2026-12-07",
+    "notes": "OneKey's product-lineup help article (updated 2026-12-03) lists OneKey Pro (first generation) as discontinued, states that only remaining stock is sold, and recommends its successor OneKey Pro 2. No discontinuation effective date is published there, so no sales_end_date is recorded. Support is not recorded as ended: OneKey states an owned device can still be used as normal, and its firmware log included 2026 releases. Initial product launch date remains unresolved.",
+    "aliases": [
+      "OneKey Pro 1"
+    ],
+    "successor_product_id": "wlr_prod_000165"
   },
   {
     "id": "wlr_prod_000087",
@@ -4170,5 +4174,57 @@
     "confidence": "high",
     "last_verified_at": "2026-12-04",
     "notes": "No units were delivered to customers. First shipments were postponed on 2026-10-21 for additional independent security audits and were never resumed; the sales end date is the 2026-11-11 shutdown announcement, after which pre-orders were refunded rather than fulfilled."
+  },
+  {
+    "id": "wlr_prod_000165",
+    "entity_id": "wlr_ent_000037",
+    "slug": "onekey-pro-2",
+    "product_name": "OneKey Pro 2",
+    "aliases": [],
+    "product_type": "hardware_device",
+    "status": "active",
+    "sales_status": "on_sale",
+    "support_status": "supported",
+    "launch_date": "2026-10-08",
+    "launch_date_precision": "day",
+    "platform": [
+      "hardware"
+    ],
+    "official_url": "https://onekey.so/products/buy-onekey-pro-2/",
+    "source_code_url": null,
+    "custody_model": "self_custody",
+    "key_management_model": "hardware_secure_elements",
+    "summary": "Flagship OneKey hardware wallet launched 2026-10-08 at USD 299, with a 3.54-inch AMOLED touchscreen, safeOS 2 with on-device portfolio view, four EAL6+ secure elements, fingerprint unlock, wireless charging, IP56 rating, and camera-based Air-Gap QR signing.",
+    "predecessor_product_id": "wlr_prod_000086",
+    "successor_product_id": null,
+    "confidence": "high",
+    "last_verified_at": "2026-12-07",
+    "notes": "OneKey announced availability from 2026-10-08 through its official store and authorized channels, bundled with a SeedCard, folio case, and six months of OneKey App Prime. Apple Find My and NFC tap-to-authenticate were announced as upcoming OTA features at launch, so they are not recorded as launch-day capabilities. OneKey's help center stated on 2026-11-17 that safeOS 2 was not yet open source, despite launch material describing open-source code; this record does not canonicalize safeOS 2 as open source."
+  },
+  {
+    "id": "wlr_prod_000166",
+    "entity_id": "wlr_ent_000037",
+    "slug": "onekey-neo",
+    "product_name": "OneKey Neo",
+    "aliases": [],
+    "product_type": "hardware_device",
+    "status": "active",
+    "sales_status": "on_sale",
+    "support_status": "supported",
+    "launch_date": "2026-11-09",
+    "launch_date_precision": "day",
+    "platform": [
+      "hardware"
+    ],
+    "official_url": "https://onekey.so/products/buy-onekey-neo/",
+    "source_code_url": null,
+    "custody_model": "self_custody",
+    "key_management_model": "hardware_secure_elements",
+    "summary": "Everyday OneKey hardware wallet launched 2026-11-09 at USD 179, sharing the Pro 2 architecture: 3.54-inch AMOLED touchscreen, safeOS 2 with on-device portfolio view, two EAL6+ secure elements, PIN unlock, wireless charging, IP56 rating, and Bluetooth, USB-C, and NFC connectivity without a camera for Air-Gap signing.",
+    "predecessor_product_id": null,
+    "successor_product_id": null,
+    "confidence": "high",
+    "last_verified_at": "2026-12-07",
+    "notes": "OneKey announced availability from 2026-11-09 in four colorways through its official store and authorized channels; the SeedCard backup card is sold separately for Neo. NFC tap-to-authenticate and offline TOTP were announced as upcoming OTA features. OneKey's help center stated on 2026-11-17 that safeOS 2 was not yet open source, despite launch material describing open-source code; this record does not canonicalize safeOS 2 as open source."
   }
 ]

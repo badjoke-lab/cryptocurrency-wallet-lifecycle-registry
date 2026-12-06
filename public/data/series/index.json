@@ -1,10 +1,10 @@
 {
   "canonical_only": true,
-  "last_verified_at": "2026-12-04",
+  "last_verified_at": "2026-12-07",
   "object_type": "record_index",
-  "record_count": 274,
+  "record_count": 276,
   "record_counts": {
-    "products": 164,
+    "products": 166,
     "wallets": 110
   },
   "records": [
@@ -1975,6 +1975,30 @@
       "series_slug": "product--suiball",
       "slug": "suiball",
       "status": "discontinued"
+    },
+    {
+      "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000165",
+      "human_url": "https://wlr.badjoke-lab.com/product/onekey-pro-2/",
+      "machine_url": "https://wlr.badjoke-lab.com/data/series/records/product--onekey-pro-2.json",
+      "name": "OneKey Pro 2",
+      "native_machine_url": "https://wlr.badjoke-lab.com/data/products/onekey-pro-2.json",
+      "native_record_id": "wlr_prod_000165",
+      "native_record_type": "wlr.product-record.v1",
+      "series_slug": "product--onekey-pro-2",
+      "slug": "onekey-pro-2",
+      "status": "active"
+    },
+    {
+      "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000166",
+      "human_url": "https://wlr.badjoke-lab.com/product/onekey-neo/",
+      "machine_url": "https://wlr.badjoke-lab.com/data/series/records/product--onekey-neo.json",
+      "name": "OneKey Neo",
+      "native_machine_url": "https://wlr.badjoke-lab.com/data/products/onekey-neo.json",
+      "native_record_id": "wlr_prod_000166",
+      "native_record_type": "wlr.product-record.v1",
+      "series_slug": "product--onekey-neo",
+      "slug": "onekey-neo",
+      "status": "active"
     },
     {
       "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000001",

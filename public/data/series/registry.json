@@ -24,10 +24,10 @@
   "record_counts": {
     "native": {
       "entities": 110,
-      "events": 291,
-      "evidence": 617,
-      "product_records": 164,
-      "products": 164,
+      "events": 293,
+      "evidence": 622,
+      "product_records": 166,
+      "products": 166,
       "wallet_records": 110
     },
     "primary_records": 110,
@@ -67,6 +67,6 @@
   },
   "series_schema_version": "1.0.0",
   "verification": {
-    "last_verified_at": "2026-12-04"
+    "last_verified_at": "2026-12-07"
   }
 }

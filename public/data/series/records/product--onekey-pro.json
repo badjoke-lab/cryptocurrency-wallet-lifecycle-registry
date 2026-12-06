@@ -13,9 +13,9 @@
       },
       "predecessor_product_id": null,
       "product_type": "hardware_device",
-      "sales_status": "on_sale",
+      "sales_status": "end_of_sale",
       "status": "active",
-      "successor_product_id": null,
+      "successor_product_id": "wlr_prod_000165",
       "support_status": "supported"
     },
     "status": "active"
@@ -91,12 +91,30 @@
         "source_type": "release_notes",
         "title": "Firmware v4.15.0",
         "url": "https://github.com/OneKeyHQ/firmware-pro/releases/tag/v4.15.0"
+      },
+      {
+        "accessed_at": "2026-12-07",
+        "claim_scope": "sales_status",
+        "entity_id": "wlr_ent_000037",
+        "event_id": null,
+        "id": "wlr_src_000625",
+        "is_primary": true,
+        "notes": "First-party help article updated 2026-12-03 lists OneKey Pro (first generation) as discontinued, states only remaining stock is sold with some regions sold out, recommends successor OneKey Pro 2, and states an owned Pro can still be used as normal. It publishes no discontinuation effective date.",
+        "product_id": "wlr_prod_000086",
+        "published_at": "2026-12-03",
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "OneKey product lineup: what's currently available",
+        "url": "https://help.onekey.so/en/articles/17673493-onekey-product-lineup-what-s-currently-available"
       }
     ]
   },
   "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000086",
   "identity": {
-    "aliases": [],
+    "aliases": [
+      "OneKey Pro 1"
+    ],
     "name": "OneKey Pro"
   },
   "object_type": "record_envelope",
@@ -124,6 +142,6 @@
     "native_machine": "https://wlr.badjoke-lab.com/data/products/onekey-pro.json"
   },
   "verification": {
-    "last_verified_at": "2026-08-25"
+    "last_verified_at": "2026-12-07"
   }
 }

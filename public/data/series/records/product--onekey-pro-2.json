@@ -1,0 +1,117 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "launch_date": "2026-10-08",
+      "launch_date_precision": "day",
+      "parent_entity": {
+        "canonical_name": "OneKey",
+        "id": "wlr_ent_000037",
+        "slug": "onekey",
+        "status": "active",
+        "wallet_type": "hardware"
+      },
+      "predecessor_product_id": "wlr_prod_000086",
+      "product_type": "hardware_device",
+      "sales_status": "on_sale",
+      "status": "active",
+      "successor_product_id": null,
+      "support_status": "supported"
+    },
+    "status": "active"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000165"
+        ],
+        "confidence": "high",
+        "description": "OneKey introduced OneKey Pro 2 on 2026-10-08 at USD 299 and announced availability starting that day through its official store and authorized channels. The device uses safeOS 2 with an on-device multi-chain portfolio view, a 3.54-inch AMOLED touchscreen, four EAL6+ secure elements, fingerprint unlock, wireless charging, and camera-based Air-Gap QR signing.",
+        "entity_id": "wlr_ent_000037",
+        "event_date": "2026-10-08",
+        "event_date_basis": "release",
+        "event_status_effect": "active",
+        "event_type": "product_released",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000295",
+        "impact_level": "medium",
+        "is_major_event": true,
+        "notes": "Apple Find My and NFC tap-to-authenticate were announced as upcoming OTA features, not launch-day capabilities. OneKey positions Pro 2 as the successor to the first-generation OneKey Pro.",
+        "product_id": "wlr_prod_000165",
+        "security_scope": "none",
+        "title": "OneKey launched OneKey Pro 2 flagship hardware wallet"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-07",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000037",
+        "event_id": "wlr_ev_000295",
+        "id": "wlr_src_000621",
+        "is_primary": true,
+        "notes": "First-party launch announcement dated 2026-10-08: Pro 2 introduced at USD 299, available starting that day at the official store and authorized channels, with safeOS 2 on-device portfolio view, 3.54-inch AMOLED touchscreen, four EAL6+ secure elements, fingerprint unlock, wireless charging, and Air-Gap signing. Find My is described as arriving via an upcoming OTA update.",
+        "product_id": "wlr_prod_000165",
+        "published_at": "2026-10-08",
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "OneKey Pro 2: Hardware Wallet with On-Device Portfolio",
+        "url": "https://onekey.so/blog/updates/onekey-pro-2-launch/"
+      },
+      {
+        "accessed_at": "2026-12-07",
+        "claim_scope": "product",
+        "entity_id": "wlr_ent_000037",
+        "event_id": null,
+        "id": "wlr_src_000622",
+        "is_primary": true,
+        "notes": "Current first-party product page establishes OneKey Pro 2 as an on-sale hardware wallet at USD 299 with four EAL6+ secure elements, fingerprint unlock, and air-gapped QR signing.",
+        "product_id": "wlr_prod_000165",
+        "published_at": null,
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Buy OneKey Pro 2 Hardware Wallet",
+        "url": "https://onekey.so/products/buy-onekey-pro-2/"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000165",
+  "identity": {
+    "aliases": [],
+    "name": "OneKey Pro 2"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/products/onekey-pro-2.json",
+    "relationship_boundary": "parent/predecessor/successor native IDs are preserved in current_state.native but are not typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_prod_000165",
+    "native_record_type": "wlr.product-record.v1",
+    "slug": "onekey-pro-2"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/product/onekey-pro-2/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/product--onekey-pro-2.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/products/onekey-pro-2.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-12-07"
+  }
+}
