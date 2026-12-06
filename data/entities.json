@@ -892,8 +892,8 @@
     "custody_model": "self_custody",
     "key_management_model": "product_specific_hardware_or_software_keys",
     "confidence": "high",
-    "last_verified_at": "2026-08-19",
-    "notes": "First-party fundamentals state that OneKey hardware devices and the OneKey App have served users since 2020."
+    "last_verified_at": "2026-12-07",
+    "notes": "First-party fundamentals state that OneKey hardware devices and the OneKey App have served users since 2020. As of 2026-12-07 the current hardware lineup includes OneKey Pro 2 (launched 2026-10-08) and OneKey Neo (launched 2026-11-09); the first-generation OneKey Pro is discontinued with only remaining stock sold."
   },
   {
     "id": "wlr_ent_000038",

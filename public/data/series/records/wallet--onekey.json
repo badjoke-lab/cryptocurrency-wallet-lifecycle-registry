@@ -6,7 +6,9 @@
       "custody_model": "self_custody",
       "open_source_status": null,
       "product_ids": [
-        "wlr_prod_000086"
+        "wlr_prod_000086",
+        "wlr_prod_000165",
+        "wlr_prod_000166"
       ],
       "status": "active",
       "wallet_type": "hardware",
@@ -45,6 +47,46 @@
         "is_major_event": true,
         "product_id": "wlr_prod_000086",
         "title": "OneKey Pro firmware 4.15.0 added SLIP-39 and Attach to PIN"
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000165"
+        ],
+        "confidence": "high",
+        "description": "OneKey introduced OneKey Pro 2 on 2026-10-08 at USD 299 and announced availability starting that day through its official store and authorized channels. The device uses safeOS 2 with an on-device multi-chain portfolio view, a 3.54-inch AMOLED touchscreen, four EAL6+ secure elements, fingerprint unlock, wireless charging, and camera-based Air-Gap QR signing.",
+        "entity_id": "wlr_ent_000037",
+        "event_date": "2026-10-08",
+        "event_date_basis": "release",
+        "event_status_effect": "active",
+        "event_type": "product_released",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000295",
+        "impact_level": "medium",
+        "is_major_event": true,
+        "notes": "Apple Find My and NFC tap-to-authenticate were announced as upcoming OTA features, not launch-day capabilities. OneKey positions Pro 2 as the successor to the first-generation OneKey Pro.",
+        "product_id": "wlr_prod_000165",
+        "security_scope": "none",
+        "title": "OneKey launched OneKey Pro 2 flagship hardware wallet"
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000166"
+        ],
+        "confidence": "high",
+        "description": "OneKey introduced OneKey Neo on 2026-11-09 at USD 179 and announced availability that day through its official store and authorized channels. Neo shares the Pro 2 display and safeOS 2 architecture with two EAL6+ secure elements, PIN unlock, wireless charging, and Bluetooth, USB-C, and NFC connectivity, positioned as a lighter everyday model below the flagship.",
+        "entity_id": "wlr_ent_000037",
+        "event_date": "2026-11-09",
+        "event_date_basis": "release",
+        "event_status_effect": "active",
+        "event_type": "product_released",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000296",
+        "impact_level": "medium",
+        "is_major_event": true,
+        "notes": "Neo has no camera, so it does not offer the Pro 2 camera-based Air-Gap QR signing. NFC tap-to-authenticate and offline TOTP were announced as upcoming OTA features.",
+        "product_id": "wlr_prod_000166",
+        "security_scope": "none",
+        "title": "OneKey launched OneKey Neo hardware wallet"
       }
     ]
   },
@@ -129,6 +171,86 @@
         "source_type": "release_notes",
         "title": "Firmware v4.15.0",
         "url": "https://github.com/OneKeyHQ/firmware-pro/releases/tag/v4.15.0"
+      },
+      {
+        "accessed_at": "2026-12-07",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000037",
+        "event_id": "wlr_ev_000295",
+        "id": "wlr_src_000621",
+        "is_primary": true,
+        "notes": "First-party launch announcement dated 2026-10-08: Pro 2 introduced at USD 299, available starting that day at the official store and authorized channels, with safeOS 2 on-device portfolio view, 3.54-inch AMOLED touchscreen, four EAL6+ secure elements, fingerprint unlock, wireless charging, and Air-Gap signing. Find My is described as arriving via an upcoming OTA update.",
+        "product_id": "wlr_prod_000165",
+        "published_at": "2026-10-08",
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "OneKey Pro 2: Hardware Wallet with On-Device Portfolio",
+        "url": "https://onekey.so/blog/updates/onekey-pro-2-launch/"
+      },
+      {
+        "accessed_at": "2026-12-07",
+        "claim_scope": "product",
+        "entity_id": "wlr_ent_000037",
+        "event_id": null,
+        "id": "wlr_src_000622",
+        "is_primary": true,
+        "notes": "Current first-party product page establishes OneKey Pro 2 as an on-sale hardware wallet at USD 299 with four EAL6+ secure elements, fingerprint unlock, and air-gapped QR signing.",
+        "product_id": "wlr_prod_000165",
+        "published_at": null,
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Buy OneKey Pro 2 Hardware Wallet",
+        "url": "https://onekey.so/products/buy-onekey-pro-2/"
+      },
+      {
+        "accessed_at": "2026-12-07",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000037",
+        "event_id": "wlr_ev_000296",
+        "id": "wlr_src_000623",
+        "is_primary": true,
+        "notes": "First-party launch announcement dated 2026-11-09: Neo introduced at USD 179 and available that day, sharing the Pro 2 display and safeOS 2 architecture with two EAL6+ secure elements, PIN unlock, wireless charging, IP56 rating, and Bluetooth, USB-C, and NFC connectivity.",
+        "product_id": "wlr_prod_000166",
+        "published_at": "2026-11-09",
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "OneKey Neo: A Light, Colorful Big-Screen Wallet",
+        "url": "https://onekey.so/blog/updates/onekey-neo-launch/"
+      },
+      {
+        "accessed_at": "2026-12-07",
+        "claim_scope": "product",
+        "entity_id": "wlr_ent_000037",
+        "event_id": null,
+        "id": "wlr_src_000624",
+        "is_primary": true,
+        "notes": "Current first-party product page establishes OneKey Neo as an on-sale hardware wallet at USD 179 with two EAL6+ secure elements, safeOS 2, IP56 protection, and wireless charging.",
+        "product_id": "wlr_prod_000166",
+        "published_at": null,
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Buy OneKey Neo Hardware Wallet",
+        "url": "https://onekey.so/products/buy-onekey-neo/"
+      },
+      {
+        "accessed_at": "2026-12-07",
+        "claim_scope": "sales_status",
+        "entity_id": "wlr_ent_000037",
+        "event_id": null,
+        "id": "wlr_src_000625",
+        "is_primary": true,
+        "notes": "First-party help article updated 2026-12-03 lists OneKey Pro (first generation) as discontinued, states only remaining stock is sold with some regions sold out, recommends successor OneKey Pro 2, and states an owned Pro can still be used as normal. It publishes no discontinuation effective date.",
+        "product_id": "wlr_prod_000086",
+        "published_at": "2026-12-03",
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "OneKey product lineup: what's currently available",
+        "url": "https://help.onekey.so/en/articles/17673493-onekey-product-lineup-what-s-currently-available"
       }
     ]
   },
@@ -162,6 +284,6 @@
     "native_machine": "https://wlr.badjoke-lab.com/data/wallets/onekey.json"
   },
   "verification": {
-    "last_verified_at": "2026-08-19"
+    "last_verified_at": "2026-12-07"
   }
 }
