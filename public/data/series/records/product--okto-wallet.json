@@ -1,0 +1,137 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "launch_date": "2024",
+      "launch_date_precision": "year",
+      "parent_entity": {
+        "canonical_name": "Okto",
+        "id": "wlr_ent_000111",
+        "slug": "okto",
+        "status": "limited",
+        "wallet_type": "software"
+      },
+      "predecessor_product_id": null,
+      "product_type": "multi_platform_app",
+      "sales_status": "not_applicable",
+      "status": "limited",
+      "successor_product_id": null,
+      "support_status": "supported"
+    },
+    "status": "limited"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000167"
+        ],
+        "confidence": "high",
+        "description": "Okto announced that its iOS and Android wallet, web app and API/SDK will shut down on 2026-12-22. Importing private keys into Okto ended on 2026-12-07 and Swap ends by 2026-12-14; until shutdown users can view balances, send tokens, manage Hyperliquid futures positions and export a seed phrase or private key. Okto stated it is non-custodial, that Solana assets must be withdrawn through Okto because other SVM wallets do not support its Solana private-key path, and that there will be no Okto token.",
+        "entity_id": "wlr_ent_000111",
+        "event_date": "2026-11-26",
+        "event_date_basis": "announcement",
+        "event_status_effect": "limited",
+        "event_type": "deprecation_announced",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000297",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "This entry records the announcement and phased restrictions; it does not claim the final 2026-12-22 shutdown has already occurred. Assets remain on-chain for users who export their seed phrase or private key, except Solana assets, which require withdrawal through Okto before the deadline.",
+        "product_id": "wlr_prod_000167",
+        "security_scope": "none",
+        "title": "Okto announces phased sunset ending December 22, 2026",
+        "user_actions_required": [
+          "migrate",
+          "move_funds"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-09",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000111",
+        "event_id": "wlr_ev_000297",
+        "id": "wlr_src_000626",
+        "is_primary": true,
+        "notes": "First-party sunset guide: launched in 2024; non-custodial; private-key imports end 2026-12-07, Swap ends by 2026-12-14, and the iOS/Android wallet, web app and API/SDK shut down 2026-12-22. It also covers the Solana derivation-path exception, migration support until shutdown, and cancellation of any Okto token.",
+        "product_id": "wlr_prod_000167",
+        "published_at": "2026-11-26",
+        "publisher": "Okto",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Okto Is Sunsetting on 22 December 2026: What It Means and How to Move Your Wallet",
+        "url": "https://okto.tech/blog/okto-sunset-migration-guide"
+      },
+      {
+        "accessed_at": "2026-12-09",
+        "claim_scope": "product",
+        "entity_id": "wlr_ent_000111",
+        "event_id": null,
+        "id": "wlr_src_000627",
+        "is_primary": true,
+        "notes": "Current first-party site presents Okto as a self-custody Web3 trading wallet focused on Hyperliquid and links the wallet download and SDK.",
+        "product_id": "wlr_prod_000167",
+        "published_at": null,
+        "publisher": "Okto",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Okto",
+        "url": "https://okto.tech/"
+      },
+      {
+        "accessed_at": "2026-12-09",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000111",
+        "event_id": "wlr_ev_000297",
+        "id": "wlr_src_000628",
+        "is_primary": false,
+        "notes": "Contemporaneous reporting of the official 2026-11-26 announcement, corroborating the announcement date, the 2026-12-22 shutdown of mobile/web/API/SDK services, migration support until shutdown, and cancellation of the planned token.",
+        "product_id": "wlr_prod_000167",
+        "published_at": "2026-11-26",
+        "publisher": "BlockBeats",
+        "reliability": "medium",
+        "source_type": "news_article",
+        "title": "Okto Wallet announces it will cease operations on December 22 and will no longer issue tokens",
+        "url": "https://en.theblockbeats.news/flash/379515"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000167",
+  "identity": {
+    "aliases": [],
+    "name": "Okto Wallet"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/products/okto-wallet.json",
+    "relationship_boundary": "parent/predecessor/successor native IDs are preserved in current_state.native but are not typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_prod_000167",
+    "native_record_type": "wlr.product-record.v1",
+    "slug": "okto-wallet"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/product/okto-wallet/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/product--okto-wallet.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/products/okto-wallet.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-12-09"
+  }
+}
