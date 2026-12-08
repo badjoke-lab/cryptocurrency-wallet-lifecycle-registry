@@ -2508,5 +2508,28 @@
     "confidence": "high",
     "last_verified_at": "2026-12-04",
     "notes": "This entity covers the Suiball device project only. The device was never released or shipped to customers and must not be described as a retail product that reached the market. Citadel Wallet is the developer named in the project's launch release and in its refund correspondence (info@citadelwallet.io)."
+  },
+  {
+    "id": "wlr_ent_000111",
+    "slug": "okto",
+    "canonical_name": "Okto",
+    "aliases": [
+      "Okto Wallet"
+    ],
+    "wallet_type": "software",
+    "status": "limited",
+    "summary": "Non-custodial multi-chain software wallet launched in 2024, with mobile and web apps and an API/SDK for embedded wallet services. On 2026-11-26 Okto announced a phased sunset: private-key imports ended 2026-12-07, Swap ends by 2026-12-14, and the wallet apps and API/SDK shut down on 2026-12-22.",
+    "developer_or_company": "CoinDCX",
+    "country_or_origin": null,
+    "launch_date": "2024",
+    "launch_date_precision": "year",
+    "official_url": "https://okto.tech/",
+    "official_domain": "okto.tech",
+    "source_code_urls": [],
+    "custody_model": "self_custody",
+    "key_management_model": "Non-custodial wallet; users export a seed phrase or private key to migrate. Okto states its Solana private-key derivation path is not supported by other SVM wallets, so Solana assets must be withdrawn through Okto before shutdown.",
+    "confidence": "high",
+    "last_verified_at": "2026-12-09",
+    "notes": "Limited as of 2026-12-09: the 2026-12-22 shutdown is announced and phased restrictions have begun, but the final shutdown has not yet occurred and is not recorded as already effective. Okto also stated there will be no Okto token and Okto Points will not convert into a token."
   }
 ]

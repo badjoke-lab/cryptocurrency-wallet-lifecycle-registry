@@ -1,11 +1,11 @@
 {
   "canonical_only": true,
-  "last_verified_at": "2026-12-07",
+  "last_verified_at": "2026-12-09",
   "object_type": "record_index",
-  "record_count": 276,
+  "record_count": 278,
   "record_counts": {
-    "products": 166,
-    "wallets": 110
+    "products": 167,
+    "wallets": 111
   },
   "records": [
     {
@@ -2001,6 +2001,18 @@
       "status": "active"
     },
     {
+      "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000167",
+      "human_url": "https://wlr.badjoke-lab.com/product/okto-wallet/",
+      "machine_url": "https://wlr.badjoke-lab.com/data/series/records/product--okto-wallet.json",
+      "name": "Okto Wallet",
+      "native_machine_url": "https://wlr.badjoke-lab.com/data/products/okto-wallet.json",
+      "native_record_id": "wlr_prod_000167",
+      "native_record_type": "wlr.product-record.v1",
+      "series_slug": "product--okto-wallet",
+      "slug": "okto-wallet",
+      "status": "limited"
+    },
+    {
       "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000001",
       "human_url": "https://wlr.badjoke-lab.com/wallet/trezor/",
       "machine_url": "https://wlr.badjoke-lab.com/data/series/records/wallet--trezor.json",
@@ -3319,6 +3331,18 @@
       "series_slug": "wallet--suiball",
       "slug": "suiball",
       "status": "discontinued"
+    },
+    {
+      "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000111",
+      "human_url": "https://wlr.badjoke-lab.com/wallet/okto/",
+      "machine_url": "https://wlr.badjoke-lab.com/data/series/records/wallet--okto.json",
+      "name": "Okto",
+      "native_machine_url": "https://wlr.badjoke-lab.com/data/wallets/okto.json",
+      "native_record_id": "wlr_ent_000111",
+      "native_record_type": "wlr.wallet-record.v1",
+      "series_slug": "wallet--okto",
+      "slug": "okto",
+      "status": "limited"
     }
   ],
   "registry_id": "cryptocurrency-wallet-lifecycle-registry",

@@ -4226,5 +4226,31 @@
     "confidence": "high",
     "last_verified_at": "2026-12-07",
     "notes": "OneKey announced availability from 2026-11-09 in four colorways through its official store and authorized channels; the SeedCard backup card is sold separately for Neo. NFC tap-to-authenticate and offline TOTP were announced as upcoming OTA features. OneKey's help center stated on 2026-11-17 that safeOS 2 was not yet open source, despite launch material describing open-source code; this record does not canonicalize safeOS 2 as open source."
+  },
+  {
+    "id": "wlr_prod_000167",
+    "entity_id": "wlr_ent_000111",
+    "slug": "okto-wallet",
+    "product_name": "Okto Wallet",
+    "aliases": [],
+    "product_type": "multi_platform_app",
+    "status": "limited",
+    "sales_status": "not_applicable",
+    "support_status": "supported",
+    "launch_date": "2024",
+    "launch_date_precision": "year",
+    "platform": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "official_url": "https://okto.tech/",
+    "source_code_url": null,
+    "custody_model": "self_custody",
+    "key_management_model": "Seed-phrase or private-key export for migration to a compatible wallet; Solana assets require withdrawal through Okto because other SVM wallets do not support its Solana private-key path.",
+    "summary": "Okto's non-custodial multi-chain wallet across iOS, Android and web, including in-wallet futures trading built on Hyperliquid. It is in a phased sunset ending 2026-12-22, with migration support until that date.",
+    "confidence": "high",
+    "last_verified_at": "2026-12-09",
+    "notes": "Support is recorded as supported only through the announced migration window ending 2026-12-22. Private-key imports into Okto ended 2026-12-07 and Swap ends by 2026-12-14; balances, transfers, futures-position management and key export remain available until shutdown."
   }
 ]

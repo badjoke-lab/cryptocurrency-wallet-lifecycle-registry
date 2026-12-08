@@ -10639,5 +10639,53 @@
     "claim_scope": "sales_status",
     "is_primary": true,
     "notes": "First-party help article updated 2026-12-03 lists OneKey Pro (first generation) as discontinued, states only remaining stock is sold with some regions sold out, recommends successor OneKey Pro 2, and states an owned Pro can still be used as normal. It publishes no discontinuation effective date."
+  },
+  {
+    "id": "wlr_src_000626",
+    "entity_id": "wlr_ent_000111",
+    "product_id": "wlr_prod_000167",
+    "event_id": "wlr_ev_000297",
+    "source_type": "official_blog",
+    "title": "Okto Is Sunsetting on 22 December 2026: What It Means and How to Move Your Wallet",
+    "url": "https://okto.tech/blog/okto-sunset-migration-guide",
+    "publisher": "Okto",
+    "published_at": "2026-11-26",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "discontinuation",
+    "is_primary": true,
+    "notes": "First-party sunset guide: launched in 2024; non-custodial; private-key imports end 2026-12-07, Swap ends by 2026-12-14, and the iOS/Android wallet, web app and API/SDK shut down 2026-12-22. It also covers the Solana derivation-path exception, migration support until shutdown, and cancellation of any Okto token."
+  },
+  {
+    "id": "wlr_src_000627",
+    "entity_id": "wlr_ent_000111",
+    "product_id": "wlr_prod_000167",
+    "event_id": null,
+    "source_type": "official_statement",
+    "title": "Okto",
+    "url": "https://okto.tech/",
+    "publisher": "Okto",
+    "published_at": null,
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "product",
+    "is_primary": true,
+    "notes": "Current first-party site presents Okto as a self-custody Web3 trading wallet focused on Hyperliquid and links the wallet download and SDK."
+  },
+  {
+    "id": "wlr_src_000628",
+    "entity_id": "wlr_ent_000111",
+    "product_id": "wlr_prod_000167",
+    "event_id": "wlr_ev_000297",
+    "source_type": "news_article",
+    "title": "Okto Wallet announces it will cease operations on December 22 and will no longer issue tokens",
+    "url": "https://en.theblockbeats.news/flash/379515",
+    "publisher": "BlockBeats",
+    "published_at": "2026-11-26",
+    "accessed_at": "2026-12-09",
+    "reliability": "medium",
+    "claim_scope": "event",
+    "is_primary": false,
+    "notes": "Contemporaneous reporting of the official 2026-11-26 announcement, corroborating the announcement date, the 2026-12-22 shutdown of mobile/web/API/SDK services, migration support until shutdown, and cancellation of the planned token."
   }
 ]

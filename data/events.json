@@ -5809,5 +5809,29 @@
     "event_status_effect": "active",
     "is_major_event": true,
     "notes": "Neo has no camera, so it does not offer the Pro 2 camera-based Air-Gap QR signing. NFC tap-to-authenticate and offline TOTP were announced as upcoming OTA features."
+  },
+  {
+    "id": "wlr_ev_000297",
+    "entity_id": "wlr_ent_000111",
+    "product_id": "wlr_prod_000167",
+    "affected_product_ids": [
+      "wlr_prod_000167"
+    ],
+    "event_type": "deprecation_announced",
+    "event_date": "2026-11-26",
+    "event_date_basis": "announcement",
+    "title": "Okto announces phased sunset ending December 22, 2026",
+    "description": "Okto announced that its iOS and Android wallet, web app and API/SDK will shut down on 2026-12-22. Importing private keys into Okto ended on 2026-12-07 and Swap ends by 2026-12-14; until shutdown users can view balances, send tokens, manage Hyperliquid futures positions and export a seed phrase or private key. Okto stated it is non-custodial, that Solana assets must be withdrawn through Okto because other SVM wallets do not support its Solana private-key path, and that there will be no Okto token.",
+    "confidence": "high",
+    "impact_level": "high",
+    "security_scope": "none",
+    "funds_affected": "unknown",
+    "event_status_effect": "limited",
+    "is_major_event": true,
+    "user_actions_required": [
+      "migrate",
+      "move_funds"
+    ],
+    "notes": "This entry records the announcement and phased restrictions; it does not claim the final 2026-12-22 shutdown has already occurred. Assets remain on-chain for users who export their seed phrase or private key, except Solana assets, which require withdrawal through Okto before the deadline."
   }
 ]
