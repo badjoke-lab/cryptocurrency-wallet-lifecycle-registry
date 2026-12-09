@@ -107,6 +107,25 @@
         "source_type": "official_statement",
         "title": "OneKey product lineup: what's currently available",
         "url": "https://help.onekey.so/en/articles/17673493-onekey-product-lineup-what-s-currently-available"
+      },
+      {
+        "accessed_at": "2026-12-09",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000037",
+        "event_id": null,
+        "id": "wlr_src_000637",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000086",
+        "product_ids": [
+          "wlr_prod_000086"
+        ],
+        "published_at": "2026-07-03",
+        "publisher": "OneKey",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "OneKey Pro firmware update log",
+        "url": "https://help.onekey.so/en/articles/11461394-onekey-pro-firmware-update-log"
       }
     ]
   },

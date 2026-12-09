@@ -26,7 +26,31 @@
   },
   "evidence": {
     "mode": "inline",
-    "records": []
+    "records": [
+      {
+        "accessed_at": "2026-12-09",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000002",
+        "event_id": null,
+        "id": "wlr_src_000630",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": null,
+        "product_ids": [
+          "wlr_prod_000010",
+          "wlr_prod_000011",
+          "wlr_prod_000012",
+          "wlr_prod_000008",
+          "wlr_prod_000009"
+        ],
+        "published_at": "2026-10-01",
+        "publisher": "Ledger",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "Latest Ledger OS updates for Ledger devices",
+        "url": "https://support.ledger.com/article/7103926130845-zd"
+      }
+    ]
   },
   "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000011",
   "identity": {

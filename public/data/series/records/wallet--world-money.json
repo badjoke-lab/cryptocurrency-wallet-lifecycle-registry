@@ -1,0 +1,184 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "current_vendor": null,
+      "custody_model": "self_custody",
+      "open_source_status": null,
+      "product_ids": [
+        "wlr_prod_000155"
+      ],
+      "status": "active",
+      "wallet_type": "software",
+      "website_status": null
+    },
+    "status": "active"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000155"
+        ],
+        "confidence": "high",
+        "description": "Tools for Humanity introduced Phase I of World App and made the mobile wallet globally available, describing self-custodial World ID and wallet keys and Safe-based account abstraction.",
+        "entity_id": "wlr_ent_000105",
+        "event_date": "2023-05-08",
+        "event_date_basis": "release",
+        "event_status_effect": "active",
+        "event_type": "launched",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000273",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "The first-party launch article establishes the public Phase I launch date and wallet architecture.",
+        "product_id": "wlr_prod_000155",
+        "security_scope": "none",
+        "title": "World App Phase I launched globally"
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000155"
+        ],
+        "confidence": "high",
+        "description": "World launched World Money while first-party support material documented a split of identity and money functions into World ID App and World Money. World Money retained the crypto wallet, WLD send/receive, payments, virtual-account and other finance functions.",
+        "entity_id": "wlr_ent_000105",
+        "event_date": "2026-09-17",
+        "event_date_basis": "announcement",
+        "event_status_effect": "active",
+        "event_type": "rebranded",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000274",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "This is modeled as a wallet-lineage rebrand/split event. It does not assert that World Money is a simple rename of every historical World App function; identity functions are separately assigned to World ID App.",
+        "product_id": "wlr_prod_000155",
+        "security_scope": "none",
+        "title": "World Money launches as the dedicated money and wallet app",
+        "user_actions_required": [
+          "none"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000105",
+        "event_id": "wlr_ev_000273",
+        "id": "wlr_src_000560",
+        "is_primary": true,
+        "notes": "First-party launch article establishing Phase I public availability, iOS/Android distribution, self-custodial wallet keys and Safe account abstraction.",
+        "product_id": "wlr_prod_000155",
+        "published_at": "2023-05-08",
+        "publisher": "World / Tools for Humanity",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Introducing World App",
+        "url": "https://world.org/blog/announcements/introducing-world-app"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "architecture",
+        "entity_id": "wlr_ent_000105",
+        "event_id": null,
+        "id": "wlr_src_000561",
+        "is_primary": true,
+        "notes": "Used for the documented self-custody and Safe account-abstraction architecture of the wallet lineage.",
+        "product_id": "wlr_prod_000155",
+        "published_at": "2023-05-08",
+        "publisher": "World / Tools for Humanity",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Introducing World App",
+        "url": "https://world.org/blog/announcements/introducing-world-app"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000105",
+        "event_id": "wlr_ev_000274",
+        "id": "wlr_src_000562",
+        "is_primary": true,
+        "notes": "First-party World Money launch announcement establishing the September 17, 2026 launch and current money-app role.",
+        "product_id": "wlr_prod_000155",
+        "published_at": "2026-09-17",
+        "publisher": "World",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Introducing World Money: a financial super app for humans",
+        "url": "https://world.org/blog/announcements/world-money"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "rebrand",
+        "entity_id": "wlr_ent_000105",
+        "event_id": "wlr_ev_000274",
+        "id": "wlr_src_000563",
+        "is_primary": true,
+        "notes": "First-party support article establishing the identity/money app split and that World Money continues the crypto wallet, WLD send/receive and finance functions.",
+        "product_id": "wlr_prod_000155",
+        "published_at": "2026-09-16",
+        "publisher": "World Help Center",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "What's the Difference between World ID App and World Money App?",
+        "url": "https://support.world.org/hc/en-us/articles/54673496231699-What-s-the-Difference-between-World-ID-App-and-World-Money-App"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "product",
+        "entity_id": "wlr_ent_000105",
+        "event_id": null,
+        "id": "wlr_src_000564",
+        "is_primary": true,
+        "notes": "Current first-party glossary defines World Wallet as the wallet area in World Money and describes World Chain as infrastructure used for World Money wallet transactions.",
+        "product_id": "wlr_prod_000155",
+        "published_at": null,
+        "publisher": "World Help Center",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Glossary of Terms",
+        "url": "https://support.world.org/hc/en-us/articles/55499230057107-Glossary-of-Terms"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000105",
+  "identity": {
+    "aliases": [
+      "World App"
+    ],
+    "name": "World Money"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/wallets/world-money.json",
+    "relationship_boundary": "wallet-to-product links are preserved as native product_ids but are not emitted as typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_ent_000105",
+    "native_record_type": "wlr.wallet-record.v1",
+    "slug": "world-money"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/wallet/world-money/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/wallet--world-money.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/wallets/world-money.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-09-20"
+  }
+}

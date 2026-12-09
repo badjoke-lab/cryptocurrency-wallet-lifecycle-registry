@@ -215,6 +215,25 @@
         "source_type": "source_code",
         "title": "Keystone 3 firmware release v0.9.0 lineage",
         "url": "https://github.com/KeystoneHQ/keystone3-firmware/commit/fc0acf531cd5593ae08f745c8febeb35c939c317"
+      },
+      {
+        "accessed_at": "2026-12-09",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000013",
+        "event_id": null,
+        "id": "wlr_src_000636",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000041",
+        "product_ids": [
+          "wlr_prod_000041"
+        ],
+        "published_at": "2026-11-24",
+        "publisher": "Keystone",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "Keystone firmware update",
+        "url": "https://www.keyst.one/firmware"
       }
     ]
   },
