@@ -22,7 +22,13 @@
     "last_verified_at": "2026-08-14",
     "notes": "No longer sold through the Trezor e-shop, but Trezor continues support and critical security updates.",
     "official_url": "https://trezor.io/trezor-model-one",
-    "source_code_url": "https://github.com/trezor/trezor-firmware"
+    "source_code_url": "https://github.com/trezor/trezor-firmware",
+    "firmware": {
+      "latest_stable_version": "1.14.3",
+      "latest_stable_release_date": "2026-11-19",
+      "release_notes_url": "https://trezor.io/other/product-updates/trezor-firmware-changelog-all-versions-and-release-dates",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000002",
@@ -48,7 +54,13 @@
     "last_verified_at": "2026-08-14",
     "notes": "No longer sold through the Trezor e-shop, but remains supported.",
     "official_url": "https://trezor.io/trezor-model-t",
-    "source_code_url": "https://github.com/trezor/trezor-firmware"
+    "source_code_url": "https://github.com/trezor/trezor-firmware",
+    "firmware": {
+      "latest_stable_version": "2.13.1",
+      "latest_stable_release_date": "2026-11-11",
+      "release_notes_url": "https://trezor.io/other/product-updates/trezor-firmware-changelog-all-versions-and-release-dates",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000003",
@@ -70,7 +82,13 @@
     "last_verified_at": "2026-08-14",
     "notes": "Bitcoin-only is treated as a variant rather than a separate product.",
     "official_url": "https://trezor.io/trezor-safe-3",
-    "source_code_url": "https://github.com/trezor/trezor-firmware"
+    "source_code_url": "https://github.com/trezor/trezor-firmware",
+    "firmware": {
+      "latest_stable_version": "2.13.1",
+      "latest_stable_release_date": "2026-11-11",
+      "release_notes_url": "https://trezor.io/other/product-updates/trezor-firmware-changelog-all-versions-and-release-dates",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000004",
@@ -92,7 +110,13 @@
     "last_verified_at": "2026-08-14",
     "notes": "Bitcoin-only is treated as a variant rather than a separate product.",
     "official_url": "https://trezor.io/trezor-safe-5",
-    "source_code_url": "https://github.com/trezor/trezor-firmware"
+    "source_code_url": "https://github.com/trezor/trezor-firmware",
+    "firmware": {
+      "latest_stable_version": "2.13.1",
+      "latest_stable_release_date": "2026-11-11",
+      "release_notes_url": "https://trezor.io/other/product-updates/trezor-firmware-changelog-all-versions-and-release-dates",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000005",
@@ -114,7 +138,13 @@
     "last_verified_at": "2026-08-14",
     "notes": "Current Trezor flagship generation as of verification date.",
     "official_url": "https://trezor.io/trezor-safe-7",
-    "source_code_url": "https://github.com/trezor/trezor-firmware"
+    "source_code_url": "https://github.com/trezor/trezor-firmware",
+    "firmware": {
+      "latest_stable_version": "2.13.1",
+      "latest_stable_release_date": "2026-11-11",
+      "release_notes_url": "https://trezor.io/other/product-updates/trezor-firmware-changelog-all-versions-and-release-dates",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000006",
@@ -160,7 +190,14 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Retired from production in 2022, while Ledger stated support and maintenance would continue."
+    "notes": "Retired from production in 2022, while Ledger stated support and maintenance would continue.",
+    "firmware": {
+      "latest_stable_version": "2.1.0",
+      "latest_stable_release_date": null,
+      "release_notes_url": "https://support.ledger.com/article/Update-Ledger-OS-from-outdated-versions-on-the-Ledger-Nano-S",
+      "checked_at": "2026-12-09",
+      "notes": "Latest version named in the official update guide; its release date was not confirmed."
+    }
   },
   {
     "id": "wlr_prod_000008",
@@ -181,7 +218,13 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Bluetooth-enabled Nano generation."
+    "notes": "Bluetooth-enabled Nano generation.",
+    "firmware": {
+      "latest_stable_version": "2.8.0",
+      "latest_stable_release_date": "2026-10-01",
+      "release_notes_url": "https://support.ledger.com/article/7103926130845-zd",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000009",
@@ -202,7 +245,13 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Successor to Nano S with larger screen and increased application capacity."
+    "notes": "Successor to Nano S with larger screen and increased application capacity.",
+    "firmware": {
+      "latest_stable_version": "1.7.0",
+      "latest_stable_release_date": "2026-10-01",
+      "release_notes_url": "https://support.ledger.com/article/7103926130845-zd",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000010",
@@ -223,7 +272,13 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Secure touchscreen signer; shipping began for pre-order customers on 2024-05-28."
+    "notes": "Secure touchscreen signer; shipping began for pre-order customers on 2024-05-28.",
+    "firmware": {
+      "latest_stable_version": "1.11.0",
+      "latest_stable_release_date": "2026-10-01",
+      "release_notes_url": "https://support.ledger.com/article/7103926130845-zd",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000011",
@@ -244,7 +299,13 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Secure touchscreen signer introduced in 2024."
+    "notes": "Secure touchscreen signer introduced in 2024.",
+    "firmware": {
+      "latest_stable_version": "1.7.0",
+      "latest_stable_release_date": "2026-10-01",
+      "release_notes_url": "https://support.ledger.com/article/7103926130845-zd",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000012",
@@ -265,7 +326,13 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Touchscreen Nano generation launched at Ledger Op3n 2025."
+    "notes": "Touchscreen Nano generation launched at Ledger Op3n 2025.",
+    "firmware": {
+      "latest_stable_version": "1.2.0",
+      "latest_stable_release_date": "2026-10-01",
+      "release_notes_url": "https://support.ledger.com/article/7103926130845-zd",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000013",
@@ -309,7 +376,14 @@
     "successor_product_id": null,
     "confidence": "medium",
     "last_verified_at": "2026-08-18",
-    "notes": "Coinkite's 2020-05-18 first-party security article describes Mk2 as the older COLDCARD and states that Mk3 was the product Coinkite was selling at that time and had been selling for the previous year. WLR therefore records Mk2 sales_status=end_of_sale without inventing an exact sales-end date. Legacy device status/support remain separately modeled."
+    "notes": "Coinkite's 2020-05-18 first-party security article describes Mk2 as the older COLDCARD and states that Mk3 was the product Coinkite was selling at that time and had been selling for the previous year. WLR therefore records Mk2 sales_status=end_of_sale without inventing an exact sales-end date. Legacy device status/support remain separately modeled.",
+    "firmware": {
+      "latest_stable_version": "4.2.0",
+      "latest_stable_release_date": null,
+      "release_notes_url": "https://coldcard.com/security/status",
+      "checked_at": "2026-12-09",
+      "notes": "Official status page describes 4.2.0 as the final release for this hardware line; its release date was not confirmed."
+    }
   },
   {
     "id": "wlr_prod_000015",
@@ -330,7 +404,14 @@
     "successor_product_id": null,
     "confidence": "medium",
     "last_verified_at": "2026-08-18",
-    "notes": "Coinkite's first-party history separates the Mk3 preorder announcement from its later production/sales lineage. The 2019-08-26 announcement opened preorders and planned October shipping; 2019-10-25 Coinkite published Mark3 rev B hardware files, and 2020-05-18 Coinkite retrospectively stated that Mk3 was the product it was selling then and had been selling for the last year. WLR therefore records 2019 at year precision without asserting an exact first shipping or sale day."
+    "notes": "Coinkite's first-party history separates the Mk3 preorder announcement from its later production/sales lineage. The 2019-08-26 announcement opened preorders and planned October shipping; 2019-10-25 Coinkite published Mark3 rev B hardware files, and 2020-05-18 Coinkite retrospectively stated that Mk3 was the product it was selling then and had been selling for the last year. WLR therefore records 2019 at year precision without asserting an exact first shipping or sale day.",
+    "firmware": {
+      "latest_stable_version": "4.2.0",
+      "latest_stable_release_date": null,
+      "release_notes_url": "https://coldcard.com/security/status",
+      "checked_at": "2026-12-09",
+      "notes": "Official status page describes 4.2.0 as the final release for this hardware line; its release date was not confirmed."
+    }
   },
   {
     "id": "wlr_prod_000016",
@@ -351,7 +432,14 @@
     "successor_product_id": null,
     "confidence": "medium",
     "last_verified_at": "2026-08-18",
-    "notes": "Current first-party COLDCARD Mk4 product page presents Mk4 as a current commercial product with a Buy Now purchase action. Mk4 remains supported alongside Mk5; WLR therefore records sales_status=on_sale without inferring a separate sales start or end date."
+    "notes": "Current first-party COLDCARD Mk4 product page presents Mk4 as a current commercial product with a Buy Now purchase action. Mk4 remains supported alongside Mk5; WLR therefore records sales_status=on_sale without inferring a separate sales start or end date.",
+    "firmware": {
+      "latest_stable_version": "5.6.3",
+      "latest_stable_release_date": "2026-09-30",
+      "release_notes_url": "https://coldcard.com/downloads/mk",
+      "checked_at": "2026-12-09",
+      "notes": "Standard release track. The separate Edge preview track is not recorded here."
+    }
   },
   {
     "id": "wlr_prod_000017",
@@ -372,7 +460,14 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Current support status is evidenced by the 2026 fixed-firmware matrix; commercial sale status is left unknown unless directly confirmed."
+    "notes": "Current support status is evidenced by the 2026 fixed-firmware matrix; commercial sale status is left unknown unless directly confirmed.",
+    "firmware": {
+      "latest_stable_version": "5.6.3",
+      "latest_stable_release_date": "2026-09-30",
+      "release_notes_url": "https://coldcard.com/downloads/mk",
+      "checked_at": "2026-12-09",
+      "notes": "Standard release track. The separate Edge preview track is not recorded here."
+    }
   },
   {
     "id": "wlr_prod_000018",
@@ -393,7 +488,14 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Current support status is evidenced by the 2026 fixed-firmware matrix; commercial sale status is left unknown unless directly confirmed."
+    "notes": "Current support status is evidenced by the 2026 fixed-firmware matrix; commercial sale status is left unknown unless directly confirmed.",
+    "firmware": {
+      "latest_stable_version": "1.5.3Q",
+      "latest_stable_release_date": "2026-09-30",
+      "release_notes_url": "https://coldcard.com/downloads",
+      "checked_at": "2026-12-09",
+      "notes": "Standard release track. The separate Edge preview track is not recorded here."
+    }
   },
   {
     "id": "wlr_prod_000019",
@@ -713,7 +815,14 @@
     "successor_product_id": "wlr_prod_000030",
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "The Bitcoin-only edition is a firmware edition/variant, not a distinct hardware product."
+    "notes": "The Bitcoin-only edition is a firmware edition/variant, not a distinct hardware product.",
+    "firmware": {
+      "latest_stable_version": "9.26.5",
+      "latest_stable_release_date": "2026-08-17",
+      "release_notes_url": "https://blog.bitbox.swiss/en/bitbox-08-2026-dixence-update/",
+      "checked_at": "2026-12-09",
+      "notes": "Edition variants may use different firmware numbering."
+    }
   },
   {
     "id": "wlr_prod_000030",
@@ -747,7 +856,14 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "June 20, 2025 marks introduction and preorder availability; shipping followed afterward."
+    "notes": "June 20, 2025 marks introduction and preorder availability; shipping followed afterward.",
+    "firmware": {
+      "latest_stable_version": "9.26.5",
+      "latest_stable_release_date": "2026-08-17",
+      "release_notes_url": "https://blog.bitbox.swiss/en/bitbox-08-2026-dixence-update/",
+      "checked_at": "2026-12-09",
+      "notes": "Edition variants may use different firmware numbering."
+    }
   },
   {
     "id": "wlr_prod_000031",
@@ -816,7 +932,13 @@
     "successor_product_id": "wlr_prod_000033",
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Jade 1.1 remains modeled as a hardware revision variant in v0."
+    "notes": "Jade 1.1 remains modeled as a hardware revision variant in v0.",
+    "firmware": {
+      "latest_stable_version": "1.0.41",
+      "latest_stable_release_date": "2026-08-22",
+      "release_notes_url": "https://github.com/blockstream/jade/blob/HEAD/CHANGELOG.md",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000033",
@@ -853,7 +975,13 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Jade Plus expanded rather than replaced the original Jade lineup."
+    "notes": "Jade Plus expanded rather than replaced the original Jade lineup.",
+    "firmware": {
+      "latest_stable_version": "1.0.41",
+      "latest_stable_release_date": "2026-08-22",
+      "release_notes_url": "https://github.com/blockstream/jade/blob/HEAD/CHANGELOG.md",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000034",
@@ -883,7 +1011,13 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-14",
-    "notes": "Jade Core is a parallel lineup product, not a direct replacement for Jade Plus."
+    "notes": "Jade Core is a parallel lineup product, not a direct replacement for Jade Plus.",
+    "firmware": {
+      "latest_stable_version": "1.0.41",
+      "latest_stable_release_date": "2026-08-22",
+      "release_notes_url": "https://github.com/blockstream/jade/blob/HEAD/CHANGELOG.md",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000035",
@@ -1103,7 +1237,14 @@
     "confidence": "high",
     "last_verified_at": "2026-08-18",
     "notes": "Keystone's first-party site and official firmware repository establish the Keystone 3 Pro / Keystone 3 release lineage during 2023. WLR records year precision only because the reviewed sources do not establish one defensible exact first public-release day for Keystone 3 Pro.",
-    "launch_date_precision": "year"
+    "launch_date_precision": "year",
+    "firmware": {
+      "latest_stable_version": "4.0.2",
+      "latest_stable_release_date": "2026-11-24",
+      "release_notes_url": "https://www.keyst.one/firmware",
+      "checked_at": "2026-12-09",
+      "notes": "Multi-coin firmware. Bitcoin-only and Cypherpunk variants were listed with the same date."
+    }
   },
   {
     "id": "wlr_prod_000042",
@@ -1381,7 +1522,13 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-08-15",
-    "notes": "The 2025 naming change is modeled as a rebrand of the same second-generation product, not a new hardware product."
+    "notes": "The 2025 naming change is modeled as a rebrand of the same second-generation product, not a new hardware product.",
+    "firmware": {
+      "latest_stable_version": "2.3.11",
+      "latest_stable_release_date": "2025-12-12",
+      "release_notes_url": "https://foundation.xyz/category/updates/",
+      "checked_at": "2026-12-09"
+    }
   },
   {
     "id": "wlr_prod_000052",
@@ -2317,7 +2464,14 @@
     "aliases": [
       "OneKey Pro 1"
     ],
-    "successor_product_id": "wlr_prod_000165"
+    "successor_product_id": "wlr_prod_000165",
+    "firmware": {
+      "latest_stable_version": "4.21.0",
+      "latest_stable_release_date": "2026-07-03",
+      "release_notes_url": "https://help.onekey.so/en/articles/11461394-onekey-pro-firmware-update-log",
+      "checked_at": "2026-12-09",
+      "notes": "System firmware."
+    }
   },
   {
     "id": "wlr_prod_000087",
@@ -3747,7 +3901,14 @@
     "summary": "Current KeepKey hardware wallet with offline device-held private keys and open-source firmware/hardware design.",
     "confidence": "high",
     "last_verified_at": "2026-08-20",
-    "notes": "Current first-party pages say the device is in stock and promise free firmware updates for life; WLR therefore records current sale and support explicitly."
+    "notes": "Current first-party pages say the device is in stock and promise free firmware updates for life; WLR therefore records current sale and support explicitly.",
+    "firmware": {
+      "latest_stable_version": "7.14.2",
+      "latest_stable_release_date": "2026-10-16",
+      "release_notes_url": "https://docs.keepkey.com/docs/firmware/7-14-2",
+      "checked_at": "2026-12-09",
+      "notes": "Multi-coin firmware. A Bitcoin-only build, 7.14.3, was released on the same date."
+    }
   },
   {
     "id": "wlr_prod_000148",
@@ -4199,7 +4360,14 @@
     "successor_product_id": null,
     "confidence": "high",
     "last_verified_at": "2026-12-07",
-    "notes": "OneKey announced availability from 2026-10-08 through its official store and authorized channels, bundled with a SeedCard, folio case, and six months of OneKey App Prime. Apple Find My and NFC tap-to-authenticate were announced as upcoming OTA features at launch, so they are not recorded as launch-day capabilities. OneKey's help center stated on 2026-11-17 that safeOS 2 was not yet open source, despite launch material describing open-source code; this record does not canonicalize safeOS 2 as open source."
+    "notes": "OneKey announced availability from 2026-10-08 through its official store and authorized channels, bundled with a SeedCard, folio case, and six months of OneKey App Prime. Apple Find My and NFC tap-to-authenticate were announced as upcoming OTA features at launch, so they are not recorded as launch-day capabilities. OneKey's help center stated on 2026-11-17 that safeOS 2 was not yet open source, despite launch material describing open-source code; this record does not canonicalize safeOS 2 as open source.",
+    "firmware": {
+      "latest_stable_version": "1.0.3",
+      "latest_stable_release_date": null,
+      "release_notes_url": "https://help.onekey.so/en/articles/17254558-onekey-pro-2-changelog",
+      "checked_at": "2026-12-09",
+      "notes": "Latest version in the official changelog; its release date was not stated."
+    }
   },
   {
     "id": "wlr_prod_000166",

@@ -1,0 +1,179 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "launch_date": "2019",
+      "launch_date_precision": "year",
+      "parent_entity": {
+        "canonical_name": "Wallet of Satoshi",
+        "id": "wlr_ent_000104",
+        "slug": "wallet-of-satoshi",
+        "status": "active",
+        "wallet_type": "software"
+      },
+      "predecessor_product_id": null,
+      "product_type": "mobile_app",
+      "sales_status": "not_applicable",
+      "status": "deprecated",
+      "successor_product_id": null,
+      "support_status": "unknown"
+    },
+    "status": "deprecated"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000153"
+        ],
+        "confidence": "high",
+        "description": "Living Room of Satoshi published a Wallet of Satoshi beta release for Android and iOS, documenting the early custodial account-based product and its mobile distribution.",
+        "entity_id": "wlr_ent_000104",
+        "event_date": "2019-04-01",
+        "event_date_basis": "release",
+        "event_status_effect": "active",
+        "event_type": "launched",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000269",
+        "impact_level": "medium",
+        "is_major_event": true,
+        "notes": "This event records the dated beta release. The product launch field remains at year precision because the source does not establish that April 1 was the first-ever availability day.",
+        "product_id": "wlr_prod_000153",
+        "security_scope": "none",
+        "title": "Wallet of Satoshi beta released for Android and iOS"
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000153"
+        ],
+        "confidence": "high",
+        "description": "Wallet of Satoshi announced a phased retirement of its legacy custodial wallet in favor of the self-custody product, with regional restrictions on new custodial invoice creation and a migration period for existing balances.",
+        "entity_id": "wlr_ent_000104",
+        "event_date": "2026-08-13",
+        "event_date_basis": "announcement",
+        "event_status_effect": "deprecated",
+        "event_type": "deprecation_announced",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000271",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "The first-party announcement URL is preserved as primary evidence. Current migration documentation independently distinguishes the custody and self-custody products; secondary reporting corroborates the regional retirement schedule.",
+        "product_id": "wlr_prod_000153",
+        "security_scope": "none",
+        "title": "Wallet of Satoshi announces phased retirement of custodial wallet",
+        "user_actions_required": [
+          "migrate"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000269",
+        "id": "wlr_src_000549",
+        "is_primary": true,
+        "notes": "First-party Living Room of Satoshi release post for a Wallet of Satoshi beta on Android and iOS.",
+        "product_id": "wlr_prod_000153",
+        "published_at": "2019-04-01",
+        "publisher": "Living Room of Satoshi",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Wallet of Satoshi Beta Version Released!",
+        "url": "https://www.livingroomofsatoshi.com/wallet-of-satoshi-bitcoin-lightning-mobile-phone-wallet"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000271",
+        "id": "wlr_src_000553",
+        "is_primary": true,
+        "notes": "Exact first-party Wallet of Satoshi status URL cited by contemporaneous reporting and community archival discussion for the phased custodial-service retirement announcement.",
+        "product_id": "wlr_prod_000153",
+        "published_at": "2026-08-13",
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_social",
+        "title": "Wallet of Satoshi custodial-service phase-out announcement",
+        "url": "https://x.com/walletofsatoshi/status/2087729423969903068"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000271",
+        "id": "wlr_src_000554",
+        "is_primary": false,
+        "notes": "Secondary corroboration of the regional retirement schedule and June 30, 2027 migration deadline.",
+        "product_id": "wlr_prod_000153",
+        "published_at": "2026-08-16",
+        "publisher": "Blink",
+        "reliability": "medium",
+        "source_type": "news_article",
+        "title": "Weekly Brief 2026/33",
+        "url": "https://www.blink.sv/blog/weekly-brief-2026-33"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "product_lineage",
+        "entity_id": "wlr_ent_000104",
+        "event_id": null,
+        "id": "wlr_src_000555",
+        "is_primary": true,
+        "notes": "First-party migration instructions explicitly distinguish the Self-Custody Wallet from the WoS Custody Wallet and describe moving balances between them.",
+        "product_id": "wlr_prod_000153",
+        "product_ids": [
+          "wlr_prod_000153",
+          "wlr_prod_000154"
+        ],
+        "published_at": null,
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Move your funds to a new Self-Custody Wallet",
+        "url": "https://support.walletofsatoshi.com/en/support/solutions/articles/36000612407-move-your-funds-to-a-new-self-custody-wallet"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000153",
+  "identity": {
+    "aliases": [
+      "WoS Custody Wallet",
+      "Wallet of Satoshi Classic"
+    ],
+    "name": "Wallet of Satoshi Custody Wallet"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/products/wallet-of-satoshi-custody-wallet.json",
+    "relationship_boundary": "parent/predecessor/successor native IDs are preserved in current_state.native but are not typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_prod_000153",
+    "native_record_type": "wlr.product-record.v1",
+    "slug": "wallet-of-satoshi-custody-wallet"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/product/wallet-of-satoshi-custody-wallet/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/product--wallet-of-satoshi-custody-wallet.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/products/wallet-of-satoshi-custody-wallet.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-09-20"
+  }
+}

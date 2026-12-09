@@ -10687,5 +10687,265 @@
     "claim_scope": "event",
     "is_primary": false,
     "notes": "Contemporaneous reporting of the official 2026-11-26 announcement, corroborating the announcement date, the 2026-12-22 shutdown of mobile/web/API/SDK services, migration support until shutdown, and cancellation of the planned token."
+  },
+  {
+    "id": "wlr_src_000629",
+    "entity_id": "wlr_ent_000001",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000001",
+      "wlr_prod_000002",
+      "wlr_prod_000003",
+      "wlr_prod_000004",
+      "wlr_prod_000005"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Trezor firmware changelog: all versions and release dates",
+    "url": "https://trezor.io/other/product-updates/trezor-firmware-changelog-all-versions-and-release-dates",
+    "publisher": "Trezor",
+    "published_at": null,
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000630",
+    "entity_id": "wlr_ent_000002",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000010",
+      "wlr_prod_000011",
+      "wlr_prod_000012",
+      "wlr_prod_000008",
+      "wlr_prod_000009"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Latest Ledger OS updates for Ledger devices",
+    "url": "https://support.ledger.com/article/7103926130845-zd",
+    "publisher": "Ledger",
+    "published_at": "2026-10-01",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000631",
+    "entity_id": "wlr_ent_000002",
+    "product_id": "wlr_prod_000007",
+    "product_ids": [
+      "wlr_prod_000007"
+    ],
+    "event_id": null,
+    "source_type": "official_statement",
+    "title": "Update Ledger OS from outdated versions on the Ledger Nano S",
+    "url": "https://support.ledger.com/article/Update-Ledger-OS-from-outdated-versions-on-the-Ledger-Nano-S",
+    "publisher": "Ledger",
+    "published_at": null,
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000632",
+    "entity_id": "wlr_ent_000003",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000016",
+      "wlr_prod_000017"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "COLDCARD Mk5/Mk4 firmware downloads",
+    "url": "https://coldcard.com/downloads/mk",
+    "publisher": "Coinkite",
+    "published_at": "2026-09-30",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000633",
+    "entity_id": "wlr_ent_000003",
+    "product_id": "wlr_prod_000018",
+    "product_ids": [
+      "wlr_prod_000018"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "COLDCARD firmware downloads",
+    "url": "https://coldcard.com/downloads",
+    "publisher": "Coinkite",
+    "published_at": "2026-09-30",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000634",
+    "entity_id": "wlr_ent_000003",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000014",
+      "wlr_prod_000015"
+    ],
+    "event_id": null,
+    "source_type": "official_security_advisory",
+    "title": "Current COLDCARD security status",
+    "url": "https://coldcard.com/security/status",
+    "publisher": "Coinkite",
+    "published_at": null,
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000635",
+    "entity_id": "wlr_ent_000007",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000029",
+      "wlr_prod_000030"
+    ],
+    "event_id": null,
+    "source_type": "official_blog",
+    "title": "BitBox 08.2026 Dixence update",
+    "url": "https://blog.bitbox.swiss/en/bitbox-08-2026-dixence-update/",
+    "publisher": "BitBox",
+    "published_at": "2026-08-17",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000636",
+    "entity_id": "wlr_ent_000013",
+    "product_id": "wlr_prod_000041",
+    "product_ids": [
+      "wlr_prod_000041"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Keystone firmware update",
+    "url": "https://www.keyst.one/firmware",
+    "publisher": "Keystone",
+    "published_at": "2026-11-24",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000637",
+    "entity_id": "wlr_ent_000037",
+    "product_id": "wlr_prod_000086",
+    "product_ids": [
+      "wlr_prod_000086"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "OneKey Pro firmware update log",
+    "url": "https://help.onekey.so/en/articles/11461394-onekey-pro-firmware-update-log",
+    "publisher": "OneKey",
+    "published_at": "2026-07-03",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000638",
+    "entity_id": "wlr_ent_000037",
+    "product_id": "wlr_prod_000165",
+    "product_ids": [
+      "wlr_prod_000165"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "OneKey Pro 2 changelog",
+    "url": "https://help.onekey.so/en/articles/17254558-onekey-pro-2-changelog",
+    "publisher": "OneKey",
+    "published_at": null,
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000639",
+    "entity_id": "wlr_ent_000008",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000032",
+      "wlr_prod_000033",
+      "wlr_prod_000034"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Blockstream Jade changelog",
+    "url": "https://github.com/blockstream/jade/blob/HEAD/CHANGELOG.md",
+    "publisher": "Blockstream",
+    "published_at": "2026-08-22",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000640",
+    "entity_id": "wlr_ent_000098",
+    "product_id": "wlr_prod_000147",
+    "product_ids": [
+      "wlr_prod_000147"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "KeepKey firmware 7.14.2",
+    "url": "https://docs.keepkey.com/docs/firmware/7-14-2",
+    "publisher": "KeepKey",
+    "published_at": "2026-10-16",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000641",
+    "entity_id": "wlr_ent_000017",
+    "product_id": "wlr_prod_000051",
+    "product_ids": [
+      "wlr_prod_000051"
+    ],
+    "event_id": null,
+    "source_type": "official_blog",
+    "title": "Foundation updates",
+    "url": "https://foundation.xyz/category/updates/",
+    "publisher": "Foundation",
+    "published_at": "2025-12-12",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
   }
 ]

@@ -151,6 +151,25 @@
         "source_type": "official_blog",
         "title": "Announcing Our $7M Seed Round",
         "url": "https://foundation.xyz/2022/12/announcing-our-7m-seed-round/"
+      },
+      {
+        "accessed_at": "2026-12-09",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000017",
+        "event_id": null,
+        "id": "wlr_src_000641",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000051",
+        "product_ids": [
+          "wlr_prod_000051"
+        ],
+        "published_at": "2025-12-12",
+        "publisher": "Foundation",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Foundation updates",
+        "url": "https://foundation.xyz/category/updates/"
       }
     ]
   },

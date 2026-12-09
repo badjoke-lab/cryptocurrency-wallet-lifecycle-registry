@@ -1,0 +1,155 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "launch_date": "2025-07-01",
+      "launch_date_precision": "day",
+      "parent_entity": {
+        "canonical_name": "Wallet of Satoshi",
+        "id": "wlr_ent_000104",
+        "slug": "wallet-of-satoshi",
+        "status": "active",
+        "wallet_type": "software"
+      },
+      "predecessor_product_id": null,
+      "product_type": "mobile_app",
+      "sales_status": "not_applicable",
+      "status": "active",
+      "successor_product_id": null,
+      "support_status": "unknown"
+    },
+    "status": "active"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000154"
+        ],
+        "confidence": "high",
+        "description": "Wallet of Satoshi and Spark announced a Spark-powered self-custodial Lightning wallet beta, adding a materially different custody and recovery model under the Wallet of Satoshi brand.",
+        "entity_id": "wlr_ent_000104",
+        "event_date": "2025-07-01",
+        "event_date_basis": "release",
+        "event_status_effect": "active",
+        "event_type": "product_released",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000270",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "Spark's dated announcement establishes the release date; Wallet of Satoshi's own support forum independently describes the Spark integration and self-custody beta.",
+        "product_id": "wlr_prod_000154",
+        "security_scope": "none",
+        "title": "Spark-powered self-custody Wallet of Satoshi enters beta"
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000270",
+        "id": "wlr_src_000550",
+        "is_primary": true,
+        "notes": "Direct Spark partnership announcement stating Wallet of Satoshi was live on Spark and rolling out a self-custodial Lightning wallet beta.",
+        "product_id": "wlr_prod_000154",
+        "published_at": "2025-07-01",
+        "publisher": "Spark",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Wallet of Satoshi x Spark: Self-Custody Lightning Is So Back",
+        "url": "https://www.spark.money/news/wallet-of-satoshi-spark-partnership"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "architecture",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000270",
+        "id": "wlr_src_000551",
+        "is_primary": true,
+        "notes": "First-party Wallet of Satoshi forum announcement describing the Spark-powered self-custody beta.",
+        "product_id": "wlr_prod_000154",
+        "published_at": null,
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Wallet of Satoshi x Spark — Self-Custody, Simplified",
+        "url": "https://support.walletofsatoshi.com/en/support/discussions/topics/36000036486"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "architecture",
+        "entity_id": "wlr_ent_000104",
+        "event_id": null,
+        "id": "wlr_src_000552",
+        "is_primary": true,
+        "notes": "First-party support documentation stating that Wallet of Satoshi Self-Custody uses Spark and that its 12-word recovery phrase is used with Spark-specific key derivation.",
+        "product_id": "wlr_prod_000154",
+        "published_at": null,
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "About Your Recovery Phrase",
+        "url": "https://support.walletofsatoshi.com/en/support/solutions/articles/36000614726-about-your-recovery-phrase"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "product_lineage",
+        "entity_id": "wlr_ent_000104",
+        "event_id": null,
+        "id": "wlr_src_000555",
+        "is_primary": true,
+        "notes": "First-party migration instructions explicitly distinguish the Self-Custody Wallet from the WoS Custody Wallet and describe moving balances between them.",
+        "product_id": "wlr_prod_000153",
+        "product_ids": [
+          "wlr_prod_000153",
+          "wlr_prod_000154"
+        ],
+        "published_at": null,
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Move your funds to a new Self-Custody Wallet",
+        "url": "https://support.walletofsatoshi.com/en/support/solutions/articles/36000612407-move-your-funds-to-a-new-self-custody-wallet"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000154",
+  "identity": {
+    "aliases": [
+      "WoS Self-Custody Wallet"
+    ],
+    "name": "Wallet of Satoshi Self-Custody"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/products/wallet-of-satoshi-self-custody.json",
+    "relationship_boundary": "parent/predecessor/successor native IDs are preserved in current_state.native but are not typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_prod_000154",
+    "native_record_type": "wlr.product-record.v1",
+    "slug": "wallet-of-satoshi-self-custody"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/product/wallet-of-satoshi-self-custody/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/product--wallet-of-satoshi-self-custody.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/products/wallet-of-satoshi-self-custody.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-09-20"
+  }
+}

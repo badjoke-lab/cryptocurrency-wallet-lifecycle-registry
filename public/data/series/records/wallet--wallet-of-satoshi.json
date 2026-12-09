@@ -1,0 +1,273 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "current_vendor": null,
+      "custody_model": "hybrid",
+      "open_source_status": null,
+      "product_ids": [
+        "wlr_prod_000153",
+        "wlr_prod_000154"
+      ],
+      "status": "active",
+      "wallet_type": "software",
+      "website_status": null
+    },
+    "status": "active"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000153"
+        ],
+        "confidence": "high",
+        "description": "Living Room of Satoshi published a Wallet of Satoshi beta release for Android and iOS, documenting the early custodial account-based product and its mobile distribution.",
+        "entity_id": "wlr_ent_000104",
+        "event_date": "2019-04-01",
+        "event_date_basis": "release",
+        "event_status_effect": "active",
+        "event_type": "launched",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000269",
+        "impact_level": "medium",
+        "is_major_event": true,
+        "notes": "This event records the dated beta release. The product launch field remains at year precision because the source does not establish that April 1 was the first-ever availability day.",
+        "product_id": "wlr_prod_000153",
+        "security_scope": "none",
+        "title": "Wallet of Satoshi beta released for Android and iOS"
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000154"
+        ],
+        "confidence": "high",
+        "description": "Wallet of Satoshi and Spark announced a Spark-powered self-custodial Lightning wallet beta, adding a materially different custody and recovery model under the Wallet of Satoshi brand.",
+        "entity_id": "wlr_ent_000104",
+        "event_date": "2025-07-01",
+        "event_date_basis": "release",
+        "event_status_effect": "active",
+        "event_type": "product_released",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000270",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "Spark's dated announcement establishes the release date; Wallet of Satoshi's own support forum independently describes the Spark integration and self-custody beta.",
+        "product_id": "wlr_prod_000154",
+        "security_scope": "none",
+        "title": "Spark-powered self-custody Wallet of Satoshi enters beta"
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000153"
+        ],
+        "confidence": "high",
+        "description": "Wallet of Satoshi announced a phased retirement of its legacy custodial wallet in favor of the self-custody product, with regional restrictions on new custodial invoice creation and a migration period for existing balances.",
+        "entity_id": "wlr_ent_000104",
+        "event_date": "2026-08-13",
+        "event_date_basis": "announcement",
+        "event_status_effect": "deprecated",
+        "event_type": "deprecation_announced",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000271",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "The first-party announcement URL is preserved as primary evidence. Current migration documentation independently distinguishes the custody and self-custody products; secondary reporting corroborates the regional retirement schedule.",
+        "product_id": "wlr_prod_000153",
+        "security_scope": "none",
+        "title": "Wallet of Satoshi announces phased retirement of custodial wallet",
+        "user_actions_required": [
+          "migrate"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000269",
+        "id": "wlr_src_000549",
+        "is_primary": true,
+        "notes": "First-party Living Room of Satoshi release post for a Wallet of Satoshi beta on Android and iOS.",
+        "product_id": "wlr_prod_000153",
+        "published_at": "2019-04-01",
+        "publisher": "Living Room of Satoshi",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Wallet of Satoshi Beta Version Released!",
+        "url": "https://www.livingroomofsatoshi.com/wallet-of-satoshi-bitcoin-lightning-mobile-phone-wallet"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000270",
+        "id": "wlr_src_000550",
+        "is_primary": true,
+        "notes": "Direct Spark partnership announcement stating Wallet of Satoshi was live on Spark and rolling out a self-custodial Lightning wallet beta.",
+        "product_id": "wlr_prod_000154",
+        "published_at": "2025-07-01",
+        "publisher": "Spark",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Wallet of Satoshi x Spark: Self-Custody Lightning Is So Back",
+        "url": "https://www.spark.money/news/wallet-of-satoshi-spark-partnership"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "architecture",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000270",
+        "id": "wlr_src_000551",
+        "is_primary": true,
+        "notes": "First-party Wallet of Satoshi forum announcement describing the Spark-powered self-custody beta.",
+        "product_id": "wlr_prod_000154",
+        "published_at": null,
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Wallet of Satoshi x Spark — Self-Custody, Simplified",
+        "url": "https://support.walletofsatoshi.com/en/support/discussions/topics/36000036486"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "architecture",
+        "entity_id": "wlr_ent_000104",
+        "event_id": null,
+        "id": "wlr_src_000552",
+        "is_primary": true,
+        "notes": "First-party support documentation stating that Wallet of Satoshi Self-Custody uses Spark and that its 12-word recovery phrase is used with Spark-specific key derivation.",
+        "product_id": "wlr_prod_000154",
+        "published_at": null,
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "About Your Recovery Phrase",
+        "url": "https://support.walletofsatoshi.com/en/support/solutions/articles/36000614726-about-your-recovery-phrase"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000271",
+        "id": "wlr_src_000553",
+        "is_primary": true,
+        "notes": "Exact first-party Wallet of Satoshi status URL cited by contemporaneous reporting and community archival discussion for the phased custodial-service retirement announcement.",
+        "product_id": "wlr_prod_000153",
+        "published_at": "2026-08-13",
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_social",
+        "title": "Wallet of Satoshi custodial-service phase-out announcement",
+        "url": "https://x.com/walletofsatoshi/status/2087729423969903068"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000104",
+        "event_id": "wlr_ev_000271",
+        "id": "wlr_src_000554",
+        "is_primary": false,
+        "notes": "Secondary corroboration of the regional retirement schedule and June 30, 2027 migration deadline.",
+        "product_id": "wlr_prod_000153",
+        "published_at": "2026-08-16",
+        "publisher": "Blink",
+        "reliability": "medium",
+        "source_type": "news_article",
+        "title": "Weekly Brief 2026/33",
+        "url": "https://www.blink.sv/blog/weekly-brief-2026-33"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "product_lineage",
+        "entity_id": "wlr_ent_000104",
+        "event_id": null,
+        "id": "wlr_src_000555",
+        "is_primary": true,
+        "notes": "First-party migration instructions explicitly distinguish the Self-Custody Wallet from the WoS Custody Wallet and describe moving balances between them.",
+        "product_id": "wlr_prod_000153",
+        "product_ids": [
+          "wlr_prod_000153",
+          "wlr_prod_000154"
+        ],
+        "published_at": null,
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Move your funds to a new Self-Custody Wallet",
+        "url": "https://support.walletofsatoshi.com/en/support/solutions/articles/36000612407-move-your-funds-to-a-new-self-custody-wallet"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "entity",
+        "entity_id": "wlr_ent_000104",
+        "event_id": null,
+        "id": "wlr_src_000556",
+        "is_primary": true,
+        "notes": "First-party contact page identifies the trade name as Wallet of Satoshi PTY LTD.",
+        "product_id": null,
+        "published_at": null,
+        "publisher": "Wallet of Satoshi",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Contact information",
+        "url": "https://shop.walletofsatoshi.com/policies/contact-information"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "entity",
+        "entity_id": "wlr_ent_000104",
+        "event_id": null,
+        "id": "wlr_src_000557",
+        "is_primary": true,
+        "notes": "Australian government business-register record identifies WALLET OF SATOSHI PTY LTD as an active Australian private company.",
+        "product_id": null,
+        "published_at": null,
+        "publisher": "Australian Business Register",
+        "reliability": "high",
+        "source_type": "database_reference",
+        "title": "Current details for ABN 13 630 329 690",
+        "url": "https://abr.business.gov.au/ABN/View?abn=13630329690"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000104",
+  "identity": {
+    "aliases": [
+      "WoS"
+    ],
+    "name": "Wallet of Satoshi"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/wallets/wallet-of-satoshi.json",
+    "relationship_boundary": "wallet-to-product links are preserved as native product_ids but are not emitted as typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_ent_000104",
+    "native_record_type": "wlr.wallet-record.v1",
+    "slug": "wallet-of-satoshi"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/wallet/wallet-of-satoshi/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/wallet--wallet-of-satoshi.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/wallets/wallet-of-satoshi.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-09-20"
+  }
+}

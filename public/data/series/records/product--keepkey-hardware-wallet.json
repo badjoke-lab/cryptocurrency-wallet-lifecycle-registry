@@ -109,6 +109,25 @@
         "source_type": "official_statement",
         "title": "[SCP-71] Proposal to Create the KeepKey Workstream",
         "url": "https://forum.shapeshift.com/t/scp-71-proposal-to-create-the-keepkey-workstream/429"
+      },
+      {
+        "accessed_at": "2026-12-09",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000098",
+        "event_id": null,
+        "id": "wlr_src_000640",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000147",
+        "product_ids": [
+          "wlr_prod_000147"
+        ],
+        "published_at": "2026-10-16",
+        "publisher": "KeepKey",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "KeepKey firmware 7.14.2",
+        "url": "https://docs.keepkey.com/docs/firmware/7-14-2"
       }
     ]
   },

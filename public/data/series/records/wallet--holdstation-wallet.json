@@ -1,0 +1,202 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "current_vendor": null,
+      "custody_model": "unknown",
+      "open_source_status": null,
+      "product_ids": [
+        "wlr_prod_000156",
+        "wlr_prod_000157"
+      ],
+      "status": "active",
+      "wallet_type": "software",
+      "website_status": null
+    },
+    "status": "active"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000156"
+        ],
+        "confidence": "high",
+        "description": "Holdstation's roadmap and November 2022 first-party wallet tutorial establish a 2022 introduction of Holdstation Wallet as a self-custodial mobile wallet using a Secret Recovery Phrase/private key controlled by the user.",
+        "entity_id": "wlr_ent_000106",
+        "event_date": "2022",
+        "event_date_basis": "approximate",
+        "event_status_effect": "active",
+        "event_type": "launched",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000275",
+        "impact_level": "medium",
+        "is_major_event": true,
+        "notes": "Only year precision is used. The November tutorial proves the product existed by 2022-11-02, while Holdstation's roadmap places introduction in Q3/Q4 2022; neither source justifies inventing a specific first-launch day.",
+        "product_id": "wlr_prod_000156",
+        "security_scope": "none",
+        "title": "Holdstation Wallet introduced as a self-custodial mobile wallet"
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000156"
+        ],
+        "confidence": "high",
+        "description": "Holdstation instructed wallet users to back up their recovery material, uninstall the old Holdstation app and install the latest March 2026 wallet version as a mandatory security upgrade.",
+        "entity_id": "wlr_ent_000106",
+        "event_date": "2026-03-13",
+        "event_date_basis": "announcement",
+        "event_status_effect": "active",
+        "event_type": "software_fix",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000276",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "The first-party notice calls this a mandatory security patch/upgrade but does not identify a specific vulnerability root cause or establish a canonical amount of affected funds. WLR records the remediation action without inventing an exploit or loss event.",
+        "product_id": "wlr_prod_000156",
+        "security_scope": "mobile_app",
+        "title": "Holdstation requires mandatory wallet security upgrade",
+        "user_actions_required": [
+          "update"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000106",
+        "event_id": "wlr_ev_000275",
+        "id": "wlr_src_000565",
+        "is_primary": true,
+        "notes": "First-party wallet tutorial establishing product existence in 2022, iPhone distribution, self-custody, user-held recovery phrase/private key and Holdstation's lack of wallet control.",
+        "product_id": "wlr_prod_000156",
+        "published_at": "2022-11-02",
+        "publisher": "Holdstation",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "How To Use Your Holdstation Wallet?",
+        "url": "https://holdstation.medium.com/how-to-use-your-holdstation-wallet-2a12f19f966f"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "launch_date",
+        "entity_id": "wlr_ent_000106",
+        "event_id": "wlr_ev_000275",
+        "id": "wlr_src_000566",
+        "is_primary": true,
+        "notes": "First-party roadmap places 'Introduce Holdstation Wallet: User-friendly self-custodial wallet' in Q3 & Q4 2022, supporting year-level launch precision only.",
+        "product_id": "wlr_prod_000156",
+        "published_at": null,
+        "publisher": "Holdstation",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Holdstation Whitepaper",
+        "url": "https://static.holdstation.com/doc/Holdstation-Whitepaper.pdf"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "architecture",
+        "entity_id": "wlr_ent_000106",
+        "event_id": null,
+        "id": "wlr_src_000567",
+        "is_primary": true,
+        "notes": "Used for the documented on-device seed/private-key and self-custody architecture of the original mobile wallet.",
+        "product_id": "wlr_prod_000156",
+        "published_at": "2022-11-02",
+        "publisher": "Holdstation",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "How To Use Your Holdstation Wallet?",
+        "url": "https://holdstation.medium.com/how-to-use-your-holdstation-wallet-2a12f19f966f"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "status",
+        "entity_id": "wlr_ent_000106",
+        "event_id": null,
+        "id": "wlr_src_000568",
+        "is_primary": true,
+        "notes": "Current first-party documentation links the latest Holdstation Wallet app distribution for iOS and Android and establishes continued wallet-product availability.",
+        "product_id": "wlr_prod_000156",
+        "published_at": null,
+        "publisher": "Holdstation",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Spot Trading",
+        "url": "https://docs.holdstation.com/holdstation/user-guide/spot-trading"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "product",
+        "entity_id": "wlr_ent_000106",
+        "event_id": null,
+        "id": "wlr_src_000569",
+        "is_primary": false,
+        "notes": "Current World ecosystem listing identifies Holdstation as the builder, classifies the product as a Mini App, and describes token management, transfer, trading and earning functionality.",
+        "product_id": "wlr_prod_000157",
+        "published_at": null,
+        "publisher": "World",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Holdstation Wallet — World ecosystem",
+        "url": "https://world.org/ecosystem/app_0d4b759921490adc1f2bd569fda9b53a"
+      },
+      {
+        "accessed_at": "2026-09-20",
+        "claim_scope": "security_fix",
+        "entity_id": "wlr_ent_000106",
+        "event_id": "wlr_ev_000276",
+        "id": "wlr_src_000570",
+        "is_primary": true,
+        "notes": "First-party mandatory upgrade notice directing users to back up the seed/private key, uninstall the old app and reinstall the latest wallet from the App Store or Google Play.",
+        "product_id": "wlr_prod_000156",
+        "published_at": "2026-03-13",
+        "publisher": "Holdstation",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Mandatory Security Upgrade: Update Your Holdstation Wallet (March 2026)",
+        "url": "https://blog.holdstation.com/en/holdstation-wallet-security-upgrade/"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000106",
+  "identity": {
+    "aliases": [
+      "Holdstation",
+      "Holdstation Smart Wallet"
+    ],
+    "name": "Holdstation Wallet"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/wallets/holdstation-wallet.json",
+    "relationship_boundary": "wallet-to-product links are preserved as native product_ids but are not emitted as typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_ent_000106",
+    "native_record_type": "wlr.wallet-record.v1",
+    "slug": "holdstation-wallet"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/wallet/holdstation-wallet/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/wallet--holdstation-wallet.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/wallets/holdstation-wallet.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-09-20"
+  }
+}

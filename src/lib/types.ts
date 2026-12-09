@@ -26,6 +26,14 @@ export type WalletEntity = {
   system_components?:Array<Record<string,unknown>>
 }
 
+export type FirmwareInfo = {
+  latest_stable_version?:string|null
+  latest_stable_release_date?:string|null
+  release_notes_url?:string|null
+  checked_at:string
+  notes?:string
+}
+
 export type WalletProduct = {
   id:string
   entity_id:string
@@ -54,6 +62,7 @@ export type WalletProduct = {
   notes?:string
   official_url?:string|null
   source_code_url?:string|null
+  firmware?:FirmwareInfo|null
   system_components?:Array<Record<string,unknown>>
 }
 
