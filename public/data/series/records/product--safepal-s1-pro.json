@@ -109,6 +109,25 @@
         "source_type": "official_statement",
         "title": "SafePal Products — Hardware Wallets",
         "url": "https://www.safepal.com/en/store"
+      },
+      {
+        "accessed_at": "2026-12-10",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000026",
+        "event_id": null,
+        "id": "wlr_src_000643",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000071",
+        "product_ids": [
+          "wlr_prod_000071"
+        ],
+        "published_at": "2026-11-11",
+        "publisher": "SafePal",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "S1 Pro Firmware Upgrade History",
+        "url": "https://safepalsupport.zendesk.com/hc/en-us/articles/18732525068187-S1-Pro-Firmware-Upgrade-History"
       }
     ]
   },
