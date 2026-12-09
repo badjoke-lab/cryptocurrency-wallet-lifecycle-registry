@@ -48,7 +48,7 @@ export default function AffiliateLinks({ providerName, disclosureLabel, disclosu
       <div className="affiliate-links">
         {links.map((link) => (
           <a
-            key={link.url}
+            key={`${link.url}-${link.label}`}
             className="secondary-action"
             href={link.url}
             target="_blank"

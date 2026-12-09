@@ -37,10 +37,39 @@
       "id": "trezor",
       "provider_name": "Trezor",
       "network": "Trezor Affiliate Program",
-      "status": "pending_review",
+      "status": "active",
       "entity_slug": "trezor",
-      "store": null,
-      "products": []
+      "store": {
+        "label": "Trezor official store",
+        "url": "https://affil.trezor.io/aff_c?offer_id=137&aff_id=847082"
+      },
+      "products": [
+        {
+          "product_slug": "trezor-model-one",
+          "label": "Buy Trezor Model One at the official store",
+          "url": "https://affil.trezor.io/aff_c?offer_id=137&aff_id=847082"
+        },
+        {
+          "product_slug": "trezor-model-t",
+          "label": "Buy Trezor Model T at the official store",
+          "url": "https://affil.trezor.io/aff_c?offer_id=137&aff_id=847082"
+        },
+        {
+          "product_slug": "trezor-safe-3",
+          "label": "Buy Trezor Safe 3 at the official store",
+          "url": "https://affil.trezor.io/aff_c?offer_id=169&aff_id=847082"
+        },
+        {
+          "product_slug": "trezor-safe-5",
+          "label": "Buy Trezor Safe 5 at the official store",
+          "url": "https://affil.trezor.io/aff_c?offer_id=235&aff_id=847082"
+        },
+        {
+          "product_slug": "trezor-safe-7",
+          "label": "Buy Trezor Safe 7 at the official store",
+          "url": "https://affil.trezor.io/aff_c?offer_id=352&aff_id=847082"
+        }
+      ]
     },
     {
       "id": "ledger",
