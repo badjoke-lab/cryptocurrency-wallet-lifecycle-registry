@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Chip from '../../../components/chip'
+import AffiliateBuyLink from '../../../components/affiliate-buy-link'
 import FirmwareTable from '../../../components/firmware-table'
+import { affiliateDisclosure, affiliateLinkForProduct } from '../../../lib/affiliates'
 import { byEntityId, byProductId, products } from '../../../lib/data'
 import { salesTone, statusTone, supportTone } from '../../../lib/ui'
 import type { WalletProduct } from '../../../lib/types'
@@ -111,6 +113,10 @@ export default function HardwareSupportStatusPage() {
           are shown per device instead.
         </p>
       </section>
+
+      <p className="affiliate-note">
+        <strong>{affiliateDisclosure.label}:</strong> {affiliateDisclosure.note}
+      </p>
 
       <dl className="facts">
         <div><dt>Hardware devices recorded</dt><dd>{devices.length}</dd></div>
@@ -226,6 +232,14 @@ export default function HardwareSupportStatusPage() {
                     {device.sales_end_date ? ` · Sales ended ${device.sales_end_date}` : ''}
                   </span>
                   <span>{firmwareLine(device)}</span>
+                  {(() => {
+                    const affiliate = affiliateLinkForProduct(device.slug)
+                    return affiliate ? (
+                      <p>
+                        <AffiliateBuyLink providerName={affiliate.program.provider_name} label={affiliate.link.label} url={affiliate.link.url} />
+                      </p>
+                    ) : null
+                  })()}
                   {commitments.length ? (
                     <p>{commitments.map(([key, value]) => `${humanize(key)}: ${value}`).join(' · ')}</p>
                   ) : null}
