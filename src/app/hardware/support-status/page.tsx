@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Chip from '../../../components/chip'
+import FirmwareTable from '../../../components/firmware-table'
 import { byEntityId, byProductId, products } from '../../../lib/data'
 import { salesTone, statusTone, supportTone } from '../../../lib/ui'
 import type { WalletProduct } from '../../../lib/types'
@@ -23,6 +24,14 @@ function yearsBetween(start: string, end: string) {
   const days = (new Date(end).getTime() - new Date(start).getTime()) / 86_400_000
   if (!Number.isFinite(days) || days < 0) return null
   return (days / 365.25).toFixed(1)
+}
+
+function firmwareLine(device: WalletProduct) {
+  const fw = device.firmware
+  if (!fw) return 'Latest stable firmware: unknown (not yet checked)'
+  const version = fw.latest_stable_version ?? 'unknown'
+  const date = fw.latest_stable_release_date ?? 'release date unknown'
+  return `Latest stable firmware: ${version} · ${date} · checked ${fw.checked_at}`
 }
 
 function isEnded(product: WalletProduct) {
@@ -57,6 +66,17 @@ export default function HardwareSupportStatusPage() {
   const withSuccessor = devices.filter((device) => device.successor_product_id).length
   const latestVerified = devices.map((device) => device.last_verified_at).filter(Boolean).sort().at(-1) ?? '—'
   const ended = devices.filter(isEnded)
+  const firmwareRecorded = devices.filter((device) => device.firmware?.latest_stable_version).length
+  const firmwareRows = devices.map((device) => ({
+    id: device.id,
+    slug: device.slug,
+    productName: device.product_name,
+    makerName: byEntityId.get(device.entity_id)?.canonical_name ?? 'Unknown',
+    version: device.firmware?.latest_stable_version ?? null,
+    releaseDate: device.firmware?.latest_stable_release_date ?? null,
+    releaseNotesUrl: device.firmware?.release_notes_url ?? null,
+    checkedAt: device.firmware?.checked_at ?? null,
+  }))
 
   return (
     <article className="page">
@@ -101,7 +121,25 @@ export default function HardwareSupportStatusPage() {
         <div><dt>Support ended</dt><dd>{supportEnded}</dd></div>
         <div><dt>Support unknown</dt><dd>{supportUnknown}</dd></div>
         <div><dt>With a recorded successor</dt><dd>{withSuccessor}</dd></div>
+        <div><dt>Firmware version recorded</dt><dd>{firmwareRecorded} of {devices.length}</dd></div>
       </dl>
+
+      <section className="section" aria-labelledby="firmware-title">
+        <div className="section-heading">
+          <div>
+            <p className="kicker">Firmware</p>
+            <h2 id="firmware-title">Latest stable firmware by device</h2>
+          </div>
+          <p>
+            The latest stable (non-beta) firmware version and release date confirmed from official release notes, with the
+            date WLR last checked. Coverage starts with makers whose official release information is readily available and
+            expands gradually: {firmwareRecorded} of {devices.length} recorded devices have a firmware version recorded so
+            far. “Unknown” means not yet confirmed from official information — it does not mean support has ended, and an
+            old firmware date alone is never treated as evidence that support has ended.
+          </p>
+        </div>
+        <FirmwareTable rows={firmwareRows} />
+      </section>
 
       <section className="section" aria-labelledby="ended-title">
         <div className="section-heading">
@@ -187,6 +225,7 @@ export default function HardwareSupportStatusPage() {
                     {device.generation ? ` · Generation ${device.generation}` : ''}
                     {device.sales_end_date ? ` · Sales ended ${device.sales_end_date}` : ''}
                   </span>
+                  <span>{firmwareLine(device)}</span>
                   {commitments.length ? (
                     <p>{commitments.map(([key, value]) => `${humanize(key)}: ${value}`).join(' · ')}</p>
                   ) : null}

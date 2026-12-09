@@ -52,6 +52,15 @@ for r in data['evidence']:
     for eid in evidence_event_ids:
         if eid not in evs: errors.append(f"bad evidence event ref: {r['id']} -> {eid}")
         elif evs[eid]['entity_id'] != r['entity_id']: errors.append(f"evidence event/entity mismatch: {r['id']} -> {eid}")
+
+for r in data['products']:
+    fw=r.get('firmware')
+    if fw is None: continue
+    if r['product_type'] != 'hardware_device': errors.append(f"firmware on non-hardware product: {r['id']}")
+    if (fw.get('latest_stable_version') or fw.get('latest_stable_release_date')) and not fw.get('release_notes_url'):
+        errors.append(f"firmware without release notes url: {r['id']}")
+    if fw.get('latest_stable_release_date') and fw['latest_stable_release_date'] > fw['checked_at']:
+        errors.append(f"firmware release date after checked_at: {r['id']}")
 covered_events=set()
 for r in data['evidence']:
     if r.get('event_id'): covered_events.add(r['event_id'])
