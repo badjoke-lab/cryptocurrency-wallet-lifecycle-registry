@@ -107,6 +107,25 @@
         "source_type": "official_blog",
         "title": "PIN it on the Device: A Prokey Firmware Update",
         "url": "https://prokey.io/blog/new-firmware-update-prokey"
+      },
+      {
+        "accessed_at": "2026-12-10",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000100",
+        "event_id": null,
+        "id": "wlr_src_000652",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000149",
+        "product_ids": [
+          "wlr_prod_000149"
+        ],
+        "published_at": null,
+        "publisher": "Prokey",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "New Prokey Firmware v1.10.5 announcement",
+        "url": "https://prokey.medium.com/new-prokey-firmware-v1-10-5-embracing-enhanced-transparency-a942361f142d"
       }
     ]
   },

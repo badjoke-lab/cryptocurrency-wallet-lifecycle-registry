@@ -358,6 +358,26 @@
         "source_type": "official_security_advisory",
         "title": "Current COLDCARD security status",
         "url": "https://coldcard.com/security/status"
+      },
+      {
+        "accessed_at": "2026-12-10",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000003",
+        "event_id": null,
+        "id": "wlr_src_000656",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": null,
+        "product_ids": [
+          "wlr_prod_000014",
+          "wlr_prod_000015"
+        ],
+        "published_at": "2026-07-31",
+        "publisher": "Coinkite",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "COLDCARD Mk3 downloads",
+        "url": "https://coldcard.com/downloads/mk3"
       }
     ]
   },

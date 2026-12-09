@@ -119,6 +119,25 @@
         "source_type": "official_blog",
         "title": "The end of the road for the BitBox01",
         "url": "https://blog.bitbox.swiss/en/the-end-of-the-road-for-the-bitbox01/"
+      },
+      {
+        "accessed_at": "2026-12-10",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000007",
+        "event_id": null,
+        "id": "wlr_src_000655",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000028",
+        "product_ids": [
+          "wlr_prod_000028"
+        ],
+        "published_at": "2020-08-05",
+        "publisher": "BitBox",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "BitBox01 MCU firmware releases",
+        "url": "https://github.com/BitBoxSwiss/mcu/releases"
       }
     ]
   },

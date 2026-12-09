@@ -133,6 +133,25 @@
         "source_type": "official_blog",
         "title": "GridPlus Hardware Wallets Could Have Helped Prevent the $1.5B Bybit Crypto Hack. Here's How.",
         "url": "https://gridplus.io/blogs/blog/how-the-gridplus-lattice1-could-have-helped-prevent-the-1-5b-bybit-crypto-hack"
+      },
+      {
+        "accessed_at": "2026-12-10",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000070",
+        "event_id": null,
+        "id": "wlr_src_000648",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000119",
+        "product_ids": [
+          "wlr_prod_000119"
+        ],
+        "published_at": "2025-10-08",
+        "publisher": "GridPlus",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "Lattice1 HSM firmware v0.18.9 release",
+        "url": "https://github.com/GridPlus/lattice-firmware-releases/releases/tag/hsm-0.18.9"
       }
     ]
   },

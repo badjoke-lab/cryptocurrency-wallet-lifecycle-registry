@@ -10947,5 +10947,293 @@
     "claim_scope": "firmware",
     "is_primary": true,
     "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000642",
+    "entity_id": "wlr_ent_000026",
+    "product_id": "wlr_prod_000070",
+    "product_ids": [
+      "wlr_prod_000070"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "S1 Firmware Upgrade History",
+    "url": "https://safepalsupport.zendesk.com/hc/en-us/articles/360047263792-S1-Firmware-Upgrade-History",
+    "publisher": "SafePal",
+    "published_at": "2026-11-11",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000643",
+    "entity_id": "wlr_ent_000026",
+    "product_id": "wlr_prod_000071",
+    "product_ids": [
+      "wlr_prod_000071"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "S1 Pro Firmware Upgrade History",
+    "url": "https://safepalsupport.zendesk.com/hc/en-us/articles/18732525068187-S1-Pro-Firmware-Upgrade-History",
+    "publisher": "SafePal",
+    "published_at": "2026-11-11",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000644",
+    "entity_id": "wlr_ent_000006",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000025",
+      "wlr_prod_000027"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Bitkey release notes",
+    "url": "https://bitkey.world/releases",
+    "publisher": "Bitkey",
+    "published_at": null,
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000645",
+    "entity_id": "wlr_ent_000035",
+    "product_id": "wlr_prod_000084",
+    "product_ids": [
+      "wlr_prod_000084"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "ELLIPAL wallet updates",
+    "url": "https://www.ellipal.com/pages/wallet-updates",
+    "publisher": "ELLIPAL",
+    "published_at": "2026-11-06",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000646",
+    "entity_id": "wlr_ent_000038",
+    "product_id": "wlr_prod_000087",
+    "product_ids": [
+      "wlr_prod_000087"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "D'CENT Biometric Wallet Firmware Changelog",
+    "url": "https://dcentwallet.zendesk.com/hc/en-us/articles/15162206196367-D-CENT-Biometric-Wallet-Firmware-Changelog",
+    "publisher": "DCENT",
+    "published_at": "2026-03-16",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000647",
+    "entity_id": "wlr_ent_000040",
+    "product_id": "wlr_prod_000089",
+    "product_ids": [
+      "wlr_prod_000089"
+    ],
+    "event_id": null,
+    "source_type": "official_statement",
+    "title": "NGRAVE ZERO firmware upgrade",
+    "url": "https://www.ngrave.io/en/firmware-upgrade",
+    "publisher": "NGRAVE",
+    "published_at": null,
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000648",
+    "entity_id": "wlr_ent_000070",
+    "product_id": "wlr_prod_000119",
+    "product_ids": [
+      "wlr_prod_000119"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Lattice1 HSM firmware v0.18.9 release",
+    "url": "https://github.com/GridPlus/lattice-firmware-releases/releases/tag/hsm-0.18.9",
+    "publisher": "GridPlus",
+    "published_at": "2025-10-08",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000649",
+    "entity_id": "wlr_ent_000073",
+    "product_id": "wlr_prod_000122",
+    "product_ids": [
+      "wlr_prod_000122"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Cypherock X1 firmware v0.6.3344 release",
+    "url": "https://github.com/Cypherock/x1_wallet_firmware/releases/tag/v0.6.3344",
+    "publisher": "Cypherock",
+    "published_at": "2026-12-03",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000650",
+    "entity_id": "wlr_ent_000074",
+    "product_id": "wlr_prod_000123",
+    "product_ids": [
+      "wlr_prod_000123"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "SeedSigner 0.8.7 release",
+    "url": "https://github.com/SeedSigner/seedsigner/releases/tag/0.8.7",
+    "publisher": "SeedSigner",
+    "published_at": "2026-07-08",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000651",
+    "entity_id": "wlr_ent_000099",
+    "product_id": "wlr_prod_000148",
+    "product_ids": [
+      "wlr_prod_000148"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Satochip applet releases",
+    "url": "https://github.com/Toporin/SatochipApplet/releases",
+    "publisher": "Satochip",
+    "published_at": null,
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000652",
+    "entity_id": "wlr_ent_000100",
+    "product_id": "wlr_prod_000149",
+    "product_ids": [
+      "wlr_prod_000149"
+    ],
+    "event_id": null,
+    "source_type": "official_statement",
+    "title": "New Prokey Firmware v1.10.5 announcement",
+    "url": "https://prokey.medium.com/new-prokey-firmware-v1-10-5-embracing-enhanced-transparency-a942361f142d",
+    "publisher": "Prokey",
+    "published_at": null,
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000653",
+    "entity_id": "wlr_ent_000017",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000050",
+      "wlr_prod_000051"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "Passport Core 2.4.0 release",
+    "url": "https://github.com/Foundation-Devices/passport2/releases",
+    "publisher": "Foundation",
+    "published_at": "2026-12-01",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000654",
+    "entity_id": "wlr_ent_000017",
+    "product_id": "wlr_prod_000052",
+    "product_ids": [
+      "wlr_prod_000052"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "KeyOS releases for Passport Prime",
+    "url": "https://github.com/Foundation-Devices/KeyOS/releases",
+    "publisher": "Foundation",
+    "published_at": "2026-10-22",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000655",
+    "entity_id": "wlr_ent_000007",
+    "product_id": "wlr_prod_000028",
+    "product_ids": [
+      "wlr_prod_000028"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "BitBox01 MCU firmware releases",
+    "url": "https://github.com/BitBoxSwiss/mcu/releases",
+    "publisher": "BitBox",
+    "published_at": "2020-08-05",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000656",
+    "entity_id": "wlr_ent_000003",
+    "product_id": null,
+    "product_ids": [
+      "wlr_prod_000014",
+      "wlr_prod_000015"
+    ],
+    "event_id": null,
+    "source_type": "release_notes",
+    "title": "COLDCARD Mk3 downloads",
+    "url": "https://coldcard.com/downloads/mk3",
+    "publisher": "Coinkite",
+    "published_at": "2026-07-31",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "firmware",
+    "is_primary": true,
+    "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
   }
 ]

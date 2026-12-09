@@ -330,6 +330,45 @@
         "source_type": "official_blog",
         "title": "Foundation updates",
         "url": "https://foundation.xyz/category/updates/"
+      },
+      {
+        "accessed_at": "2026-12-10",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000017",
+        "event_id": null,
+        "id": "wlr_src_000653",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": null,
+        "product_ids": [
+          "wlr_prod_000050",
+          "wlr_prod_000051"
+        ],
+        "published_at": "2026-12-01",
+        "publisher": "Foundation",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "Passport Core 2.4.0 release",
+        "url": "https://github.com/Foundation-Devices/passport2/releases"
+      },
+      {
+        "accessed_at": "2026-12-10",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000017",
+        "event_id": null,
+        "id": "wlr_src_000654",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000052",
+        "product_ids": [
+          "wlr_prod_000052"
+        ],
+        "published_at": "2026-10-22",
+        "publisher": "Foundation",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "KeyOS releases for Passport Prime",
+        "url": "https://github.com/Foundation-Devices/KeyOS/releases"
       }
     ]
   },

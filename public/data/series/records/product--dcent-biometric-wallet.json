@@ -164,6 +164,25 @@
         "source_type": "official_blog",
         "title": "Welcome to the new DCENT — why D'CENT became DCENT",
         "url": "https://store.dcentwallet.com/zh/blogs/post/dcent-is-now-dcent"
+      },
+      {
+        "accessed_at": "2026-12-10",
+        "claim_scope": "firmware",
+        "entity_id": "wlr_ent_000038",
+        "event_id": null,
+        "id": "wlr_src_000646",
+        "is_primary": true,
+        "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded.",
+        "product_id": "wlr_prod_000087",
+        "product_ids": [
+          "wlr_prod_000087"
+        ],
+        "published_at": "2026-03-16",
+        "publisher": "DCENT",
+        "reliability": "high",
+        "source_type": "release_notes",
+        "title": "D'CENT Biometric Wallet Firmware Changelog",
+        "url": "https://dcentwallet.zendesk.com/hc/en-us/articles/15162206196367-D-CENT-Biometric-Wallet-Firmware-Changelog"
       }
     ]
   },
