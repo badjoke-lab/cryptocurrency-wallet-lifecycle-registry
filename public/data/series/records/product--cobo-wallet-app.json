@@ -1,0 +1,132 @@
+{
+  "current_state": {
+    "native": {
+      "confidence": "high",
+      "launch_date": null,
+      "launch_date_precision": null,
+      "parent_entity": {
+        "canonical_name": "Cobo Wallet",
+        "id": "wlr_ent_000112",
+        "slug": "cobo-wallet",
+        "status": "discontinued",
+        "wallet_type": "software"
+      },
+      "predecessor_product_id": null,
+      "product_type": "mobile_app",
+      "sales_status": "not_applicable",
+      "status": "discontinued",
+      "successor_product_id": null,
+      "support_status": "ended"
+    },
+    "status": "discontinued"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "affected_product_ids": [
+          "wlr_prod_000168"
+        ],
+        "confidence": "high",
+        "description": "Cobo's consumer wallet app ceased service at 00:00 UTC+8 on 2026-12-01, following its shutdown notice dated 2026-10-15. The app had closed to new registrations in 2021 while Cobo focused on institutional wallet services. Users were instructed to withdraw all assets beforehand and to remove Cobo Wallet receiving addresses saved on other platforms. Assets remaining after shutdown are subject to a monthly account management fee of 2% of remaining assets, minimum USD 100 equivalent, deducted in the respective tokens starting 2027-01-01 for December 2026, until withdrawn or fully deducted.",
+        "entity_id": "wlr_ent_000112",
+        "event_date": "2026-12-01",
+        "event_date_basis": "effective",
+        "event_status_effect": "discontinued",
+        "event_type": "service_shutdown",
+        "funds_affected": "yes",
+        "id": "wlr_ev_000298",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "This shutdown covers the consumer app only; Cobo's institutional wallet business continues separately. Failure to withdraw before cessation was deemed agreement to the fee arrangement under the notice.",
+        "product_id": "wlr_prod_000168",
+        "security_scope": "none",
+        "title": "Cobo Wallet App ceases service; residual balances subject to monthly fee",
+        "user_actions_required": [
+          "move_funds"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "accessed_at": "2026-12-11",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000112",
+        "event_id": "wlr_ev_000298",
+        "event_ids": [
+          "wlr_ev_000298"
+        ],
+        "id": "wlr_src_000658",
+        "is_primary": true,
+        "notes": "First-party notice: consumer app closed to new registrations in 2021; service ceased 2026-12-01 00:00 UTC+8; residual assets incur a 2% monthly management fee with a USD 100 minimum, first charged 2027-01-01; institutional wallet services are separate.",
+        "product_id": "wlr_prod_000168",
+        "product_ids": [
+          "wlr_prod_000168"
+        ],
+        "published_at": "2026-10-15",
+        "publisher": "Cobo",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Cobo Wallet App (Consumer Wallet) Shutdown Notice",
+        "url": "https://www.cobo.com/post/Cobo-Wallet-2026-10-15-1406"
+      },
+      {
+        "accessed_at": "2026-12-11",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000112",
+        "event_id": "wlr_ev_000298",
+        "event_ids": [
+          "wlr_ev_000298"
+        ],
+        "id": "wlr_src_000659",
+        "is_primary": false,
+        "notes": "Contemporaneous reporting corroborating the official announcement, the 2026-12-01 cessation, the residual-balance fee, and that the shutdown applies only to the personal wallet app while institutional services continue.",
+        "product_id": "wlr_prod_000168",
+        "product_ids": [
+          "wlr_prod_000168"
+        ],
+        "published_at": "2026-10-17",
+        "publisher": "KuCoin",
+        "reliability": "medium",
+        "source_type": "news_article",
+        "title": "Cobo to Shut Down Retail Wallet App in December, Charging 2% Monthly on Remaining Funds",
+        "url": "https://www.kucoin.com/news/flash/cobo-to-shut-down-retail-wallet-app-in-december-charging-2-monthly-on-remaining-funds"
+      }
+    ]
+  },
+  "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000168",
+  "identity": {
+    "aliases": [],
+    "name": "Cobo Wallet App"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-cryptocurrency-wallet-lifecycle-registry",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://wlr.badjoke-lab.com/data/manifest.json",
+    "native_record": "https://wlr.badjoke-lab.com/data/products/cobo-wallet-app.json",
+    "relationship_boundary": "parent/predecessor/successor native IDs are preserved in current_state.native but are not typed Series relationships during Stage 3"
+  },
+  "record_key": {
+    "native_record_id": "wlr_prod_000168",
+    "native_record_type": "wlr.product-record.v1",
+    "slug": "cobo-wallet-app"
+  },
+  "registry_id": "cryptocurrency-wallet-lifecycle-registry",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://wlr.badjoke-lab.com/product/cobo-wallet-app/",
+    "machine": "https://wlr.badjoke-lab.com/data/series/records/product--cobo-wallet-app.json",
+    "native_machine": "https://wlr.badjoke-lab.com/data/products/cobo-wallet-app.json"
+  },
+  "verification": {
+    "last_verified_at": "2026-12-11"
+  }
+}

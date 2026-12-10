@@ -11254,5 +11254,49 @@
     "claim_scope": "firmware",
     "is_primary": true,
     "notes": "Official source checked for the latest stable firmware version and release date recorded on the linked product records. Beta and preview tracks are excluded."
+  },
+  {
+    "id": "wlr_src_000658",
+    "entity_id": "wlr_ent_000112",
+    "product_id": "wlr_prod_000168",
+    "product_ids": [
+      "wlr_prod_000168"
+    ],
+    "event_id": "wlr_ev_000298",
+    "event_ids": [
+      "wlr_ev_000298"
+    ],
+    "source_type": "official_statement",
+    "title": "Cobo Wallet App (Consumer Wallet) Shutdown Notice",
+    "url": "https://www.cobo.com/post/Cobo-Wallet-2026-10-15-1406",
+    "publisher": "Cobo",
+    "published_at": "2026-10-15",
+    "accessed_at": "2026-12-11",
+    "reliability": "high",
+    "claim_scope": "discontinuation",
+    "is_primary": true,
+    "notes": "First-party notice: consumer app closed to new registrations in 2021; service ceased 2026-12-01 00:00 UTC+8; residual assets incur a 2% monthly management fee with a USD 100 minimum, first charged 2027-01-01; institutional wallet services are separate."
+  },
+  {
+    "id": "wlr_src_000659",
+    "entity_id": "wlr_ent_000112",
+    "product_id": "wlr_prod_000168",
+    "product_ids": [
+      "wlr_prod_000168"
+    ],
+    "event_id": "wlr_ev_000298",
+    "event_ids": [
+      "wlr_ev_000298"
+    ],
+    "source_type": "news_article",
+    "title": "Cobo to Shut Down Retail Wallet App in December, Charging 2% Monthly on Remaining Funds",
+    "url": "https://www.kucoin.com/news/flash/cobo-to-shut-down-retail-wallet-app-in-december-charging-2-monthly-on-remaining-funds",
+    "publisher": "KuCoin",
+    "published_at": "2026-10-17",
+    "accessed_at": "2026-12-11",
+    "reliability": "medium",
+    "claim_scope": "event",
+    "is_primary": false,
+    "notes": "Contemporaneous reporting corroborating the official announcement, the 2026-12-01 cessation, the residual-balance fee, and that the shutdown applies only to the personal wallet app while institutional services continue."
   }
 ]

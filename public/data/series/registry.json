@@ -23,15 +23,14 @@
   "object_type": "registry_descriptor",
   "record_counts": {
     "native": {
-      "entities": 111,
-      "events": 294,
-      "evidence": 654,
-      "product_records": 167,
-      "products": 167,
-      "wallet_records": 111
+      "entities": 112,
+      "events": 295,
+      "evidence": 656,
+      "product_records": 168,
+      "products": 168,
+      "wallet_records": 112
     },
-    "primary_records": 111,
-    "relationships": 161
+    "primary_records": 112
   },
   "record_types": [
     {
@@ -61,12 +60,11 @@
       "/data/series/records/wallet--{slug}.json",
       "/data/series/records/product--{slug}.json"
     ],
-    "relationships": "/data/series/relationships.json",
     "search": "/",
     "stats": "/stats/"
   },
   "series_schema_version": "1.0.0",
   "verification": {
-    "last_verified_at": "2026-12-09"
+    "last_verified_at": "2026-12-11"
   }
 }

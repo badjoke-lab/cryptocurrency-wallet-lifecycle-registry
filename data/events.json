@@ -5833,5 +5833,28 @@
       "move_funds"
     ],
     "notes": "This entry records the announcement and phased restrictions; it does not claim the final 2026-12-22 shutdown has already occurred. Assets remain on-chain for users who export their seed phrase or private key, except Solana assets, which require withdrawal through Okto before the deadline."
+  },
+  {
+    "id": "wlr_ev_000298",
+    "entity_id": "wlr_ent_000112",
+    "product_id": "wlr_prod_000168",
+    "affected_product_ids": [
+      "wlr_prod_000168"
+    ],
+    "event_type": "service_shutdown",
+    "event_date": "2026-12-01",
+    "event_date_basis": "effective",
+    "title": "Cobo Wallet App ceases service; residual balances subject to monthly fee",
+    "description": "Cobo's consumer wallet app ceased service at 00:00 UTC+8 on 2026-12-01, following its shutdown notice dated 2026-10-15. The app had closed to new registrations in 2021 while Cobo focused on institutional wallet services. Users were instructed to withdraw all assets beforehand and to remove Cobo Wallet receiving addresses saved on other platforms. Assets remaining after shutdown are subject to a monthly account management fee of 2% of remaining assets, minimum USD 100 equivalent, deducted in the respective tokens starting 2027-01-01 for December 2026, until withdrawn or fully deducted.",
+    "confidence": "high",
+    "impact_level": "high",
+    "security_scope": "none",
+    "funds_affected": "yes",
+    "event_status_effect": "discontinued",
+    "is_major_event": true,
+    "user_actions_required": [
+      "move_funds"
+    ],
+    "notes": "This shutdown covers the consumer app only; Cobo's institutional wallet business continues separately. Failure to withdraw before cessation was deemed agreement to the fee arrangement under the notice."
   }
 ]
