@@ -2177,7 +2177,13 @@
     "summary": "Bluetooth-capable SafePal X1 hardware wallet in the current supported hardware lineup.",
     "confidence": "high",
     "last_verified_at": "2026-08-18",
-    "notes": "SafePal X1 is listed in SafePal's current first-party hardware-wallet store with a current price and active purchase action. WLR therefore records sales_status=on_sale while retaining the separately reviewed launch/support boundaries."
+    "notes": "SafePal X1 is listed in SafePal's current first-party hardware-wallet store with a current price and active purchase action. WLR therefore records sales_status=on_sale while retaining the separately reviewed launch/support boundaries.",
+    "firmware": {
+      "latest_stable_version": "1.0.36",
+      "latest_stable_release_date": "2026-11-11",
+      "release_notes_url": "https://safepalsupport.zendesk.com/hc/en-us/articles/18732453314715-X1-Firmware-Upgrade-History",
+      "checked_at": "2026-12-10"
+    }
   },
   {
     "id": "wlr_prod_000073",
