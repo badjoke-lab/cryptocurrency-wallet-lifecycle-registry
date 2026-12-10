@@ -2531,5 +2531,27 @@
     "confidence": "high",
     "last_verified_at": "2026-12-09",
     "notes": "Limited as of 2026-12-09: the 2026-12-22 shutdown is announced and phased restrictions have begun, but the final shutdown has not yet occurred and is not recorded as already effective. Okto also stated there will be no Okto token and Okto Points will not convert into a token."
+  },
+  {
+    "id": "wlr_ent_000112",
+    "slug": "cobo-wallet",
+    "canonical_name": "Cobo Wallet",
+    "aliases": [
+      "Cobo Wallet App"
+    ],
+    "wallet_type": "software",
+    "status": "discontinued",
+    "summary": "Consumer wallet app from digital-asset custody provider Cobo. It closed to new registrations in 2021 as Cobo focused on institutional wallet services, and the app ceased service on 2026-12-01. Cobo's institutional wallet business is separate and was not shut down.",
+    "developer_or_company": "Cobo",
+    "country_or_origin": null,
+    "launch_date": null,
+    "official_url": "https://www.cobo.com/",
+    "official_domain": "cobo.com",
+    "source_code_urls": [],
+    "custody_model": "custodial",
+    "key_management_model": "Account-based consumer wallet; assets remaining after shutdown stay in the account and are subject to Cobo's monthly account management fee.",
+    "confidence": "high",
+    "last_verified_at": "2026-12-11",
+    "notes": "Discontinued refers to the consumer Cobo Wallet App only. Cobo stated that its institutional and enterprise wallet services continue. The launch date is not recorded because it was not confirmed from the first-party shutdown notice."
   }
 ]

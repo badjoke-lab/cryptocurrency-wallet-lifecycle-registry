@@ -1,11 +1,11 @@
 {
   "canonical_only": true,
-  "last_verified_at": "2026-12-09",
+  "last_verified_at": "2026-12-11",
   "object_type": "record_index",
-  "record_count": 278,
+  "record_count": 280,
   "record_counts": {
-    "products": 167,
-    "wallets": 111
+    "products": 168,
+    "wallets": 112
   },
   "records": [
     {
@@ -2013,6 +2013,18 @@
       "status": "limited"
     },
     {
+      "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000168",
+      "human_url": "https://wlr.badjoke-lab.com/product/cobo-wallet-app/",
+      "machine_url": "https://wlr.badjoke-lab.com/data/series/records/product--cobo-wallet-app.json",
+      "name": "Cobo Wallet App",
+      "native_machine_url": "https://wlr.badjoke-lab.com/data/products/cobo-wallet-app.json",
+      "native_record_id": "wlr_prod_000168",
+      "native_record_type": "wlr.product-record.v1",
+      "series_slug": "product--cobo-wallet-app",
+      "slug": "cobo-wallet-app",
+      "status": "discontinued"
+    },
+    {
       "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000001",
       "human_url": "https://wlr.badjoke-lab.com/wallet/trezor/",
       "machine_url": "https://wlr.badjoke-lab.com/data/series/records/wallet--trezor.json",
@@ -3343,6 +3355,18 @@
       "series_slug": "wallet--okto",
       "slug": "okto",
       "status": "limited"
+    },
+    {
+      "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000112",
+      "human_url": "https://wlr.badjoke-lab.com/wallet/cobo-wallet/",
+      "machine_url": "https://wlr.badjoke-lab.com/data/series/records/wallet--cobo-wallet.json",
+      "name": "Cobo Wallet",
+      "native_machine_url": "https://wlr.badjoke-lab.com/data/wallets/cobo-wallet.json",
+      "native_record_id": "wlr_ent_000112",
+      "native_record_type": "wlr.wallet-record.v1",
+      "series_slug": "wallet--cobo-wallet",
+      "slug": "cobo-wallet",
+      "status": "discontinued"
     }
   ],
   "registry_id": "cryptocurrency-wallet-lifecycle-registry",

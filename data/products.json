@@ -4527,5 +4527,29 @@
     "confidence": "high",
     "last_verified_at": "2026-12-09",
     "notes": "Support is recorded as supported only through the announced migration window ending 2026-12-22. Private-key imports into Okto ended 2026-12-07 and Swap ends by 2026-12-14; balances, transfers, futures-position management and key export remain available until shutdown."
+  },
+  {
+    "id": "wlr_prod_000168",
+    "entity_id": "wlr_ent_000112",
+    "slug": "cobo-wallet-app",
+    "product_name": "Cobo Wallet App",
+    "aliases": [],
+    "product_type": "mobile_app",
+    "status": "discontinued",
+    "sales_status": "not_applicable",
+    "support_status": "ended",
+    "launch_date": null,
+    "platform": [
+      "iOS",
+      "Android"
+    ],
+    "official_url": "https://www.cobo.com/post/Cobo-Wallet-2026-10-15-1406",
+    "source_code_url": null,
+    "custody_model": "custodial",
+    "key_management_model": "Account-based consumer wallet; users were instructed to withdraw all assets through the official app before service ceased.",
+    "summary": "Cobo's consumer mobile wallet app, closed to new registrations since 2021. Service ceased at 00:00 UTC+8 on 2026-12-01; assets left in accounts became subject to a monthly management fee of 2% of remaining assets, with a minimum equivalent to USD 100, first charged on 2027-01-01 for December 2026.",
+    "confidence": "high",
+    "last_verified_at": "2026-12-11",
+    "notes": "The fee is deducted in the respective tokens, continues until remaining assets are withdrawn or fully deducted, and applies in full to balances worth less than USD 100. Cobo directed institutional customers to its separate institutional wallet service."
   }
 ]
