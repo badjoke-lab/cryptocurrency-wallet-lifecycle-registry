@@ -11,7 +11,7 @@ import type { WalletProduct } from '../../../lib/types'
 export const metadata: Metadata = {
   title: 'Hardware wallet sales & support status | WLR',
   description:
-    'Which recorded hardware wallets are still on sale and still supported: every hardware device in the Wallet Lifecycle Registry, grouped by maker, with end-of-sale devices, recorded successors, and explicit data gaps.',
+    'Which recorded hardware wallets are still on sale, still supported, and receiving firmware updates: every hardware device in the Wallet Lifecycle Registry, grouped by maker, with latest stable firmware statistics, end-of-sale devices, recorded successors, and explicit data gaps.',
   alternates: { canonical: '/hardware/support-status/' },
 }
 
@@ -69,6 +69,51 @@ export default function HardwareSupportStatusPage() {
   const latestVerified = devices.map((device) => device.last_verified_at).filter(Boolean).sort().at(-1) ?? '—'
   const ended = devices.filter(isEnded)
   const firmwareRecorded = devices.filter((device) => device.firmware?.latest_stable_version).length
+  const firmwareDated = devices.filter((device) => device.firmware?.latest_stable_release_date).length
+  const firmwareUndated = firmwareRecorded - firmwareDated
+  const firmwareUnknown = devices.length - firmwareRecorded
+  const firmwareCheckedDates = devices
+    .map((device) => device.firmware?.checked_at)
+    .filter((date): date is string => Boolean(date))
+    .sort()
+  const firmwareCheckedEarliest = firmwareCheckedDates[0] ?? '—'
+  const firmwareCheckedLatest = firmwareCheckedDates.at(-1) ?? '—'
+  const firmwareYearRows = [...devices.reduce((years, device) => {
+    const date = device.firmware?.latest_stable_release_date
+    if (date) years.set(date.slice(0, 4), (years.get(date.slice(0, 4)) ?? 0) + 1)
+    return years
+  }, new Map<string, number>()).entries()].sort(([a], [b]) => a.localeCompare(b))
+  const firmwareAgeDays = (device: WalletProduct) => {
+    const date = device.firmware?.latest_stable_release_date
+    if (!date || firmwareCheckedLatest === '—') return null
+    const days = (new Date(firmwareCheckedLatest).getTime() - new Date(date).getTime()) / 86_400_000
+    return Number.isFinite(days) && days >= 0 ? days : null
+  }
+  const firmwareWithin90 = devices.filter((device) => {
+    const days = firmwareAgeDays(device)
+    return days !== null && days <= 90
+  }).length
+  const firmwareWithinYear = devices.filter((device) => {
+    const days = firmwareAgeDays(device)
+    return days !== null && days > 90 && days <= 365
+  }).length
+  const firmwareOverYear = devices.filter((device) => {
+    const days = firmwareAgeDays(device)
+    return days !== null && days > 365
+  }).length
+  const makerFirmwareCoverage = makerRows.map(({ rows }) => ({
+    recorded: rows.filter((row) => row.firmware?.latest_stable_version).length,
+    total: rows.length,
+  }))
+  const makersFullyRecorded = makerFirmwareCoverage.filter((row) => row.recorded === row.total).length
+  const makersPartlyRecorded = makerFirmwareCoverage.filter((row) => row.recorded > 0 && row.recorded < row.total).length
+  const makersNotRecorded = makerFirmwareCoverage.filter((row) => row.recorded === 0).length
+  const firmwareBySales = (salesStatus: string) => {
+    const rows = devices.filter((device) => device.sales_status === salesStatus)
+    return { recorded: rows.filter((row) => row.firmware?.latest_stable_version).length, total: rows.length }
+  }
+  const onSaleFirmware = firmwareBySales('on_sale')
+  const endOfSaleFirmware = firmwareBySales('end_of_sale')
   const firmwareRows = devices.map((device) => ({
     id: device.id,
     slug: device.slug,
@@ -145,6 +190,52 @@ export default function HardwareSupportStatusPage() {
           </p>
         </div>
         <FirmwareTable rows={firmwareRows} />
+      </section>
+
+      <section className="section" aria-labelledby="firmware-stats-title">
+        <div className="section-heading">
+          <div>
+            <p className="kicker">Firmware statistics</p>
+            <h2 id="firmware-stats-title">How current is the recorded firmware?</h2>
+          </div>
+          <p>
+            Population: the {devices.length} hardware devices recorded in WLR across {makerRows.length} makers. Firmware
+            records were last checked between {firmwareCheckedEarliest} and {firmwareCheckedLatest}. These figures describe
+            the recorded population only — not every hardware wallet on the market, and not a maker ranking.
+          </p>
+        </div>
+        <dl className="facts">
+          <div><dt>Firmware version recorded</dt><dd>{firmwareRecorded} of {devices.length}</dd></div>
+          <div><dt>Release date recorded</dt><dd>{firmwareDated} of {devices.length}</dd></div>
+          <div><dt>Version recorded, date unknown</dt><dd>{firmwareUndated}</dd></div>
+          <div><dt>Firmware unknown</dt><dd>{firmwareUnknown}</dd></div>
+          <div><dt>Latest release within 90 days*</dt><dd>{firmwareWithin90} of {firmwareDated} dated</dd></div>
+          <div><dt>Latest release 91–365 days ago*</dt><dd>{firmwareWithinYear} of {firmwareDated} dated</dd></div>
+          <div><dt>Latest release over a year ago*</dt><dd>{firmwareOverYear} of {firmwareDated} dated</dd></div>
+          <div><dt>Makers fully recorded</dt><dd>{makersFullyRecorded} of {makerRows.length}</dd></div>
+        </dl>
+        <p>
+          *Recency is measured from each device&apos;s latest recorded stable release date to {firmwareCheckedLatest}, the
+          most recent firmware check date in the registry — not to the day you read this page. Only the {firmwareDated}{' '}
+          devices with a recorded release date enter the recency counts; the {firmwareUndated} devices whose version is
+          recorded without a confirmed release date and the {firmwareUnknown} devices with no firmware record yet are
+          excluded rather than guessed. Counts are per device, so models that share one firmware release are counted once
+          for each model: they are not counts of distinct firmware releases.
+        </p>
+        <p>
+          By release year, the {firmwareDated} dated records fall as follows:{' '}
+          {firmwareYearRows.map(([year, count]) => `${year}: ${count}`).join(' · ')}. By maker coverage,{' '}
+          {makersFullyRecorded} of {makerRows.length} makers have a firmware version recorded for every recorded device,{' '}
+          {makersPartlyRecorded} are partly recorded, and {makersNotRecorded} have no device recorded yet. By sales state,
+          firmware is recorded for {onSaleFirmware.recorded} of {onSaleFirmware.total} devices still on sale and{' '}
+          {endOfSaleFirmware.recorded} of {endOfSaleFirmware.total} end-of-sale devices.
+        </p>
+        <p>
+          An old latest-release date does not by itself mean support has ended: a device may need no further update, or
+          its maker may publish release information WLR has not yet confirmed. Read firmware recency together with the
+          support status above, and check the official release notes linked in the table before buying or updating a
+          device.
+        </p>
       </section>
 
       <section className="section" aria-labelledby="ended-title">
