@@ -11,7 +11,7 @@ import type { WalletProduct } from '../../../lib/types'
 export const metadata: Metadata = {
   title: 'Hardware wallet sales & support status | WLR',
   description:
-    'Which recorded hardware wallets are still on sale, still supported, and receiving firmware updates: every hardware device in the Wallet Lifecycle Registry, grouped by maker, with latest stable firmware statistics, end-of-sale devices, recorded successors, and explicit data gaps.',
+    'Which hardware wallets are still on sale and still supported, and which are receiving firmware updates: every recorded device in the Wallet Lifecycle Registry, with a still-on-sale-and-supported shortlist, latest stable firmware statistics, end-of-sale devices, recorded successors, and explicit data gaps.',
   alternates: { canonical: '/hardware/support-status/' },
 }
 
@@ -125,6 +125,24 @@ export default function HardwareSupportStatusPage() {
     checkedAt: device.firmware?.checked_at ?? null,
   }))
 
+  const buyableSupported = devices
+    .filter((device) => device.sales_status === 'on_sale' && device.support_status === 'supported')
+    .sort(
+      (a, b) =>
+        (byEntityId.get(a.entity_id)?.canonical_name ?? '').localeCompare(byEntityId.get(b.entity_id)?.canonical_name ?? '') ||
+        a.product_name.localeCompare(b.product_name),
+    )
+  const onSaleSupportUnknown = devices.filter(
+    (device) => device.sales_status === 'on_sale' && device.support_status !== 'supported',
+  ).length
+  const supportedNotOnSale = devices.filter(
+    (device) => device.support_status === 'supported' && device.sales_status !== 'on_sale',
+  ).length
+  const buyableFirmwareRecorded = buyableSupported.filter((device) => device.firmware?.latest_stable_version).length
+  const buyableFirmwareDated = buyableSupported.filter((device) => device.firmware?.latest_stable_release_date).length
+  const buyableWithAffiliate = buyableSupported.filter((device) => affiliateLinkForProduct(device.slug)).length
+  const buyableMakers = new Set(buyableSupported.map((device) => device.entity_id)).size
+
   return (
     <article className="page">
       <p className="eyebrow">Registry view · Hardware</p>
@@ -133,6 +151,11 @@ export default function HardwareSupportStatusPage() {
         Before buying a hardware wallet — new or second-hand — two questions matter: is the device still sold, and is it still
         supported? This page answers both from the reviewed WLR product records: every recorded hardware device, grouped by
         maker, with end-of-sale devices and their recorded successors called out separately.
+      </p>
+      <p>
+        On this page: <a href="#buy-new">still on sale and supported</a> · <a href="#firmware">latest stable firmware by
+        device</a> · <a href="#firmware-statistics">firmware statistics</a> ·{' '}
+        <a href="#ended">end-of-sale and support-ended devices</a> · <a href="#by-maker">every device by maker</a>.
       </p>
 
       <section className="section" aria-labelledby="scope-title">
@@ -175,7 +198,65 @@ export default function HardwareSupportStatusPage() {
         <div><dt>Firmware version recorded</dt><dd>{firmwareRecorded} of {devices.length}</dd></div>
       </dl>
 
-      <section className="section" aria-labelledby="firmware-title">
+      <section className="section" id="buy-new" aria-labelledby="buy-new-title">
+        <div className="section-heading">
+          <div>
+            <p className="kicker">Buying new</p>
+            <h2 id="buy-new-title">Still on sale and still supported</h2>
+          </div>
+          <p>
+            {buyableSupported.length} of the {devices.length} recorded hardware devices, from {buyableMakers} makers, are
+            recorded as both on sale and supported — the intersection a buyer of a new device usually wants first. The list
+            is alphabetical by maker, then device; it is not a ranking, and every qualifying device is listed whether or
+            not an affiliate link exists for it ({buyableWithAffiliate} of the {buyableSupported.length} have one).
+          </p>
+        </div>
+        <p>
+          Read the exclusions as gaps, not verdicts: {onSaleSupportUnknown} further devices are recorded as on sale but
+          their support state is not yet verified, so they are left out rather than judged unsupported, and{' '}
+          {supportedNotOnSale} supported devices are no longer recorded as on sale (several are listed under end-of-sale
+          devices below, where a recorded successor may point to a current model). Firmware is recorded for{' '}
+          {buyableFirmwareRecorded} of these {buyableSupported.length} devices, with a confirmed release date for{' '}
+          {buyableFirmwareDated}; “unknown” firmware below means not yet confirmed from official release information.
+          Sales and support states are as last verified on {latestVerified}; always confirm current availability and
+          the latest firmware on the maker&apos;s official site before buying.
+        </p>
+        <p className="affiliate-note">
+          <strong>{affiliateDisclosure.label}:</strong> {affiliateDisclosure.note}
+        </p>
+        <div className="product-grid">
+          {buyableSupported.map((device) => {
+            const entity = byEntityId.get(device.entity_id)
+            const affiliate = affiliateLinkForProduct(device.slug)
+            return (
+              <div className="product-card" key={device.id}>
+                <div className="chip-row">
+                  <Chip tone={salesTone(device.sales_status)}>{humanize(device.sales_status)}</Chip>
+                  <Chip tone={supportTone(device.support_status)}>{humanize(device.support_status)}</Chip>
+                </div>
+                <strong>
+                  <Link href={`/product/${device.slug}/`}>{device.product_name}</Link>
+                </strong>
+                <span>
+                  {entity ? `${entity.canonical_name} · ` : ''}Launched {device.launch_date ?? 'date not recorded'}
+                </span>
+                <span>{firmwareLine(device)}</span>
+                {affiliate ? (
+                  <p>
+                    <AffiliateBuyLink
+                      providerName={affiliate.program.provider_name}
+                      label={affiliate.link.label}
+                      url={affiliate.link.url}
+                    />
+                  </p>
+                ) : null}
+              </div>
+            )
+          })}
+        </div>
+      </section>
+
+      <section className="section" id="firmware" aria-labelledby="firmware-title">
         <div className="section-heading">
           <div>
             <p className="kicker">Firmware</p>
@@ -192,7 +273,7 @@ export default function HardwareSupportStatusPage() {
         <FirmwareTable rows={firmwareRows} />
       </section>
 
-      <section className="section" aria-labelledby="firmware-stats-title">
+      <section className="section" id="firmware-statistics" aria-labelledby="firmware-stats-title">
         <div className="section-heading">
           <div>
             <p className="kicker">Firmware statistics</p>
@@ -238,7 +319,7 @@ export default function HardwareSupportStatusPage() {
         </p>
       </section>
 
-      <section className="section" aria-labelledby="ended-title">
+      <section className="section" id="ended" aria-labelledby="ended-title">
         <div className="section-heading">
           <div>
             <p className="kicker">Check before you buy used</p>
@@ -286,6 +367,7 @@ export default function HardwareSupportStatusPage() {
         </div>
       </section>
 
+      <div id="by-maker" />
       {makerRows.map(({ entity, rows }) => (
         <section className="section" key={entity!.id} aria-labelledby={`maker-${entity!.slug}`}>
           <div className="section-heading">
