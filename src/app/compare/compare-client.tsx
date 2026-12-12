@@ -4,6 +4,8 @@ import { useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import type { CompareEvent, CompareProduct, CompareWallet } from '../../lib/compare'
 import Chip from '../../components/chip'
+import AffiliateBuyLink from '../../components/affiliate-buy-link'
+import { affiliateDisclosure, affiliateLinkForProduct } from '../../lib/affiliates'
 
 function humanize(value: string) {
   return value.replace(/_/g, ' ')
@@ -92,6 +94,7 @@ function EventCard({ event, severity = false }: { event: CompareEvent; severity?
 }
 
 function ProductCard({ product }: { product: CompareProduct }) {
+  const affiliate = product.salesStatus === 'on_sale' ? affiliateLinkForProduct(product.slug) : undefined
   return (
     <article className="compare-product-card">
       <div className="compare-product-heading">
@@ -112,6 +115,7 @@ function ProductCard({ product }: { product: CompareProduct }) {
         <div><dt>Confidence</dt><dd>{displayValue(product.confidence)}</dd></div>
         <div><dt>Verified</dt><dd>{product.lastVerified}</dd></div>
       </dl>
+      {affiliate ? <p className="compare-buy-link"><AffiliateBuyLink providerName={affiliate.program.provider_name} label={affiliate.link.label} url={affiliate.link.url} /></p> : null}
       {product.supportCommitment.length ? (
         <div className="compare-support-commitment">
           <strong>Recorded support commitment</strong>
@@ -291,6 +295,7 @@ export default function CompareClient({ wallets }: { wallets: CompareWallet[] })
 
           <section className="compare-section">
             <div className="section-heading"><div><p className="eyebrow">Product / support</p><h2>Product-specific support facts</h2></div><p>Support and sales states are never collapsed into one ecosystem-wide label.</p></div>
+            <p className="affiliate-note"><strong>{affiliateDisclosure.label}:</strong> {affiliateDisclosure.note}</p>
             <CompareColumns wallets={selected}>{(wallet) => wallet.products.length ? <div className="compare-card-stack">{wallet.products.map((product) => <ProductCard product={product} key={product.id} />)}</div> : <p className="compare-missing">No reviewed products recorded.</p>}</CompareColumns>
           </section>
 
