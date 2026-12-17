@@ -5,7 +5,7 @@ import type { StatBucket, StatCoverage, StatsDocument } from '../../lib/stats-ty
 import './stats.css'
 
 export const metadata: Metadata = {
-  title: 'Registry statistics | WLR',
+  title: 'Registry statistics',
   description: 'Deterministic statistics describing reviewed Wallet Lifecycle Registry records, incident history, lifecycle coverage, and data availability.',
   alternates: { canonical: '/stats/' },
 }

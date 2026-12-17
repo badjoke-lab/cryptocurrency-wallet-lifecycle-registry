@@ -4,7 +4,7 @@ import CompareClient from './compare-client'
 import './compare.css'
 
 export const metadata: Metadata = {
-  title: 'Compare wallet lifecycle records | WLR',
+  title: 'Compare wallet lifecycle records',
   description: 'Compare reviewed cryptocurrency wallet lifecycle, security, remediation, product support, and EOL facts without rankings or recommendations.',
   alternates: { canonical: '/compare/' },
 }
