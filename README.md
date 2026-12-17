@@ -6,25 +6,37 @@ Wallet Lifecycle Registry (WLR) is an evidence-backed historical registry of har
 
 WLR is **not** a wallet ranking or recommendation service. Incident counts are historical facts, not safety scores.
 
+**Live site: [wlr.badjoke-lab.com](https://wlr.badjoke-lab.com/)**
+
+## Start here
+
+- [Hardware support status](https://wlr.badjoke-lab.com/hardware/support-status/) — every recorded hardware device by maker, with sales state, support state, the latest recorded stable firmware version and its release date, and recorded successors. Check this before buying a used device: it also lists which devices are still on sale and still supported.
+- [Compare wallets](https://wlr.badjoke-lab.com/compare/) — side-by-side recorded facts for selected wallets and products, without scores or rankings.
+- [Incidents](https://wlr.badjoke-lab.com/incidents/) — security incidents, vulnerabilities, fixes, and their evidence.
+- [Registry statistics](https://wlr.badjoke-lab.com/stats/) — coverage and lifecycle statistics, each stating its recorded scope and denominator.
+- [Hardware wallets](https://wlr.badjoke-lab.com/hardware/) and [software wallets](https://wlr.badjoke-lab.com/software/) — browse the registry by form factor.
+- [Methodology](https://wlr.badjoke-lab.com/methodology/) — inclusion rules, evidence standards, and how unknown values are handled.
+
+WLR is part of the Crypto Registry Network (CRN), operated by badjoke-lab: [Historical Exchange Index](https://hei.badjoke-lab.com/), [Stable or Gone](https://www.stableorgone.com/), [Bridge Incident Registry](https://bir.badjoke-lab.com/), [Crypto Yield Archive](https://cya.badjoke-lab.com/), [Crypto Card Lifecycle Registry](https://cclr.badjoke-lab.com/), and updates on [Bluesky](https://bsky.app/profile/cryptoregnet.bsky.social).
+
 ## Current registry state
 
-- 103 wallet entities
-- 152 products
-- 243 lifecycle/security events
-- 520 evidence records
-- 32 incident events, 9 remediation events, and 8 EOL/deprecation events in the current deterministic stats output
-- current coverage audit: 0 entities with zero products and 0 entities with fewer than two evidence records
-- current known gaps: 49 products without a verified launch date and 48 products with unknown support status
+Canonical data on `main` as of 2026-12-18. The live site regenerates its statistics from canonical data at build time, so [the statistics page](https://wlr.badjoke-lab.com/stats/) is the current figure if this list lags.
+
+- 112 wallet entities
+- 168 products, including 49 hardware devices
+- 295 lifecycle/security events
+- 656 evidence records
+- latest recorded stable firmware for 42 of the 49 hardware devices; the rest are shown as unknown rather than inferred
 - CYA-derived editorial registry UI adapted to a black palette
 - semantic status and incident-severity colors
 - searchable wallet and incident views
 - wallet/product metadata and structured data
-- 8 core registry routes plus `/support/`
 - static Next.js export for Cloudflare Pages
 
 The original 25-entity v0 seed is complete and has expanded through reviewed product-lineage, lifecycle, incident, remediation, and evidence-depth work. Further growth is reviewed against record depth, lifecycle coverage, evidence quality, and product-boundary clarity rather than adding wallets only to increase the entity count.
 
-Coverage values are generated from canonical data and change as the registry grows. Unknown launch, support, sales, custody, or lifecycle values are preserved rather than inferred from successor products, store absence, firmware finality, marketing language, or upgrade paths. For the current machine-readable corpus totals, use `public/data/stats.json`; for completeness gaps, run the coverage audit described below.
+Coverage values are generated from canonical data and change as the registry grows. Unknown launch, support, sales, custody, or lifecycle values are preserved rather than inferred from successor products, store absence, firmware finality, marketing language, or upgrade paths. For the current machine-readable corpus totals, use the live [stats JSON](https://wlr.badjoke-lab.com/data/stats.json), which the build regenerates from canonical data (the copy committed under `public/data/` can lag); for completeness gaps, run the coverage audit described below.
 
 ## Canonical data
 
@@ -66,6 +78,7 @@ CI fails only on structural coverage failures such as a canonical entity with ze
 /hardware/support-status/
 /software/
 /incidents/
+/compare/
 /stats/
 /wallet/[slug]/
 /product/[slug]/
