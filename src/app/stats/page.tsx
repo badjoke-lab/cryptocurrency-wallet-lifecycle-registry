@@ -1,12 +1,16 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
+import Chip from '../../components/chip'
+import { byEntityId, entities, events, isIncident, products, productsForEntity } from '../../lib/data'
 import type { StatBucket, StatCoverage, StatsDocument } from '../../lib/stats-types'
+import { salesTone, statusTone, supportTone } from '../../lib/ui'
 import './stats.css'
 
 export const metadata: Metadata = {
   title: 'Registry statistics',
-  description: 'Deterministic statistics describing reviewed Wallet Lifecycle Registry records, incident history, lifecycle coverage, and data availability.',
+  description: 'Deterministic statistics describing reviewed Wallet Lifecycle Registry records, incident history, lifecycle coverage, and data availability, with the wallet and product records behind each status count listed on the page.',
   alternates: { canonical: '/stats/' },
 }
 
@@ -59,6 +63,143 @@ function QualityGroup({ title, values }: { title: string; values: Record<string,
     </section>
   )
 }
+
+/**
+ * The records behind the status counts.
+ *
+ * Every distribution above is a count of records, but the page used to link
+ * none of them, so a reader could see that two wallets are discontinued and
+ * had no way to learn which two. Buckets keep the order stats.json gives them
+ * and records run alphabetically inside each bucket, so nothing here is
+ * ordered by incident count or by any judgement of importance.
+ */
+function RecordsBehindCounts({ stats }: { stats: StatsDocument }) {
+  const incidentCount = new Map<string, number>()
+  for (const event of events) {
+    if (isIncident(event)) incidentCount.set(event.entity_id, (incidentCount.get(event.entity_id) ?? 0) + 1)
+  }
+  const walletBuckets = stats.entities.status.map((bucket) => ({
+    bucket,
+    rows: entities
+      .filter((entity) => entity.status === bucket.value)
+      .sort((a, b) => a.canonical_name.localeCompare(b.canonical_name)),
+  }))
+  const productBuckets = stats.products.status
+    .filter((bucket) => bucket.value !== 'active')
+    .map((bucket) => ({
+      bucket,
+      rows: products
+        .filter((product) => product.status === bucket.value)
+        .sort((a, b) => a.product_name.localeCompare(b.product_name)),
+    }))
+  const notActive = productBuckets.reduce((sum, { rows }) => sum + rows.length, 0)
+  const latestVerified = entities.map((entity) => entity.last_verified_at).filter(Boolean).sort().at(-1) ?? '—'
+  const launchRecorded = stats.entities.launch_date
+
+  return (
+    <section className="stats-section" id="records" aria-labelledby="records-title">
+      <div className="section-heading">
+        <div><p className="eyebrow">Drill down</p><h2 id="records-title">The records behind the status counts</h2></div>
+        <p>Every wallet counted above, grouped by the same current lifecycle status, plus the products that are not recorded as active.</p>
+      </div>
+      <p>
+        The population is the {stats.registry.entities} reviewed wallet entities and {stats.registry.products}{' '}
+        product records in this registry, as last verified on {latestVerified}. WLR covers what it has reviewed,
+        not every wallet ever shipped, so these groups are complete for the registry and incomplete for the
+        market. Gaps stay visible in the cards: a launch date is recorded for {launchRecorded.count} of{' '}
+        {launchRecorded.denominator} wallets, and a wallet with no reviewed incident recorded simply has no
+        matching record here. Neither gap is filled in by inference, and neither one changes where a record sits
+        in these lists.
+      </p>
+      <p className="muted">
+        {walletBuckets.map(({ bucket, rows }, index) => (
+          <span key={bucket.value}>
+            {index ? ' · ' : ''}
+            <a href={`#records-wallets-${bucket.value}`}>{humanize(bucket.value)} ({rows.length})</a>
+          </span>
+        ))}
+        {' · '}
+        <a href="#records-products">products not recorded as active ({notActive})</a>
+      </p>
+
+      {walletBuckets.map(({ bucket, rows }) => (
+        <section className="stats-record-group" id={`records-wallets-${bucket.value}`} key={bucket.value}>
+          <h3>
+            Wallets recorded as {humanize(bucket.value)} — {rows.length} of {bucket.denominator}
+          </h3>
+          <div className="product-grid">
+            {rows.map((entity) => {
+              const incidents = incidentCount.get(entity.id) ?? 0
+              const owned = productsForEntity(entity.id).length
+              return (
+                <div className="product-card" key={entity.id}>
+                  <div className="chip-row">
+                    <Chip tone={statusTone(entity.status)}>{humanize(entity.status)}</Chip>
+                    <Chip>{humanize(entity.wallet_type)}</Chip>
+                  </div>
+                  <strong><Link href={`/wallet/${entity.slug}/`}>{entity.canonical_name}</Link></strong>
+                  <span>
+                    {owned} reviewed {owned === 1 ? 'product' : 'products'} ·{' '}
+                    {incidents
+                      ? `${incidents} reviewed incident ${incidents === 1 ? 'event' : 'events'}`
+                      : 'no reviewed incident recorded'}
+                  </span>
+                  <span>
+                    {entity.launch_date ? `Launched ${entity.launch_date.slice(0, 4)}` : 'Launch date not recorded'}
+                    {entity.discontinued_date ? ` · discontinued ${entity.discontinued_date.slice(0, 4)}` : ''}
+                  </span>
+                </div>
+              )
+            })}
+          </div>
+        </section>
+      ))}
+
+      <section className="stats-record-group" id="records-products">
+        <h3>Products not recorded as active — {notActive} of {stats.registry.products}</h3>
+        <p>
+          The product-status distribution above is mostly active records, which makes the rest easy to lose. These
+          are all of them. Limited is not an end-of-life state and is shown as recorded; only the explicit
+          deprecation and discontinuation states count toward the lifecycle endpoints further up this page, and a
+          service shutdown on its own still does not. The full product index lives on the{' '}
+          <Link href="/hardware/#products">hardware</Link> and <Link href="/software/#products">software</Link>{' '}
+          views, and <Link href="/compare/#hardware-devices">compare</Link> lists every hardware device with its
+          sales and support state.
+        </p>
+        {productBuckets.map(({ bucket, rows }) => (
+          <section className="stats-record-group" id={`records-products-${bucket.value}`} key={bucket.value}>
+            <h4>{humanize(bucket.value)} — {rows.length} of {bucket.denominator}</h4>
+            <div className="product-grid">
+              {rows.map((product) => {
+                const maker = byEntityId.get(product.entity_id)
+                return (
+                  <div className="product-card" key={product.id}>
+                    <div className="chip-row">
+                      <Chip tone={statusTone(product.status)}>{humanize(product.status)}</Chip>
+                      {product.sales_status ? <Chip tone={salesTone(product.sales_status)}>{humanize(product.sales_status)}</Chip> : null}
+                      {product.support_status ? <Chip tone={supportTone(product.support_status)}>{humanize(product.support_status)}</Chip> : null}
+                    </div>
+                    <strong><Link href={`/product/${product.slug}/`}>{product.product_name}</Link></strong>
+                    <span>
+                      {maker ? <Link href={`/wallet/${maker.slug}/`}>{maker.canonical_name}</Link> : 'Maker not recorded'}
+                      {` · ${humanize(product.product_type)}`}
+                    </span>
+                    <span>
+                      {product.launch_date ? `Launched ${product.launch_date.slice(0, 4)}` : 'Launch date not recorded'}
+                      {product.sales_end_date ? ` · sales ended ${product.sales_end_date}` : ''}
+                      {product.discontinued_date ? ` · discontinued ${product.discontinued_date}` : ''}
+                    </span>
+                  </div>
+                )
+              })}
+            </div>
+          </section>
+        ))}
+      </section>
+    </section>
+  )
+}
+
 
 export default function StatsPage() {
   const stats = loadStats()
@@ -181,6 +322,8 @@ export default function StatsPage() {
           <QualityGroup title="Evidence coverage" values={stats.data_quality.evidence} />
         </div>
       </section>
+
+      <RecordsBehindCounts stats={stats} />
 
       <section className="stats-methodology">
         <p className="eyebrow">Interpretation</p>
