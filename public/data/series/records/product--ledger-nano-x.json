@@ -49,6 +49,45 @@
         "user_actions_required": [
           "monitor"
         ]
+      },
+      {
+        "affected_components": [
+          "ledger_os_cx_bn_rng",
+          "schnorr_random_nonce_signing",
+          "bitcoin_taproot"
+        ],
+        "affected_product_ids": [
+          "wlr_prod_000007",
+          "wlr_prod_000008",
+          "wlr_prod_000009",
+          "wlr_prod_000010",
+          "wlr_prod_000011",
+          "wlr_prod_000012"
+        ],
+        "affected_versions": [
+          "Bitcoin app 2.5.1 and earlier (2.2.9 on Ledger Nano S)",
+          "Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps before the December 11, 2026 update"
+        ],
+        "confidence": "high",
+        "description": "Ledger disclosed on December 11, 2026, and explained in a technical report on December 15, that a Ledger OS function supplying random numbers to device apps returned values whose six lowest bits were always 000001. Apps that used Schnorr signatures in random-nonce mode used that output directly as the signature nonce, so every signature leaked a small amount of information about the private key, and enough public signatures from the same key could be combined to recover it. The affected apps were Bitcoin Taproot, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar. A researcher reported the issue through the bug bounty programme on December 10, and Ledger released a fix in Ledger OS and the device apps on all devices, including Nano S, on December 11.",
+        "entity_id": "wlr_ent_000002",
+        "event_date": "2026-12-11",
+        "event_date_basis": "disclosure",
+        "event_status_effect": "none",
+        "event_type": "vulnerability_disclosed",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000299",
+        "impact_level": "critical",
+        "is_major_event": true,
+        "notes": "Ledger says Secret Recovery Phrases, the hardware true random number generator and the blockchain protocols themselves were not affected, and that Bitcoin app 2.6.0 (November 12, 2026) already used synthetic nonces, so the November update was not a response to this issue. The fix fills the whole working number with random bytes, which protects new signatures only: addresses that signed before the update remain exposed, which is why Ledger asks anyone who sent bitcoin from a Taproot account with an older app to update and move funds to a new recovery phrase or at minimum a different account. The technical report gives no total for stolen funds and no compensation terms, so this record does not state a loss figure; Ledger says it is working with on-chain investigation companies to track affected funds and freeze them where feasible. This is a device-software flaw, separate from the October 2026 reseller hardware-implant events recorded on this entity.",
+        "product_id": null,
+        "security_scope": "transaction_signing",
+        "title": "Ledger OS randomness bias exposed Taproot and other Schnorr private keys",
+        "user_actions_required": [
+          "update",
+          "move_funds",
+          "rotate_seed"
+        ]
       }
     ]
   },
@@ -141,6 +180,22 @@
         "source_type": "release_notes",
         "title": "Latest Ledger OS updates for Ledger devices",
         "url": "https://support.ledger.com/article/7103926130845-zd"
+      },
+      {
+        "accessed_at": "2026-12-20",
+        "claim_scope": "vulnerability",
+        "entity_id": "wlr_ent_000002",
+        "event_id": "wlr_ev_000299",
+        "id": "wlr_src_000660",
+        "is_primary": true,
+        "notes": "First-party technical report supporting the cx_bn_rng() bias and its cause, the eight affected apps and Bitcoin version ranges, the December 10 report and December 11 fix timeline, what was not affected, and the instruction to move funds because earlier signatures stay exposed. It does not give a stolen-funds total.",
+        "product_id": null,
+        "published_at": "2026-12-15",
+        "publisher": "Ledger",
+        "reliability": "high",
+        "source_type": "official_security_advisory",
+        "title": "OS Randomness & Signatures: A Technical Report",
+        "url": "https://www.ledger.com/blog-os-randomness-signatures-technical-report"
       }
     ]
   },
