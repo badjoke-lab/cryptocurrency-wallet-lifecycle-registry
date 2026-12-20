@@ -11298,5 +11298,21 @@
     "claim_scope": "event",
     "is_primary": false,
     "notes": "Contemporaneous reporting corroborating the official announcement, the 2026-12-01 cessation, the residual-balance fee, and that the shutdown applies only to the personal wallet app while institutional services continue."
+  },
+  {
+    "id": "wlr_src_000660",
+    "entity_id": "wlr_ent_000002",
+    "product_id": null,
+    "event_id": "wlr_ev_000299",
+    "source_type": "official_security_advisory",
+    "title": "OS Randomness & Signatures: A Technical Report",
+    "url": "https://www.ledger.com/blog-os-randomness-signatures-technical-report",
+    "publisher": "Ledger",
+    "published_at": "2026-12-15",
+    "accessed_at": "2026-12-20",
+    "reliability": "high",
+    "claim_scope": "vulnerability",
+    "is_primary": true,
+    "notes": "First-party technical report supporting the cx_bn_rng() bias and its cause, the eight affected apps and Bitcoin version ranges, the December 10 report and December 11 fix timeline, what was not affected, and the instruction to move funds because earlier signatures stay exposed. It does not give a stolen-funds total."
   }
 ]
