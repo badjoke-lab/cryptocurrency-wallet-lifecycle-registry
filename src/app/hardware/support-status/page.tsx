@@ -7,13 +7,14 @@ import { affiliateDisclosure, affiliateLinkForProduct } from '../../../lib/affil
 import { byEntityId, byProductId, products } from '../../../lib/data'
 import { salesTone, statusTone, supportTone } from '../../../lib/ui'
 import type { WalletProduct } from '../../../lib/types'
+import { pageMetadata } from '../../../lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Hardware wallet sales & support status',
   description:
     'Which hardware wallets are still on sale and still supported, and which are receiving firmware updates: every recorded device in the Wallet Lifecycle Registry, with a still-on-sale-and-supported shortlist, latest stable firmware statistics, end-of-sale devices, recorded successors, and explicit data gaps.',
-  alternates: { canonical: '/hardware/support-status/' },
-}
+  path: '/hardware/support-status/',
+})
 
 const DAY_DATE = /^\d{4}-\d{2}-\d{2}$/
 
