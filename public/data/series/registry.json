@@ -24,13 +24,14 @@
   "record_counts": {
     "native": {
       "entities": 112,
-      "events": 296,
-      "evidence": 657,
+      "events": 297,
+      "evidence": 660,
       "product_records": 168,
       "products": 168,
       "wallet_records": 112
     },
-    "primary_records": 112
+    "primary_records": 112,
+    "relationships": 161
   },
   "record_types": [
     {
@@ -60,6 +61,7 @@
       "/data/series/records/wallet--{slug}.json",
       "/data/series/records/product--{slug}.json"
     ],
+    "relationships": "/data/series/relationships.json",
     "search": "/",
     "stats": "/stats/"
   },

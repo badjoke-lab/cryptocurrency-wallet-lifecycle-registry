@@ -104,6 +104,37 @@
         "user_actions_required": [
           "monitor"
         ]
+      },
+      {
+        "affected_data": [
+          "Private keys"
+        ],
+        "affected_product_ids": [],
+        "affected_users_text": "Some Google or Apple login accounts. Bitquery counted 7,842 Cosmos wallets that lost at least USD 1, plus 52 Ethereum wallets and 13 Hyperliquid accounts, between November 1 and 12; Web3Auth has not published a victim count of its own.",
+        "affected_variants": [
+          "Accounts created with Google or Apple login via Web3Auth"
+        ],
+        "amount_text": "Bitquery estimated at least USD 1.82 million taken by the attacker between November 1 and 12, priced at a single moment on November 7 and with the attacker still active when counting stopped, so the figure is a floor. The same reconstruction put about USD 6.0 million into Web3Auth's recovery addresses by November 7. Stolen and protectively moved assets are different quantities, and neither is a provider-confirmed final loss or a reimbursement total.",
+        "confidence": "high",
+        "description": "On November 7, 2026, Web3Auth confirmed a security issue in its own infrastructure affecting certain embedded wallets, which resulted in unauthorized access to some accounts created with Google or Apple login; it had placed its login service into maintenance the previous evening. Keplr is one of the applications named, and the affected boundary is the social-login account variant rather than a particular Keplr client release. An independent on-chain reconstruction found the first theft at 17:13 UTC on November 1, five days before anyone spoke publicly, with more than half of what it counted already gone before Web3Auth began moving at-risk assets into recovery wallets on November 6. Web3Auth reported on November 13 that login and wallet access had resumed for existing users of its Plug & Play and SFA SDKs, with some restrictions remaining. Recovery was still running in December: an update on December 17 opened address submission through a recovery lookup site and stated plainly that the return of recovered assets had not yet begun, with a start expected in early January 2027 and no guarantee that submitting details would result in a return.",
+        "entity_id": "wlr_ent_000043",
+        "event_date": "2026-11-07",
+        "event_date_basis": "disclosure",
+        "event_status_effect": "none",
+        "event_type": "private_key_exposure",
+        "funds_affected": "yes",
+        "id": "wlr_ev_000300",
+        "impact_level": "critical",
+        "is_major_event": true,
+        "notes": "November 7 is the provider's confirmed disclosure date, not the start of the theft, which on-chain evidence puts on November 1. Web3Auth has not published a technical root cause, a final loss, or a victim count, and it warns affected users not to reuse compromised social-login wallets or to send funds to them. Restored SDK access does not establish that exposed keys are safe. Recovery of staked assets was expected to run through the end of December because of unbonding periods, and some networks, including Akash and THORChain, are running their own return processes. The provider's statement also names Torus Wallet, whose separate identity and product boundary are not settled by this record.",
+        "product_id": null,
+        "security_scope": "third_party_vendor",
+        "third_party_name": "Web3Auth (Consensys)",
+        "title": "Web3Auth infrastructure incident gave an attacker access to some Keplr social-login wallets",
+        "user_actions_required": [
+          "monitor",
+          "move_funds"
+        ]
       }
     ]
   },
@@ -333,6 +364,54 @@
         "source_type": "official_statement",
         "title": "Web3Auth Keplr Recovery Lookup",
         "url": "https://web3auth.io/keplr-recovery/"
+      },
+      {
+        "accessed_at": "2026-12-21",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000043",
+        "event_id": "wlr_ev_000300",
+        "id": "wlr_src_000661",
+        "is_primary": true,
+        "notes": "First-party page read in full, including its December 8 and December 17, 2026 updates. It supports the November 7 confirmation, the infrastructure scope and the Google or Apple login boundary, Keplr and Torus Wallet being named, the protective recovery operations, resumed access for existing SDK users with restrictions remaining, staked-asset recovery running through December, and the December 17 position that returns had not begun and were expected to start in early January 2027 without a guarantee. It gives no root cause, loss total or victim count.",
+        "product_id": null,
+        "published_at": "2026-11-13",
+        "publisher": "Web3Auth",
+        "reliability": "high",
+        "source_type": "official_security_advisory",
+        "title": "Update on the Web3Auth Security Incident: Service Restoration and Asset Recovery",
+        "url": "https://web3auth.io/updates/security-incident-update.html"
+      },
+      {
+        "accessed_at": "2026-12-21",
+        "claim_scope": "event",
+        "entity_id": "wlr_ent_000043",
+        "event_id": "wlr_ev_000300",
+        "id": "wlr_src_000662",
+        "is_primary": true,
+        "notes": "Provider status notice placing the login service into maintenance mode due to a security incident from 18:30 UTC on November 6 to 18:30 UTC on November 7, 2026, which dates the containment step ahead of the public confirmation.",
+        "product_id": null,
+        "published_at": "2026-11-06",
+        "publisher": "Web3Auth",
+        "reliability": "high",
+        "source_type": "official_statement",
+        "title": "Login Service: Maintenance",
+        "url": "https://status.web3auth.io/events/maintenance/461"
+      },
+      {
+        "accessed_at": "2026-12-21",
+        "claim_scope": "funds_affected",
+        "entity_id": "wlr_ent_000043",
+        "event_id": "wlr_ev_000300",
+        "id": "wlr_src_000663",
+        "is_primary": false,
+        "notes": "Independent on-chain reconstruction, in its third version after the first read the rescue sweeps as theft. It supports the November 1 first theft, the at-least USD 1.82 million taken and the wallet counts, and it states its own limits: prices taken at one moment on November 7 and the attacker still active on November 12. Protective transfers are counted separately from theft.",
+        "product_id": null,
+        "published_at": "2026-11-12",
+        "publisher": "Bitquery",
+        "reliability": "high",
+        "source_type": "security_research",
+        "title": "Keplr Wallet Hack: Attacker Took $1.82M Before the Rescue",
+        "url": "https://bitquery.io/investigations/keplr-wallet-hack"
       }
     ]
   },

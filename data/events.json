@@ -5895,5 +5895,36 @@
       "bitcoin_taproot"
     ],
     "notes": "Ledger says Secret Recovery Phrases, the hardware true random number generator and the blockchain protocols themselves were not affected, and that Bitcoin app 2.6.0 (November 12, 2026) already used synthetic nonces, so the November update was not a response to this issue. The fix fills the whole working number with random bytes, which protects new signatures only: addresses that signed before the update remain exposed, which is why Ledger asks anyone who sent bitcoin from a Taproot account with an older app to update and move funds to a new recovery phrase or at minimum a different account. The technical report gives no total for stolen funds and no compensation terms, so this record does not state a loss figure; Ledger says it is working with on-chain investigation companies to track affected funds and freeze them where feasible. This is a device-software flaw, separate from the October 2026 reseller hardware-implant events recorded on this entity."
+  },
+  {
+    "id": "wlr_ev_000300",
+    "entity_id": "wlr_ent_000043",
+    "product_id": null,
+    "affected_product_ids": [],
+    "affected_variants": [
+      "Accounts created with Google or Apple login via Web3Auth"
+    ],
+    "event_type": "private_key_exposure",
+    "event_date": "2026-11-07",
+    "event_date_basis": "disclosure",
+    "title": "Web3Auth infrastructure incident gave an attacker access to some Keplr social-login wallets",
+    "description": "On November 7, 2026, Web3Auth confirmed a security issue in its own infrastructure affecting certain embedded wallets, which resulted in unauthorized access to some accounts created with Google or Apple login; it had placed its login service into maintenance the previous evening. Keplr is one of the applications named, and the affected boundary is the social-login account variant rather than a particular Keplr client release. An independent on-chain reconstruction found the first theft at 17:13 UTC on November 1, five days before anyone spoke publicly, with more than half of what it counted already gone before Web3Auth began moving at-risk assets into recovery wallets on November 6. Web3Auth reported on November 13 that login and wallet access had resumed for existing users of its Plug & Play and SFA SDKs, with some restrictions remaining. Recovery was still running in December: an update on December 17 opened address submission through a recovery lookup site and stated plainly that the return of recovered assets had not yet begun, with a start expected in early January 2027 and no guarantee that submitting details would result in a return.",
+    "confidence": "high",
+    "impact_level": "critical",
+    "security_scope": "third_party_vendor",
+    "funds_affected": "yes",
+    "event_status_effect": "none",
+    "third_party_name": "Web3Auth (Consensys)",
+    "affected_data": [
+      "Private keys"
+    ],
+    "affected_users_text": "Some Google or Apple login accounts. Bitquery counted 7,842 Cosmos wallets that lost at least USD 1, plus 52 Ethereum wallets and 13 Hyperliquid accounts, between November 1 and 12; Web3Auth has not published a victim count of its own.",
+    "amount_text": "Bitquery estimated at least USD 1.82 million taken by the attacker between November 1 and 12, priced at a single moment on November 7 and with the attacker still active when counting stopped, so the figure is a floor. The same reconstruction put about USD 6.0 million into Web3Auth's recovery addresses by November 7. Stolen and protectively moved assets are different quantities, and neither is a provider-confirmed final loss or a reimbursement total.",
+    "is_major_event": true,
+    "user_actions_required": [
+      "monitor",
+      "move_funds"
+    ],
+    "notes": "November 7 is the provider's confirmed disclosure date, not the start of the theft, which on-chain evidence puts on November 1. Web3Auth has not published a technical root cause, a final loss, or a victim count, and it warns affected users not to reuse compromised social-login wallets or to send funds to them. Restored SDK access does not establish that exposed keys are safe. Recovery of staked assets was expected to run through the end of December because of unbonding periods, and some networks, including Akash and THORChain, are running their own return processes. The provider's statement also names Torus Wallet, whose separate identity and product boundary are not settled by this record."
   }
 ]
