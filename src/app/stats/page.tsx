@@ -7,12 +7,13 @@ import { byEntityId, entities, events, isIncident, products, productsForEntity }
 import type { StatBucket, StatCoverage, StatsDocument } from '../../lib/stats-types'
 import { salesTone, statusTone, supportTone } from '../../lib/ui'
 import './stats.css'
+import { pageMetadata } from '../../lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Registry statistics',
   description: 'Deterministic statistics describing reviewed Wallet Lifecycle Registry records, incident history, lifecycle coverage, and data availability, with the wallet and product records behind each status count listed on the page.',
-  alternates: { canonical: '/stats/' },
-}
+  path: '/stats/',
+})
 
 function loadStats(): StatsDocument {
   return JSON.parse(readFileSync(resolve(process.cwd(), 'public', 'data', 'stats.json'), 'utf8')) as StatsDocument

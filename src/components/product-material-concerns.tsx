@@ -5,6 +5,11 @@ function text(value: unknown) {
   return typeof value === 'string' ? value : ''
 }
 
+/** Recorded enum values ("hardware_device_offline_private_keys") read as words; prose values are left alone. */
+function display(value: string) {
+  return /^[a-z0-9]+(_[a-z0-9]+)+$/.test(value) ? value.replace(/_/g, ' ') : value
+}
+
 export default function ProductMaterialConcerns({product,events}:{product:ProductRecord;events:EventRecord[]}) {
   const concerns: Array<[string,string]> = []
   const custodyModel = text(product.custody_model)
@@ -26,6 +31,6 @@ export default function ProductMaterialConcerns({product,events}:{product:Produc
   return <section className="section" aria-labelledby="material-concerns-title">
     <div className="section-heading"><div><p className="kicker">Material concerns</p><h2 id="material-concerns-title">Custody and recovery assumptions</h2></div></div>
     <p className="muted">Active support, evidence verification, or product type is not a safety endorsement. Missing custody or recovery metadata is shown as unknown rather than inferred as self-custody.</p>
-    <dl className="facts">{concerns.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+    <dl className="facts">{concerns.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{display(value)}</dd></div>)}</dl>
   </section>
 }

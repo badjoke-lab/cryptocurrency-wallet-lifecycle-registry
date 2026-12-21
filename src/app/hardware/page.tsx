@@ -1,16 +1,18 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import EntityTable from '../../components/entity-table'
 import ProductIndex from '../../components/product-index'
 import { entities, productsForEntity } from '../../lib/data'
+import { pageMetadata } from '../../lib/metadata'
 
 const rows = entities.filter((x) => x.wallet_type === 'hardware' || x.wallet_type === 'hybrid')
 const productCount = rows.reduce((total, entity) => total + productsForEntity(entity.id).length, 0)
 
-export const metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Hardware wallets',
   description: `Historical registry of ${rows.length} hardware and hybrid cryptocurrency wallet makers and their ${productCount} product records, with product lineages, support state, incidents, and evidence.`,
-  alternates: { canonical: '/hardware/' },
-}
+  path: '/hardware/',
+})
 
 export default function HardwarePage() {
   return (

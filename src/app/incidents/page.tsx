@@ -2,12 +2,13 @@ import type { Metadata } from 'next'
 import IncidentExplorer, { type IncidentExplorerRow } from '../../components/incident-explorer'
 import { byEntityId,byProductId,evidenceForEvent,events,isIncident } from '../../lib/data'
 import { impactTone } from '../../lib/ui'
+import { pageMetadata } from '../../lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Cryptocurrency wallet security incidents',
   description: 'Evidence-backed history of cryptocurrency wallet vulnerabilities, exploits, supply-chain incidents, data breaches, affected products, fixes, and user actions.',
-  alternates: { canonical: '/incidents/' },
-}
+  path: '/incidents/',
+})
 
 export default function IncidentsPage() {
   const rows: IncidentExplorerRow[] = events

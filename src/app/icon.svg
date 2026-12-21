@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wallet Lifecycle Registry">
+  <rect width="64" height="64" fill="#f2efe7"/>
+  <rect x="0" y="58" width="64" height="6" fill="#c99a55"/>
+  <text x="32" y="41" fill="#050505" font-family="monospace" font-size="19" font-weight="700" letter-spacing="1" text-anchor="middle">WLR</text>
+</svg>

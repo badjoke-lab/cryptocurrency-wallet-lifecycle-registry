@@ -1,15 +1,17 @@
+import type { Metadata } from 'next'
 import EntityTable from '../../components/entity-table'
 import ProductIndex from '../../components/product-index'
 import { entities, productsForEntity } from '../../lib/data'
+import { pageMetadata } from '../../lib/metadata'
 
 const rows = entities.filter((x) => ['software', 'smart_contract', 'mpc_threshold'].includes(x.wallet_type))
 const productCount = rows.reduce((total, entity) => total + productsForEntity(entity.id).length, 0)
 
-export const metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Software wallets',
   description: `${rows.length} software, smart-contract, and MPC crypto wallets with ${productCount} product records: mobile apps, browser extensions, and desktop apps, discontinued ones included.`,
-  alternates: { canonical: '/software/' },
-}
+  path: '/software/',
+})
 
 export default function SoftwarePage() {
   return (

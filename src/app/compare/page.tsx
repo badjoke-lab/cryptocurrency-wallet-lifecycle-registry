@@ -8,12 +8,13 @@ import { byEntityId, products } from '../../lib/data'
 import { salesTone, statusTone, supportTone } from '../../lib/ui'
 import CompareClient from './compare-client'
 import './compare.css'
+import { pageMetadata } from '../../lib/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Compare wallet lifecycle records',
   description: 'Compare reviewed cryptocurrency wallet lifecycle, security, remediation, product support, and EOL facts without rankings or recommendations. Every recorded wallet and hardware device is also listed here with its sales and support state.',
-  alternates: { canonical: '/compare/' },
-}
+  path: '/compare/',
+})
 
 function humanize(value?: string | null) {
   if (!value) return 'Not recorded'
