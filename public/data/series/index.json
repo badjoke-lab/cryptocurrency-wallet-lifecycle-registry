@@ -1,6 +1,6 @@
 {
   "canonical_only": true,
-  "last_verified_at": "2026-12-11",
+  "last_verified_at": "2026-12-26",
   "object_type": "record_index",
   "record_count": 280,
   "record_counts": {
@@ -2010,7 +2010,7 @@
       "native_record_type": "wlr.product-record.v1",
       "series_slug": "product--okto-wallet",
       "slug": "okto-wallet",
-      "status": "limited"
+      "status": "discontinued"
     },
     {
       "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.product-record.v1:wlr_prod_000168",
@@ -3354,7 +3354,7 @@
       "native_record_type": "wlr.wallet-record.v1",
       "series_slug": "wallet--okto",
       "slug": "okto",
-      "status": "limited"
+      "status": "discontinued"
     },
     {
       "global_record_key": "cryptocurrency-wallet-lifecycle-registry:wlr.wallet-record.v1:wlr_ent_000112",

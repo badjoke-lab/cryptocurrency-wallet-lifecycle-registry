@@ -5920,5 +5920,28 @@
       "monitor"
     ],
     "notes": "This event records the December follow-up only; the exposure itself is wlr_ev_000290 and the November investigation findings are wlr_ev_000291. Address submission is preparation for a possible return, not a payout, a compensation programme, or confirmation that any particular user will recover anything. As of December 17 neither Web3Auth nor Keplr had published a final loss figure or a confirmed victim count, and the early January 2027 start is an expectation that has to be checked against what actually happens rather than recorded as done."
+  },
+  {
+    "id": "wlr_ev_000301",
+    "entity_id": "wlr_ent_000111",
+    "product_id": "wlr_prod_000167",
+    "affected_product_ids": [
+      "wlr_prod_000167"
+    ],
+    "event_type": "service_shutdown",
+    "event_date": "2026-12-22",
+    "event_date_basis": "effective",
+    "title": "Okto Wallet shut down as the announced sunset completed",
+    "description": "Okto's iOS and Android wallet, web app and API/SDK shut down on 2026-12-22, completing the phased sunset announced on 2026-11-26. Private-key imports had ended on 2026-12-07 and Swap by 2026-12-14; until shutdown users could view balances, send tokens, manage Hyperliquid futures positions and export a seed phrase or private key, and migration support ran until the shutdown date. Okto is non-custodial, so assets remain on-chain for users who exported their seed phrase or private key; Solana assets are the exception, because other SVM wallets do not support Okto's Solana private-key derivation path and had to be withdrawn through Okto before shutdown.",
+    "confidence": "high",
+    "impact_level": "high",
+    "security_scope": "none",
+    "funds_affected": "unknown",
+    "event_status_effect": "discontinued",
+    "is_major_event": true,
+    "user_actions_required": [
+      "migrate"
+    ],
+    "notes": "This entry records the completion of the shutdown announced in wlr_ev_000297. The 2026-12-22 date is the effective shutdown date given in Okto's first-party sunset guide, re-checked after that date had passed. Whether any individual Solana holder completed the required pre-shutdown withdrawal is not established by the source."
   }
 ]

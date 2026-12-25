@@ -4509,9 +4509,9 @@
     "product_name": "Okto Wallet",
     "aliases": [],
     "product_type": "multi_platform_app",
-    "status": "limited",
+    "status": "discontinued",
     "sales_status": "not_applicable",
-    "support_status": "supported",
+    "support_status": "ended",
     "launch_date": "2024",
     "launch_date_precision": "year",
     "platform": [
@@ -4522,11 +4522,12 @@
     "official_url": "https://okto.tech/",
     "source_code_url": null,
     "custody_model": "self_custody",
-    "key_management_model": "Seed-phrase or private-key export for migration to a compatible wallet; Solana assets require withdrawal through Okto because other SVM wallets do not support its Solana private-key path.",
-    "summary": "Okto's non-custodial multi-chain wallet across iOS, Android and web, including in-wallet futures trading built on Hyperliquid. It is in a phased sunset ending 2026-12-22, with migration support until that date.",
+    "key_management_model": "Seed-phrase or private-key export for migration to a compatible wallet was available until the 2026-12-22 shutdown; Solana assets required withdrawal through Okto before shutdown because other SVM wallets do not support its Solana private-key path.",
+    "summary": "Okto's non-custodial multi-chain wallet across iOS, Android and web, including in-wallet futures trading built on Hyperliquid. The service shut down on 2026-12-22, completing the phased sunset announced on 2026-11-26, and support ended on the same date.",
     "confidence": "high",
-    "last_verified_at": "2026-12-09",
-    "notes": "Support is recorded as supported only through the announced migration window ending 2026-12-22. Private-key imports into Okto ended 2026-12-07 and Swap ends by 2026-12-14; balances, transfers, futures-position management and key export remain available until shutdown."
+    "last_verified_at": "2026-12-26",
+    "notes": "Support ended with the shutdown on 2026-12-22. Private-key imports into Okto ended 2026-12-07 and Swap ended by 2026-12-14; balances, transfers, futures-position management and key export remained available until shutdown.",
+    "discontinued_date": "2026-12-22"
   },
   {
     "id": "wlr_prod_000168",

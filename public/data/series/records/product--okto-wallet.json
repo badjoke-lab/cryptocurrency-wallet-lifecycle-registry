@@ -8,17 +8,17 @@
         "canonical_name": "Okto",
         "id": "wlr_ent_000111",
         "slug": "okto",
-        "status": "limited",
+        "status": "discontinued",
         "wallet_type": "software"
       },
       "predecessor_product_id": null,
       "product_type": "multi_platform_app",
       "sales_status": "not_applicable",
-      "status": "limited",
+      "status": "discontinued",
       "successor_product_id": null,
-      "support_status": "supported"
+      "support_status": "ended"
     },
-    "status": "limited"
+    "status": "discontinued"
   },
   "events": {
     "mode": "inline",
@@ -45,6 +45,29 @@
         "user_actions_required": [
           "migrate",
           "move_funds"
+        ]
+      },
+      {
+        "affected_product_ids": [
+          "wlr_prod_000167"
+        ],
+        "confidence": "high",
+        "description": "Okto's iOS and Android wallet, web app and API/SDK shut down on 2026-12-22, completing the phased sunset announced on 2026-11-26. Private-key imports had ended on 2026-12-07 and Swap by 2026-12-14; until shutdown users could view balances, send tokens, manage Hyperliquid futures positions and export a seed phrase or private key, and migration support ran until the shutdown date. Okto is non-custodial, so assets remain on-chain for users who exported their seed phrase or private key; Solana assets are the exception, because other SVM wallets do not support Okto's Solana private-key derivation path and had to be withdrawn through Okto before shutdown.",
+        "entity_id": "wlr_ent_000111",
+        "event_date": "2026-12-22",
+        "event_date_basis": "effective",
+        "event_status_effect": "discontinued",
+        "event_type": "service_shutdown",
+        "funds_affected": "unknown",
+        "id": "wlr_ev_000301",
+        "impact_level": "high",
+        "is_major_event": true,
+        "notes": "This entry records the completion of the shutdown announced in wlr_ev_000297. The 2026-12-22 date is the effective shutdown date given in Okto's first-party sunset guide, re-checked after that date had passed. Whether any individual Solana holder completed the required pre-shutdown withdrawal is not established by the source.",
+        "product_id": "wlr_prod_000167",
+        "security_scope": "none",
+        "title": "Okto Wallet shut down as the announced sunset completed",
+        "user_actions_required": [
+          "migrate"
         ]
       }
     ]
@@ -99,6 +122,22 @@
         "source_type": "news_article",
         "title": "Okto Wallet announces it will cease operations on December 22 and will no longer issue tokens",
         "url": "https://en.theblockbeats.news/flash/379515"
+      },
+      {
+        "accessed_at": "2026-12-26",
+        "claim_scope": "discontinuation",
+        "entity_id": "wlr_ent_000111",
+        "event_id": "wlr_ev_000301",
+        "id": "wlr_src_000662",
+        "is_primary": true,
+        "notes": "First-party sunset guide re-checked on 2026-12-26, after the announced shutdown date had passed; the guide's stated schedule is what the shutdown record wlr_ev_000301 rests on. It states that the iOS/Android wallet, web app and API/SDK shut down on 2026-12-22, that private-key imports ended 2026-12-07 and Swap by 2026-12-14, that migration support ran until shutdown, and that Solana assets required withdrawal through Okto because other SVM wallets do not support its Solana private-key path. The same guide is cited as wlr_src_000626 for the original announcement.",
+        "product_id": "wlr_prod_000167",
+        "published_at": "2026-11-26",
+        "publisher": "Okto",
+        "reliability": "high",
+        "source_type": "official_blog",
+        "title": "Okto Is Sunsetting on 22 December 2026: What It Means and How to Move Your Wallet",
+        "url": "https://okto.tech/blog/okto-sunset-migration-guide"
       }
     ]
   },
@@ -132,6 +171,6 @@
     "native_machine": "https://wlr.badjoke-lab.com/data/products/okto-wallet.json"
   },
   "verification": {
-    "last_verified_at": "2026-12-09"
+    "last_verified_at": "2026-12-26"
   }
 }
