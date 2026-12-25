@@ -11330,5 +11330,21 @@
     "claim_scope": "event",
     "is_primary": true,
     "notes": "First-party page read in full on December 21, 2026, including the December 8 asset recovery update and the December 17 Keplr recovery update. It supports address submission opening, returns not having begun, the early January 2027 expectation and its no-guarantee wording, staked-asset recovery running through December, Akash and THORChain running their own processes, and the warning against submitting compromised wallets. The November portion of the same page is already cited as wlr_src_000605 for the incident itself."
+  },
+  {
+    "id": "wlr_src_000662",
+    "entity_id": "wlr_ent_000111",
+    "product_id": "wlr_prod_000167",
+    "event_id": "wlr_ev_000301",
+    "source_type": "official_blog",
+    "title": "Okto Is Sunsetting on 22 December 2026: What It Means and How to Move Your Wallet",
+    "url": "https://okto.tech/blog/okto-sunset-migration-guide",
+    "publisher": "Okto",
+    "published_at": "2026-11-26",
+    "accessed_at": "2026-12-26",
+    "reliability": "high",
+    "claim_scope": "discontinuation",
+    "is_primary": true,
+    "notes": "First-party sunset guide re-checked on 2026-12-26, after the announced shutdown date had passed; the guide's stated schedule is what the shutdown record wlr_ev_000301 rests on. It states that the iOS/Android wallet, web app and API/SDK shut down on 2026-12-22, that private-key imports ended 2026-12-07 and Swap by 2026-12-14, that migration support ran until shutdown, and that Solana assets required withdrawal through Okto because other SVM wallets do not support its Solana private-key path. The same guide is cited as wlr_src_000626 for the original announcement."
   }
 ]
